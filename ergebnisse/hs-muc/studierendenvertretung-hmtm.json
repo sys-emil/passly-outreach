@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Studierendenvertretung HMTM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://hmtm.de/mitbestimmen/",
+    "vorverkauf": "anbieter",
+    "anbieter": "München Ticket",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 33,
+    "halle": "Großer Konzertsaal der HMTM, Arcisstr. 12",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Studierendenvertretung",
+      "kontakt": "studierendenvertretung@hmtm.de"
+    },
+    "naechstes_heimspiel": "58. Faschingskonzerte, 06. bis 09.02.2027 (fünf Termine, erster am 06.02. um 19:19 Uhr)",
+    "beobachtung": "Für die 58. Faschingskonzerte (06. bis 09.02.2027, fünf Termine) startet der Vorverkauf laut HMTM-Seite am 13.01.2027 um 11:11 Uhr über München Ticket, Karten 44/33/22 €, ermäßigt 35/25/15 €.",
+    "quellen": [
+      "https://hmtm.de/mitbestimmen/",
+      "https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/",
+      "https://hmtm.de/wichtige-termine/",
+      "https://hmtm.de/veranstaltungen/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://hmtm.de/mitbestimmen/",
+      "https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/",
+      "https://hmtm.de/wichtige-termine/",
+      "https://hmtm.de/veranstaltungen/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Veranstalterin ist die Studierendenvertretung selbst: Die Mitbestimmungsseite schreibt, sie organisiere die Faschingskonzerte seit über 40 Jahren und sie seien jedes Jahr in kürzester Zeit ausverkauft; außerdem nennt sie Semestereröffnungsparty, Faschingsparty und das große Sommerfest (ohne Termin, Preis oder Anmeldeweg). Wer die Einnahmen erhält, steht nirgends. Die Preiszeilen sind nicht mit Kategorien beschriftet; ticketpreis_eur = 33 ist als mittlere reguläre Kategorie gelesen (Annahme). VIP-Zuschlag in Kategorie 1 und 2: +40 €. Die Seite nennt den Kreis der Ermäßigten zweimal verschieden (einmal inkl. München-Pass, einmal inkl. Schwerbehinderung). Instagram auf null: verlinkt ist nur hmtm_offiziell, der Account der Hochschule. Die Terminliste hmtm.de/veranstaltungen/ lädt per Skript und war im Abruf leer. Die 57. Ausgabe lief laut Suchtreffer ebenfalls ausschließlich online über München Ticket. Einordnung: fester Ticketdienst, bestuhlter Saal, für die Konzerte ein schwerer Einstieg; eher die Partys und das Sommerfest.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://hmtm.de/mitbestimmen/",
+      "https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/",
+      "https://hmtm.de/wichtige-termine/",
+      "https://hmtm.de/veranstaltungen/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://hmtm.de/mitbestimmen/",
+          "https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/",
+          "https://hmtm.de/wichtige-termine/",
+          "https://hmtm.de/veranstaltungen/"
+        ],
+        "ansprechperson": [
+          "https://hmtm.de/mitbestimmen/"
+        ],
+        "ticketpreis_eur": [
+          "https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/"
+        ]
+      }
+    }
+  }
+}

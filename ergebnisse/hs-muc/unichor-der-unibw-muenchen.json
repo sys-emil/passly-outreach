@@ -1,0 +1,55 @@
+{
+  "verein": {
+    "name": "UniChor der UniBw München",
+    "ort": "Neubiberg",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.unibw.de/musik/unichor",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "UniChor (Organisation)",
+      "kontakt": "unichor@unibw.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Seite des UniChors listet nur vergangene Auftritte (zuletzt Friedensgebet am 07.05.2026 und Konzert in Italien am 03.05.2026) und nennt weder einen kommenden Termin noch Eintritt, Tickets oder Anmeldung.",
+    "quellen": [
+      "https://www.unibw.de/musik/unichor"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.unibw.de/musik/unichor"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "„Eintritt frei“ aus dem Fundlauf ließ sich nicht bestätigen und nicht widerlegen: Die gelesene Chorseite sagt zum Eintritt nichts, eine Suche brachte keinen Beleg. Das Chorkonzert mit Gastchor aus Pavia steht dort mit Datum „29.02.25“ (ein Tag, den es 2025 nicht gab; der Fundlauf nannte 02.03.2025). Probe dienstags 18:30 bis 20:15 Uhr in der Unikirche. Geringe Priorität: Auftritte überwiegend Gottesdienste und Friedensgebete.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.unibw.de/musik/unichor"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.unibw.de/musik/unichor"
+        ]
+      }
+    }
+  }
+}

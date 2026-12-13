@@ -2,7 +2,7 @@
   "liga": "hs-muc",
   "stand": "2026-12-13",
   "quelle": "katalog/hochschulen.json",
-  "abrufe": 141,
+  "abrufe": 149,
   "teams": [
     {
       "verband_name": "UniKult e.V.",
@@ -2083,6 +2083,142 @@
         "fachschaft.architektur"
       ],
       "emails": [],
+      "preise": [],
+      "anbieter": null,
+      "vorschlag": "keine_angabe",
+      "braucht_modell": true
+    },
+    {
+      "verband_name": "Studierendenvertretung HMTM",
+      "team_id": "Studierendenvertretung HMTM",
+      "homepage": "https://hmtm.de/mitbestimmen/",
+      "ticketlink": null,
+      "ort": "München",
+      "land": "BY",
+      "land_fest": true,
+      "verband_hinweis": "Studierendenvertretung an Hochschule für Musik und Theater München; Events laut Fundlauf: Konzert, Party, Sommerfest; Bezahlt. 58. Faschingskonzerte vom 06. bis 09.02.2027 (laut Seite seit über 40 Jahren von der Studierendenvertretung), 22 bis 44 €, ermäßigt 15 bis 35 €, VIP-Zuschlag 40 €, Vorverkauf über München Ticket ab 13.01.2027. Dazu Semestereröffnungsparty, Faschingsparty, Sommerfest (ohne Preisangabe). Die Konzerte stehen auf hmtm.de, ob die Vertretung oder die Hochschule die Einnahmen hat, ist offen. studierendenvertretung@hmtm.de",
+      "verband_team_url": "https://hmtm.de/mitbestimmen/",
+      "verband_kontakt_url": "https://hmtm.de/mitbestimmen/",
+      "verband_kontakte": [],
+      "verband_emails": [],
+      "verein": "Studierendenvertretung HMTM",
+      "land_aus_plz": false,
+      "typ": "verein",
+      "gelesen": [
+        "https://hmtm.de/mitbestimmen/",
+        "https://hmtm.de/wichtige-termine/",
+        "https://hmtm.de/ensembles-und-choere/ensemble-oktopus/termin-archiv/",
+        "https://hmtm.de/veranstaltungen/"
+      ],
+      "nicht_lesbar": [],
+      "funde": {
+        "abendkasse": {
+          "url": "https://hmtm.de/veranstaltungen/",
+          "stelle": "tung Öffnungszeiten Jobs Presse Kontakt Intern Suche: Achtung: An den Abendkassen sind ab sofort nur noch bargeldlose Zahlungen möglich. mehr Home > V"
+        },
+        "bar": {
+          "url": "https://hmtm.de/veranstaltungen/",
+          "stelle": "akt Intern Suche: Achtung: An den Abendkassen sind ab sofort nur noch bargeldlose Zahlungen möglich. mehr Home > Veranstaltungen Datum Veranstaltun"
+        }
+      },
+      "instagram": [
+        "hmtm_offiziell"
+      ],
+      "emails": [
+        "studierendenvertretung@hmtm.de",
+        "studiendekanat@hmtm.de",
+        "stipendien@hmtm.de"
+      ],
+      "preise": [],
+      "anbieter": null,
+      "vorschlag": "keiner",
+      "braucht_modell": true
+    },
+    {
+      "verband_name": "KHG-Campusteam an der KSH München",
+      "team_id": "KHG-Campusteam an der KSH München",
+      "homepage": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+      "ticketlink": null,
+      "ort": "München",
+      "land": "BY",
+      "land_fest": true,
+      "verband_hinweis": "Hochschulgruppe an Katholische Stiftungshochschule München; Events laut Fundlauf: Party, Sommerfest, Workshops, Kultur, Sport; Teils bezahlt, kleine Beträge mit Anmeldung (Programm WS 2026/27: 3 bis 10 € je Aktion, Wochenende Salzburg 15. bis 17.01.2027 80 €, meist 7 bis 20 Plätze). Studentisches Leitungsgremium der Hochschulgemeinde, Träger ist die Erzdiözese (KHG-Team plant mit). Anmeldung läuft über Let's meet. Campus-Sommerfest laut linktr.ee. Instagram khgcampusteam, khg@ksh-m.de",
+      "verband_team_url": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+      "verband_kontakt_url": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+      "verband_kontakte": [],
+      "verband_emails": [],
+      "verein": "KHG-Campusteam an der KSH München",
+      "land_aus_plz": false,
+      "typ": "verein",
+      "gelesen": [
+        "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+        "https://www.ksh-muenchen.de/veranstaltungen"
+      ],
+      "nicht_lesbar": [],
+      "funde": {},
+      "instagram": [
+        "khgcampusteam"
+      ],
+      "emails": [],
+      "preise": [],
+      "anbieter": null,
+      "vorschlag": "keine_angabe",
+      "braucht_modell": true
+    },
+    {
+      "verband_name": "Studikeller KSH München",
+      "team_id": "Studikeller KSH München",
+      "homepage": null,
+      "ticketlink": null,
+      "ort": "München",
+      "land": "BY",
+      "land_fest": true,
+      "verband_hinweis": "Hochschulgruppe an Katholische Stiftungshochschule München; Events laut Fundlauf: Party; Studierendenkeller, im WS 2026/27 jeden Donnerstag im Semester ab 20 Uhr, betrieben von studentischen Kellerwirt*innen. Instagram studikeller_ksh. Eintritt nicht genannt; Zugehörigkeit zur KHG nur aus deren Programmheft.",
+      "verband_team_url": "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf",
+      "verband_kontakt_url": "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf",
+      "verband_kontakte": [],
+      "verband_emails": [],
+      "verein": "Studikeller KSH München",
+      "land_aus_plz": false,
+      "typ": "verein",
+      "gelesen": [],
+      "nicht_lesbar": [],
+      "funde": {},
+      "instagram": [],
+      "emails": [],
+      "preise": [],
+      "anbieter": null,
+      "vorschlag": "unbekannt",
+      "braucht_modell": true
+    },
+    {
+      "verband_name": "UniChor der UniBw München",
+      "team_id": "UniChor der UniBw München",
+      "homepage": "https://www.unibw.de/musik/unichor",
+      "ticketlink": null,
+      "ort": "Neubiberg",
+      "land": "BY",
+      "land_fest": true,
+      "verband_hinweis": "Ensemble an Universität der Bundeswehr München; Events laut Fundlauf: Konzert; Gratis, soweit belegt (öffentliches Konzert 02.03.2025 kostenlos). Zuletzt 03.05.2026 Konzert in Italien und 07.05.2026 Friedensgebet in Waldperlach; kein kommender Termin genannt. Gemischter Laienchor aus Studierenden, Mitarbeitern, Alumni und Externen. Geringe Priorität. unichor@unibw.de",
+      "verband_team_url": "https://www.unibw.de/musik/unichor",
+      "verband_kontakt_url": "https://www.unibw.de/musik/unichor",
+      "verband_kontakte": [],
+      "verband_emails": [],
+      "verein": "UniChor der UniBw München",
+      "land_aus_plz": false,
+      "typ": "verein",
+      "gelesen": [
+        "https://www.unibw.de/musik/unichor",
+        "https://auth.unibw.de/realms/id/protocol/openid-connect/auth?client_id=www&response_type=code&scope=acr+address+email+profile+openid&state=b5DxotAQEmMd2uyl&nonce=uOYNiTyjKLET59zA&redirect_uri=https%3A%2F%2Fwww.unibw.de%2Facl_users%2Foidc%2Fcallback"
+      ],
+      "nicht_lesbar": [],
+      "funde": {},
+      "instagram": [],
+      "emails": [
+        "unichor@unibw.de",
+        "bigband@unibw.de",
+        "bigband.unibw@gmail.com"
+      ],
       "preise": [],
       "anbieter": null,
       "vorschlag": "keine_angabe",

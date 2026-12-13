@@ -51,8 +51,10 @@
           "web": "https://www.unibw.de",
           "studierendenvertretung": null,
           "studierende": 3500,
-          "status": "offen",
-          "hinweis": "Campus mit Zugangskontrolle; Events oft nur intern"
+          "status": "gefunden",
+          "hinweis": "Campus mit Zugangskontrolle; Events oft nur intern",
+          "stand": "2026-12-13",
+          "veranstalter": 1
         },
         {
           "name": "Hochschule für Musik und Theater München",
@@ -62,8 +64,10 @@
           "web": "https://hmtm.de",
           "studierendenvertretung": null,
           "studierende": 1200,
-          "status": "offen",
-          "hinweis": "Viele Konzerte, oft über München Ticket oder frei: Studierendenvertretung und Ensembles getrennt prüfen"
+          "status": "gefunden",
+          "hinweis": "Viele Konzerte, oft über München Ticket oder frei: Studierendenvertretung und Ensembles getrennt prüfen",
+          "stand": "2026-12-13",
+          "veranstalter": 1
         },
         {
           "name": "Hochschule für Fernsehen und Film München",
@@ -73,7 +77,9 @@
           "web": "https://www.hff-muc.de",
           "studierendenvertretung": null,
           "studierende": 400,
-          "status": "offen"
+          "status": "gefunden",
+          "stand": "2026-12-13",
+          "veranstalter": 0
         },
         {
           "name": "Akademie der Bildenden Künste München",
@@ -83,8 +89,10 @@
           "web": "https://www.adbk.de",
           "studierendenvertretung": null,
           "studierende": 800,
-          "status": "offen",
-          "hinweis": "Jahresausstellung, Akademiefest"
+          "status": "gefunden",
+          "hinweis": "Jahresausstellung, Akademiefest",
+          "stand": "2026-12-13",
+          "veranstalter": 0
         },
         {
           "name": "Hochschule für Philosophie München",
@@ -94,18 +102,22 @@
           "web": "https://hfph.de",
           "studierendenvertretung": null,
           "studierende": 500,
-          "status": "offen"
+          "status": "gefunden",
+          "stand": "2026-12-13",
+          "veranstalter": 0
         },
         {
           "name": "Katholische Stiftungshochschule München",
           "kurz": "KSH",
           "ort": "München",
           "land": "BY",
-          "web": null,
+          "web": "https://www.ksh-muenchen.de",
           "studierendenvertretung": null,
           "studierende": 2500,
-          "status": "offen",
-          "hinweis": "ksh-m.de antwortete am 2026-12-13 nicht; Adresse im Fundlauf klären"
+          "status": "gefunden",
+          "hinweis": "ksh-m.de antwortete am 2026-12-13 nicht; Adresse im Fundlauf klären",
+          "stand": "2026-12-13",
+          "veranstalter": 2
         }
       ]
     }

@@ -1,0 +1,111 @@
+{
+ "stand": "2026-12-13",
+ "hochschulen": {
+  "Hochschule für Musik und Theater München": {
+   "verzeichnisse": [
+    "https://hmtm.de/",
+    "https://hmtm.de/mitbestimmen/",
+    "https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/",
+    "https://hmtm.de/schulmusik/fachschaft/"
+   ],
+   "notiz": "Kein Verzeichnis studentischer Gruppen gefunden. Ein Veranstalter: die Studierendenvertretung. Nicht aufgenommen: Fachschaft Schulmusik (fachschaft.schulmusik@hmtm.de), nennt jährliche Konzerte mit Partys und ein Schulmusikwochenende, aber ohne Datum, also kein belegtes Lebenszeichen. Weitere Fachschaften sind auf den gelesenen Seiten nicht verlinkt."
+  },
+  "Hochschule für Fernsehen und Film München": {
+   "verzeichnisse": [
+    "https://www.hff-muc.de/",
+    "https://www.hff-muc.de/de_DE/organisation",
+    "https://media02.culturebase.org/data/docs-hff/HFF_Website_Studierendenvertretung_HFF%20M%C3%BCnchen_Okt2026.pdf",
+    "https://www.hff-muc.de/de_DE/stubistromensa-hff",
+    "https://www.hff-muc.de/de_DE/news"
+   ],
+   "notiz": "Studierendenvertretung mit studentischem Konvent im WiSe 2026/27 (konvent@hff-muc.de), aber keine einzige eigene Veranstaltung belegt, daher kein Eintrag. Keine studentischen Gruppen gefunden. Von Hand prüfen lohnt (Social Media des Konvents)."
+  },
+  "Akademie der Bildenden Künste München": {
+   "verzeichnisse": [
+    "https://www.adbk.de/de/akademie/initiativen.html",
+    "https://www.adbk.de/de/akademie/gremien-und-beauftragte.html"
+   ],
+   "notiz": "Studierendenvertretung (studierendenvertretung@adbk.mhn.de) ohne belegte eigene Veranstaltungen. Keine studentische Partyreihe, Bar oder Gruppe mit Events gefunden. Die Jahresausstellung macht die Akademie und zählt nicht."
+  },
+  "Katholische Stiftungshochschule München": {
+   "verzeichnisse": [
+    "https://www.ksh-muenchen.de/",
+    "https://www.ksh-muenchen.de/studierendenvertretungen",
+    "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+    "https://www.ksh-muenchen.de/international-club",
+    "https://linktr.ee/khg_ksh",
+    "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf"
+   ],
+   "notiz": "Website ist ksh-muenchen.de. Nicht aufgenommen, weil ohne datiertes Lebenszeichen: StuVe Campus München (asta@stuve.ksh-m.de, Instagram ksh_muenchen_stuve, nennt „Veranstaltungen“ ohne Beispiel) und International Club (internationalclub.muc@tutor.ksh-m.de, nennt Partys und Filmabende nur als Möglichkeiten). Beide lohnen einen Blick auf Instagram. Campus Benediktbeuern liegt nicht in München."
+  },
+  "Hochschule für Philosophie München": {
+   "verzeichnisse": [
+    "https://hfph.de/",
+    "https://hfph.de/studierende/infohub/campusleben/",
+    "https://hfph.de/studierende/infos/studierendenvertretung-stuvert/",
+    "https://hfph.de/studierende/infos/semestertermine/",
+    "https://hfph.de/hochschule/veranstaltungen/"
+   ],
+   "notiz": "Studierendenvertretung StuVert (Instagram stuvert_hfph) nennt Semesterprogramm mit Sommerfest, Weihnachtsfeier, Hüttenfahrt, dazu studentische Bar „Analogie“ donnerstags, aber nirgends ein Datum aus SoSe 2026 oder WiSe 2026/27 (Instagram war nicht lesbar). Daher kein Eintrag; von Hand prüfen lohnt. Keine Funktionsadresse gefunden."
+  },
+  "Universität der Bundeswehr München": {
+   "verzeichnisse": [
+    "https://www.unibw.de/campusleben",
+    "https://www.unibw.de/campusleben/aktiver-campus",
+    "https://www.unibw.de/campusleben/interessen-und-arbeitsgemeinschaften",
+    "https://www.unibw.de/events-search",
+    "https://www.unibw.de/musik",
+    "https://www.unibw.de/musik/unichor",
+    "https://www.unibw.de/musik/bigband",
+    "https://www.unibw.de/athene-racing-team"
+   ],
+   "notiz": "Kein studentischer Konvent, Uniball oder Campusfest auf den gelesenen Seiten. Kein eigener Ticketverkauf gefunden. Nicht aufgenommen: BigBand „At Ease“ (bigband@unibw.de, kein datiertes Konzert) und ATHENE Racing Team (letzte datierte Veranstaltung 2019)."
+  }
+ },
+ "eintraege": [
+  {
+   "name": "Studierendenvertretung HMTM",
+   "web": "https://hmtm.de/mitbestimmen/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule für Musik und Theater München",
+   "art": "Studierendenvertretung",
+   "eventarten": ["Konzert", "Party", "Sommerfest"],
+   "hinweis": "Bezahlt. 58. Faschingskonzerte vom 06. bis 09.02.2027 (laut Seite seit über 40 Jahren von der Studierendenvertretung), 22 bis 44 €, ermäßigt 15 bis 35 €, VIP-Zuschlag 40 €, Vorverkauf über München Ticket ab 13.01.2027. Dazu Semestereröffnungsparty, Faschingsparty, Sommerfest (ohne Preisangabe). Die Konzerte stehen auf hmtm.de, ob die Vertretung oder die Hochschule die Einnahmen hat, ist offen. studierendenvertretung@hmtm.de",
+   "quelle": "https://hmtm.de/mitbestimmen/"
+  },
+  {
+   "name": "KHG-Campusteam an der KSH München",
+   "web": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Katholische Stiftungshochschule München",
+   "art": "Hochschulgruppe",
+   "eventarten": ["Party", "Sommerfest", "Workshops", "Kultur", "Sport"],
+   "hinweis": "Teils bezahlt, kleine Beträge mit Anmeldung (Programm WS 2026/27: 3 bis 10 € je Aktion, Wochenende Salzburg 15. bis 17.01.2027 80 €, meist 7 bis 20 Plätze). Studentisches Leitungsgremium der Hochschulgemeinde, Träger ist die Erzdiözese (KHG-Team plant mit). Anmeldung läuft über Let's meet. Campus-Sommerfest laut linktr.ee. Instagram khgcampusteam, khg@ksh-m.de",
+   "quelle": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde"
+  },
+  {
+   "name": "Studikeller KSH München",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Katholische Stiftungshochschule München",
+   "art": "Hochschulgruppe",
+   "eventarten": ["Party"],
+   "hinweis": "Studierendenkeller, im WS 2026/27 jeden Donnerstag im Semester ab 20 Uhr, betrieben von studentischen Kellerwirt*innen. Instagram studikeller_ksh. Eintritt nicht genannt; Zugehörigkeit zur KHG nur aus deren Programmheft.",
+   "quelle": "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf"
+  },
+  {
+   "name": "UniChor der UniBw München",
+   "web": "https://www.unibw.de/musik/unichor",
+   "ort": "Neubiberg",
+   "land": "BY",
+   "hochschule": "Universität der Bundeswehr München",
+   "art": "Ensemble",
+   "eventarten": ["Konzert"],
+   "hinweis": "Gratis, soweit belegt (öffentliches Konzert 02.03.2025 kostenlos). Zuletzt 03.05.2026 Konzert in Italien und 07.05.2026 Friedensgebet in Waldperlach; kein kommender Termin genannt. Gemischter Laienchor aus Studierenden, Mitarbeitern, Alumni und Externen. Geringe Priorität. unichor@unibw.de",
+   "quelle": "https://www.unibw.de/musik/unichor"
+  }
+ ]
+}

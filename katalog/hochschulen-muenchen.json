@@ -864,6 +864,64 @@
    "eventarten": [],
    "hinweis": "Aus der Fachschaftenliste der SV TUM (Nachtrag beim Zusammenführen)",
    "quelle": "https://www.sv.tum.de/sv/fachschaftenrat/fachschaften/"
+  },
+  {
+   "name": "Studierendenvertretung HMTM",
+   "web": "https://hmtm.de/mitbestimmen/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule für Musik und Theater München",
+   "art": "Studierendenvertretung",
+   "eventarten": [
+    "Konzert",
+    "Party",
+    "Sommerfest"
+   ],
+   "hinweis": "Bezahlt. 58. Faschingskonzerte vom 06. bis 09.02.2027 (laut Seite seit über 40 Jahren von der Studierendenvertretung), 22 bis 44 €, ermäßigt 15 bis 35 €, VIP-Zuschlag 40 €, Vorverkauf über München Ticket ab 13.01.2027. Dazu Semestereröffnungsparty, Faschingsparty, Sommerfest (ohne Preisangabe). Die Konzerte stehen auf hmtm.de, ob die Vertretung oder die Hochschule die Einnahmen hat, ist offen. studierendenvertretung@hmtm.de",
+   "quelle": "https://hmtm.de/mitbestimmen/"
+  },
+  {
+   "name": "KHG-Campusteam an der KSH München",
+   "web": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Katholische Stiftungshochschule München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Party",
+    "Sommerfest",
+    "Workshops",
+    "Kultur",
+    "Sport"
+   ],
+   "hinweis": "Teils bezahlt, kleine Beträge mit Anmeldung (Programm WS 2026/27: 3 bis 10 € je Aktion, Wochenende Salzburg 15. bis 17.01.2027 80 €, meist 7 bis 20 Plätze). Studentisches Leitungsgremium der Hochschulgemeinde, Träger ist die Erzdiözese (KHG-Team plant mit). Anmeldung läuft über Let's meet. Campus-Sommerfest laut linktr.ee. Instagram khgcampusteam, khg@ksh-m.de",
+   "quelle": "https://www.ksh-muenchen.de/katholische-hochschulgemeinde"
+  },
+  {
+   "name": "Studikeller KSH München",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Katholische Stiftungshochschule München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Studierendenkeller, im WS 2026/27 jeden Donnerstag im Semester ab 20 Uhr, betrieben von studentischen Kellerwirt*innen. Instagram studikeller_ksh. Eintritt nicht genannt; Zugehörigkeit zur KHG nur aus deren Programmheft.",
+   "quelle": "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf"
+  },
+  {
+   "name": "UniChor der UniBw München",
+   "web": "https://www.unibw.de/musik/unichor",
+   "ort": "Neubiberg",
+   "land": "BY",
+   "hochschule": "Universität der Bundeswehr München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Gratis, soweit belegt (öffentliches Konzert 02.03.2025 kostenlos). Zuletzt 03.05.2026 Konzert in Italien und 07.05.2026 Friedensgebet in Waldperlach; kein kommender Termin genannt. Gemischter Laienchor aus Studierenden, Mitarbeitern, Alumni und Externen. Geringe Priorität. unichor@unibw.de",
+   "quelle": "https://www.unibw.de/musik/unichor"
   }
  ]
 }

@@ -5,6 +5,7 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 | Punkte | Verein | Vorverkauf | Kapazität | Preis | Instagram |
 |---:|---|---|---:|---:|---|
 | 80 | Fachschaft MPIC TUM | manuell |  | 13 € | @mpic_tum |
+| 72 | KHG-Campusteam an der KSH München | manuell |  | 3 € | @khgcampusteam |
 | 72 | Studentische Vertretung TUM (AStA) | manuell |  |  | @sv4tum |
 | 65 | Fachschaft 04 Elektrotechnik und Informationstechnik HM (HM-Kino) | manuell |  |  | @hm__kino |
 | 65 | Fachschaft Brauwesen, Lebensmitteltechnologie und Bioprozesstechnik TUM | manuell |  | 15 € |  |
@@ -38,6 +39,7 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 | 33 | Fachschaft 09 Wirtschaftsingenieurwesen HM | keine_angabe |  |  |  |
 | 33 | Sinik | keine_angabe |  |  |  |
 | 33 | Studentische Vertretung Weihenstephan (SCW) TUM | keine_angabe |  |  |  |
+| 33 | UniChor der UniBw München | keine_angabe |  |  |  |
 | 31 | AEGEE-München e.V. | keine_angabe |  |  | @aegee_muenchen |
 | 31 | Fachschaft Heilbronn TUM | keine_angabe |  |  | @tum.fs.hn |
 | 30 | MESA e.V. (Münchner Erasmus Studenten Assoziation) | anbieter (pretix (tickets.esn-germany.de)) |  | 11 € | @esnmesa |
@@ -48,8 +50,10 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 | 22 | Faculties Football League | anbieter (Eigene App „Touch Grass“ (Zahlung über Stripe)) |  | 2.99 € | @ffl_munich |
 | 22 | TUM Blockchain Club | anbieter (Luma) |  |  | @tumblockchain |
 | 22 | UniKult e.V. | anbieter (pretix (eigener Shop tickets.unikult.lmu.de)) |  | 89 € | @unikult |
+| 17 | Studikeller KSH München | keine_angabe |  |  | @studikeller_ksh |
 | 15 | AcTUM Theatergruppe | anbieter (tickethome.at (Tickets forum2, zuletzt Januar 2026)) |  |  | @weareactum |
 | 15 | MUNTUM | anbieter (MyMUN) |  |  | @modelunitednationstum |
+| 14 | Studierendenvertretung HMTM | anbieter (München Ticket) |  | 33 € |  |
 | 13 | HOKO Hochschulkontaktmesse München (VWI-HG München e.V.) | eintritt_frei |  |  | @hoko_official |
 | 10 | Japanese Culture Club München | eintritt_frei |  |  | @jacc.muenchen |
 | 9 | Accento Orchester München | eintritt_frei |  |  |  |
@@ -82,6 +86,21 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 - Website: https://mpic.fs.tum.de/en/
 - Bewertung: +35 Vorverkauf per Mail/Telefon/Liste; +8 Preis 13 €; +8 Instagram vorhanden (DM möglich); +8 Ansprechperson bekannt; +4 nächstes Heimspiel bekannt; +10 Bayern, Besuch möglich; +7 Einordnung sicher
 - Belegte Quellen: <https://mpic.fs.tum.de/en/news/2026/winterball/>, <https://mpic.fs.tum.de/en/>, <https://ball.fs.tum.de/>, <https://mpic.fs.tum.de/en/news/2026/unity-vvk/>
+- ⚠ Ohne Beleg auf den Quellen (pruefe.mjs, 2026-12-13): vorverkauf
+
+## KHG-Campusteam an der KSH München · 72 Punkte
+
+**Beobachtung:** Für die KHG-Aktionen meldet man sich je Termin über Let’s meet an (z. B. Weihnachtskino am 15.12.), bezahlte Aktionen kosten laut Programmheft 3 bis 10 € bei 10 bis 20 Plätzen, das Wochenende in Salzburg (15. bis 17.01.2027) 80 €.
+
+- Vorverkauf: manuell, Sicherheit hoch
+- Halle: KHG, Preysingstr. 89a
+- Preis: 3 €
+- Nächstes Heimspiel: Weihnachtskino am 15.12.2026, 18:00 Uhr, KHG
+- Instagram: https://instagram.com/khgcampusteam
+- Ansprechperson: KHG-Büro, khg@ksh-m.de
+- Website: https://www.ksh-muenchen.de/katholische-hochschulgemeinde
+- Bewertung: +35 Vorverkauf per Mail/Telefon/Liste; +8 Instagram vorhanden (DM möglich); +8 Ansprechperson bekannt; +4 nächstes Heimspiel bekannt; +10 Bayern, Besuch möglich; +7 Einordnung sicher
+- Belegte Quellen: <https://www.ksh-muenchen.de/katholische-hochschulgemeinde>, <https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf>, <https://linktr.ee/khg_ksh>
 - ⚠ Ohne Beleg auf den Quellen (pruefe.mjs, 2026-12-13): vorverkauf
 
 ## Studentische Vertretung TUM (AStA) · 72 Punkte
@@ -503,6 +522,16 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 - Belegte Quellen: <https://www.sv.tum.de/rstv/startseite/>, <https://www.sv.tum.de/rstv/der-vorstand/>, <https://www.sv.tum.de/rstv/organisation-der-studentischen-vertretung/>
 - ⚠ Nicht nachvollziehbare Quellen: https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/
 
+## UniChor der UniBw München · 33 Punkte
+
+**Beobachtung:** Die Seite des UniChors listet nur vergangene Auftritte (zuletzt Friedensgebet am 07.05.2026 und Konzert in Italien am 03.05.2026) und nennt weder einen kommenden Termin noch Eintritt, Tickets oder Anmeldung.
+
+- Vorverkauf: keine_angabe, Sicherheit mittel
+- Ansprechperson: UniChor (Organisation), unichor@unibw.de
+- Website: https://www.unibw.de/musik/unichor
+- Bewertung: +15 Website ohne Ticketangabe (Hochschulgruppe, Events oft nur auf Instagram); +8 Ansprechperson bekannt; +10 Bayern, Besuch möglich
+- Belegte Quellen: <https://www.unibw.de/musik/unichor>
+
 ## AEGEE-München e.V. · 31 Punkte
 
 **Beobachtung:** AEGEE-München nennt auf der eigenen Google-Sites-Seite „Daytrip Schliersee“, „AEGEE goes Oktoberfest“ und „Halloween Party“ ohne Datum, Preis oder Anmeldeweg; die Domain aegee-muenchen.de lädt wegen eines abgelaufenen Zertifikats nicht.
@@ -636,6 +665,20 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 - Nicht prüfbar (JavaScript, gesperrt oder nichts zu prüfen): https://tickets.unikult.lmu.de/
 - ⚠ Ohne Beleg auf den Quellen (pruefe.mjs, 2026-12-13): ansprechperson
 
+## Studikeller KSH München · 17 Punkte
+
+**Beobachtung:** Laut KHG-Programmheft WS 2026/27 hat der Studierendenkeller jeden Donnerstag im Semester ab 20 Uhr für alle Angehörigen der KSH geöffnet; Eintritt oder Tickets werden nicht erwähnt.
+
+- Vorverkauf: keine_angabe, Sicherheit niedrig
+- Halle: Studierendenkeller der KSH (Campus München)
+- Nächstes Heimspiel: Kellerabend am Donnerstag, 17.12.2026, ab 20 Uhr (laut Programmheft jeden Donnerstag im Semester)
+- Instagram: https://instagram.com/studikeller_ksh
+- Bewertung: +15 Website ohne Ticketangabe (Hochschulgruppe, Events oft nur auf Instagram); +8 Instagram vorhanden (DM möglich); +4 nächstes Heimspiel bekannt; +10 Bayern, Besuch möglich; -10 Einordnung unsicher; -10 keine belegte Quelle
+- Belegte Quellen: keine
+- ⚠ Nicht nachvollziehbare Quellen: https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf, https://www.ksh-muenchen.de/katholische-hochschulgemeinde
+- ⚠ Ohne Beleg auf den Quellen (pruefe.mjs, 2026-12-13): instagram
+- Sicherheit von „mittel" auf „niedrig" gesetzt, keine Quelle belegt
+
 ## AcTUM Theatergruppe · 15 Punkte
 
 **Beobachtung:** „The Tempest“ läuft an sieben Abenden vom 6. bis 16.01.2027 im forum2 im Olympischen Dorf; die verlinkte Ticketseite ac-tum.de/tempest/ zeigte am 13.12.2026 noch keinen Ticketweg.
@@ -661,6 +704,19 @@ Stand 2026-12-13. Punkte 0 bis 100, Schwelle für Entwürfe 45.
 - Website: https://muntum.org/
 - Bewertung: -15 verkauft bereits online (MyMUN); +8 Instagram vorhanden (DM möglich); +8 Ansprechperson bekannt; +4 nächstes Heimspiel bekannt; +10 Bayern, Besuch möglich
 - Belegte Quellen: <https://muntum.org/>, <https://muntum.org/events>, <https://muntum.org/events/minids-2026>, <https://muntum.org/mds2027>, <https://mymun.com/conferences/mds-2027>
+
+## Studierendenvertretung HMTM · 14 Punkte
+
+**Beobachtung:** Für die 58. Faschingskonzerte (06. bis 09.02.2027, fünf Termine) startet der Vorverkauf laut HMTM-Seite am 13.01.2027 um 11:11 Uhr über München Ticket, Karten 44/33/22 €, ermäßigt 35/25/15 €.
+
+- Vorverkauf: anbieter (München Ticket), Sicherheit hoch
+- Halle: Großer Konzertsaal der HMTM, Arcisstr. 12
+- Preis: 33 €
+- Nächstes Heimspiel: 58. Faschingskonzerte, 06. bis 09.02.2027 (fünf Termine, erster am 06.02. um 19:19 Uhr)
+- Ansprechperson: Studierendenvertretung, studierendenvertretung@hmtm.de
+- Website: https://hmtm.de/mitbestimmen/
+- Bewertung: -15 verkauft bereits online (München Ticket); +8 Ansprechperson bekannt; +4 nächstes Heimspiel bekannt; +10 Bayern, Besuch möglich; +7 Einordnung sicher
+- Belegte Quellen: <https://hmtm.de/mitbestimmen/>, <https://hmtm.de/veranstaltungen/58-faschingskonzerte-der-studierendenvertretung/>, <https://hmtm.de/wichtige-termine/>, <https://hmtm.de/veranstaltungen/>
 
 ## HOKO Hochschulkontaktmesse München (VWI-HG München e.V.) · 13 Punkte
 

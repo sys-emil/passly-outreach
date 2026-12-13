@@ -1,0 +1,53 @@
+{
+  "verein": {
+    "name": "Studikeller KSH München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": null,
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Studierendenkeller der KSH (Campus München)",
+    "kapazitaet": null,
+    "instagram": "studikeller_ksh",
+    "ansprechperson": null,
+    "naechstes_heimspiel": "Kellerabend am Donnerstag, 17.12.2026, ab 20 Uhr (laut Programmheft jeden Donnerstag im Semester)",
+    "beobachtung": "Laut KHG-Programmheft WS 2026/27 hat der Studierendenkeller jeden Donnerstag im Semester ab 20 Uhr für alle Angehörigen der KSH geöffnet; Eintritt oder Tickets werden nicht erwähnt.",
+    "quellen": [
+      "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf",
+      "https://www.ksh-muenchen.de/katholische-hochschulgemeinde"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf",
+      "https://www.ksh-muenchen.de/katholische-hochschulgemeinde"
+    ],
+    "notiz": "Keine eigene Website gefunden; Quelle sind das Programmheft und die Seite der KHG (dort: Studentenkeller kann für studentische Initiativen und Feste gemietet werden, Anfragen ans KHG-Büro khg@ksh-m.de, keine eigene Adresse des Kellers). Der Instagram-Handle steht im Programmheft, das die KSH-Seite verlinkt; Instagram selbst wurde nicht gelesen. Im Keller lief am 22.10.2026 ein Pub-Quiz der KHG mit Anmeldung. Offener Kellerabend nur für Hochschulangehörige, für Vorverkauf kaum Anlass.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.ksh-muenchen.de/fileadmin/Documents/Die_KSH/Service___Einrichtungen/KHG/KHG_Programm_WS2026-ansicht.pdf",
+      "https://www.ksh-muenchen.de/katholische-hochschulgemeinde"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": []
+      },
+      "sicherheit_vorher": "mittel"
+    }
+  }
+}
