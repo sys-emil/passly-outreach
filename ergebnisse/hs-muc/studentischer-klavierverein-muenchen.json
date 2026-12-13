@@ -1,0 +1,64 @@
+{
+  "verein": {
+    "name": "Studentischer Klavierverein München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.klavierverein-muc.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "ESG, Friedrichstraße 25",
+    "kapazitaet": null,
+    "instagram": "klavierverein.muc",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand",
+      "kontakt": "vorstand@klavierverein-muc.de"
+    },
+    "naechstes_heimspiel": "Semesterkonzert am 13.12.2026, 18 Uhr, ESG (Friedrichstraße 25)",
+    "beobachtung": "Semesterkonzert am 13.12.2026 um 18 Uhr in der ESG („Alle sind herzlich eingeladen“), ohne Angaben zu Eintritt, Tickets oder Anmeldung auf der Website.",
+    "quellen": [
+      "https://www.klavierverein-muc.de/",
+      "https://www.klavierverein-muc.de/contact-us",
+      "https://www.klavierverein-muc.de/impressum"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.klavierverein-muc.de/",
+      "https://www.klavierverein-muc.de/contact-us"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Das Semesterkonzert ist am Recherchetag selbst, als Aufhänger also schon vorbei, wenn die Nachricht rausgeht. „Composer Appreciation“ und „Klavierabend“ sind ohne Datum angekündigt. Allgemeine Adresse: info@klavierverein-muc.de. Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.klavierverein-muc.de/",
+      "https://www.klavierverein-muc.de/contact-us",
+      "https://www.klavierverein-muc.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://www.klavierverein-muc.de/impressum"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.klavierverein-muc.de/",
+          "https://www.klavierverein-muc.de/contact-us"
+        ],
+        "ansprechperson": []
+      }
+    }
+  }
+}

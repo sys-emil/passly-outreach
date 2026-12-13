@@ -1,0 +1,62 @@
+{
+  "verein": {
+    "name": "bonding-studenteninitiative München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://bonding.de/",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand bonding (bundesweit, keine Münchner Adresse genannt)",
+      "kontakt": "kontakt@bonding.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Event-Liste auf bonding.de/events zeigte beim Abruf keine Termine, und die Kontaktseite führt keinen Standort München auf.",
+    "quellen": [
+      "https://bonding.de/",
+      "https://bonding.de/events",
+      "https://bonding.de/kontakt"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://bonding.de/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://bonding.de/events",
+      "https://bonding.de/kontakt"
+    ],
+    "notiz": "münchen.bonding.de leitet auf bonding.de weiter. Die Startseite nennt 9 Hochschulstandorte ohne München, erwähnt aber die Gründung einer Hochschulgruppe München 2005; ob es die Gruppe noch gibt, vor einer Ansprache prüfen. Die Event-Liste wird vermutlich nachgeladen und war deshalb leer, daher unbekannt statt keine_angabe. Allgemein spricht die Seite von kostenlosen Firmenkontaktmessen und kostenlosen internen Trainings, ohne Münchner Bezug. Instagram bonding.ev aus dem Vorlauf ließ sich nicht bestätigen und wäre ohnehin das bundesweite Konto, deshalb nicht übernommen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://bonding.de/",
+      "https://bonding.de/events",
+      "https://bonding.de/kontakt"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://bonding.de/"
+        ]
+      }
+    }
+  }
+}

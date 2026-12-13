@@ -1,0 +1,81 @@
+{
+  "verein": {
+    "name": "MUNTUM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://muntum.org/",
+    "vorverkauf": "anbieter",
+    "anbieter": "MyMUN",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "TUM-Hauptcampus (Stammgelände), München",
+    "kapazitaet": null,
+    "instagram": "modelunitednationstum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Sekretariat Munich Diplomacy Summit (MUNTUM e.V.)",
+      "kontakt": "mdssecretariat@muntum.org"
+    },
+    "naechstes_heimspiel": "Munich Diplomacy Summit, eigene MUN-Konferenz, 8.–11.4.2027",
+    "beobachtung": "Die Anmeldung für den Munich Diplomacy Summit (8.–11.4.2027) läuft über MyMUN, Delegierte können sich laut MyMUN vom 1.1. bis 28.2.2027 bewerben; eine Teilnahmegebühr steht weder dort noch auf muntum.org/mds2027.",
+    "quellen": [
+      "https://muntum.org/",
+      "https://muntum.org/events",
+      "https://muntum.org/events/minids-2026",
+      "https://muntum.org/mds2027",
+      "https://mymun.com/conferences/mds-2027"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://muntum.org/",
+      "https://muntum.org/events",
+      "https://muntum.org/events/minids-2026",
+      "https://muntum.org/mds2027",
+      "https://mymun.com/conferences/mds-2027"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Gebühr und Zahlungsweg nicht veröffentlicht (vermutlich erst in der MyMUN-Bewerbung), deshalb ticketpreis_eur null; „anbieter“ bezieht sich auf die Anmeldung, ob MyMUN auch kassiert, ist offen. MiniDS (28.–29.11.2026, Anmeldung ebenfalls MyMUN) ist vorbei. MyMUN nennt einmal „160 delegates expected“, im Text „up to 150“, deshalb kapazitaet null. MUNTUM ist laut Impressumszeile ein e.V.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://muntum.org/",
+      "https://muntum.org/events",
+      "https://muntum.org/events/minids-2026",
+      "https://muntum.org/mds2027",
+      "https://mymun.com/conferences/mds-2027"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://muntum.org/",
+          "https://muntum.org/events",
+          "https://muntum.org/events/minids-2026",
+          "https://muntum.org/mds2027",
+          "https://mymun.com/conferences/mds-2027"
+        ],
+        "instagram": [
+          "https://muntum.org/",
+          "https://muntum.org/events",
+          "https://muntum.org/events/minids-2026",
+          "https://muntum.org/mds2027"
+        ],
+        "ansprechperson": [
+          "https://muntum.org/mds2027",
+          "https://mymun.com/conferences/mds-2027"
+        ]
+      }
+    }
+  }
+}

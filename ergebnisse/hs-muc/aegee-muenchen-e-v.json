@@ -1,0 +1,67 @@
+{
+  "verein": {
+    "name": "AEGEE-München e.V.",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://sites.google.com/aegee.eu/aegee-muenchen",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "aegee_muenchen",
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "aegee-muenchen@aegee.eu"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "AEGEE-München nennt auf der eigenen Google-Sites-Seite „Daytrip Schliersee“, „AEGEE goes Oktoberfest“ und „Halloween Party“ ohne Datum, Preis oder Anmeldeweg; die Domain aegee-muenchen.de lädt wegen eines abgelaufenen Zertifikats nicht.",
+    "quellen": [
+      "https://sites.google.com/aegee.eu/aegee-muenchen",
+      "https://sites.google.com/aegee.eu/aegee-muenchen/aegee-m%C3%BCnchen",
+      "https://cal.aegee.org/s/0/e947872a-224b-4c84-8d25-90a541a9ec6-369.ics_de.html",
+      "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 7,
+    "quellen_belegt": [
+      "https://sites.google.com/aegee.eu/aegee-muenchen/aegee-m%C3%BCnchen",
+      "https://cal.aegee.org/s/0/e947872a-224b-4c84-8d25-90a541a9ec6-369.ics_de.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://sites.google.com/aegee.eu/aegee-muenchen",
+      "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+    ],
+    "notiz": "Homepage (mit und ohne www) scheitert am abgelaufenen Zertifikat, daher eine Websuche. Gelesen: Netzwerktreffen „Waves in Motion“ in Passau, 4.–7.6.2026, gemeinsam mit AEGEE-Passau, Event-Link auf my.aegee.eu (nicht geöffnet). Das ist eine Netzwerk-Anmeldung, kein Ticketweg für Münchner Events. Nur aus Suchtreffern, nicht geprüft: Teilnahmebeitrag 65 € für 15 Plätze bei diesem Treffen und die Adresse board@aegee-muenchen.de. Europaweite AEGEE-Events und Reisen zählen nicht als eigene Events. Etwas über dem Abrufrahmen (6 Abrufe, 1 Suche).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://sites.google.com/aegee.eu/aegee-muenchen",
+      "https://sites.google.com/aegee.eu/aegee-muenchen/aegee-m%C3%BCnchen",
+      "https://cal.aegee.org/s/0/e947872a-224b-4c84-8d25-90a541a9ec6-369.ics_de.html",
+      "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://sites.google.com/aegee.eu/aegee-muenchen/aegee-m%C3%BCnchen",
+          "https://cal.aegee.org/s/0/e947872a-224b-4c84-8d25-90a541a9ec6-369.ics_de.html"
+        ],
+        "instagram": []
+      }
+    }
+  }
+}

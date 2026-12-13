@@ -1,0 +1,76 @@
+{
+  "verein": {
+    "name": "TUM Blockchain Club",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.tum-blockchain.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Luma",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "House of Communication, Friedenstraße 24, München (Konferenz)",
+    "kapazitaet": null,
+    "instagram": "tumblockchain",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Kontakt laut Konferenzseite (Relations)",
+      "kontakt": "relations@tum-blockchain.com"
+    },
+    "naechstes_heimspiel": "TBC Trading Challenge, Online-Handel 1.–21.3.2027, Finale am 3.4.2027 im TUM Audimax (Anmeldung noch nicht offen)",
+    "beobachtung": "Die TUM Blockchain Conference (29.–31.10.2026) lief mit mehreren Ticketarten über Luma, darunter Studierendenticket und ein Ticket mit Freigabe; das nächste angekündigte Event ist das Finale der Trading Challenge am 3.4.2027 im Audimax.",
+    "quellen": [
+      "https://www.tum-blockchain.com/events",
+      "https://www.tum-blockchain.com/",
+      "https://conference26.tum-blockchain.com/",
+      "https://luma.com/tbc26"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.tum-blockchain.com/events",
+      "https://www.tum-blockchain.com/",
+      "https://conference26.tum-blockchain.com/",
+      "https://luma.com/tbc26"
+    ],
+    "quellen_nur_suchtreffer": [
+      "https://www.btc-echo.de/news/tum-blockchain-conference-2026-drei-tage-rund-um-blockchain-und-digitale-assets-239841/",
+      "https://finbold.com/tum-blockchain-conference-26-brings-the-blockchain-ecosystem-to-munich-from-october-29-to-31/"
+    ],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Preise nicht belegt: die gelesene Luma-Seite zeigt nach Ende nur „0“ ohne Währung. Nur aus Suchtreffern: Self-funded 79 €, General Admission 249 €. Die Konferenzseite nennt „1200+ Attendees“ für die Vorausgabe, keine Kapazität. Veranstaltet zusammen mit dem Bundesblock. Für Passly eher zu groß bzw. bereits gut versorgt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.tum-blockchain.com/events",
+      "https://www.tum-blockchain.com/",
+      "https://conference26.tum-blockchain.com/",
+      "https://luma.com/tbc26"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.tum-blockchain.com/events",
+          "https://www.tum-blockchain.com/",
+          "https://luma.com/tbc26"
+        ],
+        "anbieter": [
+          "https://conference26.tum-blockchain.com/",
+          "https://luma.com/tbc26"
+        ],
+        "ansprechperson": [
+          "https://conference26.tum-blockchain.com/"
+        ]
+      }
+    }
+  }
+}

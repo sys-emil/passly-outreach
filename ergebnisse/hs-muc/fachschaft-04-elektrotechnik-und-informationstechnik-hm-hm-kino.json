@@ -1,0 +1,83 @@
+{
+  "verein": {
+    "name": "Fachschaft 04 Elektrotechnik und Informationstechnik HM (HM-Kino)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://fs04.de",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": null,
+    "halle": "Hörsaal E0.103, Lothstraße 64 (HM-Kino, donnerstags)",
+    "kapazitaet": null,
+    "instagram": "hm__kino",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "HM-Kino der Fachschaft 04",
+      "kontakt": "kino@fs04.ee.hm.edu"
+    },
+    "naechstes_heimspiel": "HM-Kino Weihnachtsspecial (Double Feature) am 17.12.2026 ab 18:00",
+    "beobachtung": "Für das HM-Kino-Weihnachtsspecial am 17.12. gibt es laut unifilm.de und StuVe-Kalender „VVK an unseren Kinoabenden ab dem 26.11.“, ein Online-Verkauf ist dort nicht genannt.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://fs04.de/kino/",
+      "https://fs04.de/",
+      "https://fs04.de/veranstaltungen/",
+      "https://fs04.de/kontakt/",
+      "https://www.unifilm.de/studentenkinos/muenchen_hm",
+      "https://stuve.hm.edu/events/hm-kino-weihnachtsspecial/",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 8,
+    "quellen_belegt": [
+      "https://fs04.de/kino/",
+      "https://fs04.de/kontakt/",
+      "https://www.unifilm.de/studentenkinos/muenchen_hm"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://fs04.de/",
+      "https://fs04.de/veranstaltungen/",
+      "https://stuve.hm.edu/events/hm-kino-weihnachtsspecial/",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Preis auf keiner gelesenen Seite genannt. eintritt_frei=false ist abgeleitet aus dem Vorverkauf und dem Hinweis „Freier Eintritt mit passender Verkleidung“ (Termin 23.04.2026). Der Vorverkauf ist nur für das Special belegt, für normale Kinoabende nicht. Zutritt laut unifilm.de nur für Studierende und Hochschulangehörige (Lizenzgründe). Weitere Termine: 07.01. und 14.01.2027. Der Kinoplan auf fs04.de/kino endet am 02.07.2026, unifilm.de ist aktuell. fs04.de/kino verlinkt hm__kino; der Fachschaftsaccount laut StuVe ist fs04_hm, allgemeine Adresse info@fs04.ee.hm.edu. Mehr als vier Abrufe, um Preis und Verkaufsweg zu klären.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fs04.de/kino/",
+      "https://fs04.de/",
+      "https://fs04.de/veranstaltungen/",
+      "https://fs04.de/kontakt/",
+      "https://www.unifilm.de/studentenkinos/muenchen_hm",
+      "https://stuve.hm.edu/events/hm-kino-weihnachtsspecial/",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://fs04.de/kino/",
+          "https://www.unifilm.de/studentenkinos/muenchen_hm"
+        ],
+        "ansprechperson": [
+          "https://fs04.de/kino/",
+          "https://fs04.de/kontakt/"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}

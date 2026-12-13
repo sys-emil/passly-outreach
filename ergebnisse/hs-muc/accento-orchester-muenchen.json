@@ -1,0 +1,70 @@
+{
+  "verein": {
+    "name": "Accento Orchester München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://accento-muenchen.de/",
+    "vorverkauf": "eintritt_frei",
+    "anbieter": null,
+    "eintritt_frei": true,
+    "ticketpreis_eur": null,
+    "halle": "St. Markus München; Alter Speicher Ebersberg",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand (Accento e. V., Kontakt laut Impressum)",
+      "kontakt": "info@accento-muenchen.de"
+    },
+    "naechstes_heimspiel": "Winterkonzert „Má vlast“ am 13.02.2027 in St. Markus München, 19 Uhr (14.02.2027 Alter Speicher Ebersberg)",
+    "beobachtung": "Winterkonzert am 13.02.2027 in St. Markus und am 14.02.2027 in Ebersberg: „Eintritt frei, Spende erbeten“, Tickets oder Anmeldung sind nicht vorgesehen; die Startseite sagt „Deshalb verlangen wir bewusst keinen Eintritt.“",
+    "quellen": [
+      "https://accento-muenchen.de/",
+      "https://accento-muenchen.de/konzerte/",
+      "https://accento-muenchen.de/konzerte/winterkonzert-2027/",
+      "https://accento-muenchen.de/impressum/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://accento-muenchen.de/",
+      "https://accento-muenchen.de/konzerte/",
+      "https://accento-muenchen.de/konzerte/winterkonzert-2027/",
+      "https://accento-muenchen.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Vorschlag des Vorlaufs bestätigt: Spendenkonzert ohne Anmeldung. Das Formular unter /mitspielen/ dient laut Startseite nur zum Mitspielen. /faq/ und /unterstuetzen/ nicht gelesen. Kein Instagram auf den gelesenen Seiten, Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://accento-muenchen.de/",
+      "https://accento-muenchen.de/konzerte/",
+      "https://accento-muenchen.de/konzerte/winterkonzert-2027/",
+      "https://accento-muenchen.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://accento-muenchen.de/",
+          "https://accento-muenchen.de/konzerte/",
+          "https://accento-muenchen.de/impressum/"
+        ],
+        "vorverkauf": [
+          "https://accento-muenchen.de/konzerte/",
+          "https://accento-muenchen.de/konzerte/winterkonzert-2027/"
+        ]
+      }
+    }
+  }
+}

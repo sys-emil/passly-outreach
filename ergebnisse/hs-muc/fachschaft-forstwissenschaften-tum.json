@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Fachschaft Forstwissenschaften TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.sv.tum.de/fsforst/startseite/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Foyer des Forstgebäudes (Nikofete)",
+    "kapazitaet": null,
+    "instagram": "tum_forst",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft (allgemein)",
+      "kontakt": "pr.forst.fs@ls.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Fachschaft veranstaltet laut Website seit 2005 jährlich die Nikofete im Foyer des Forstgebäudes; die Seite steht noch auf der Ausgabe 2024 und nennt weder Eintrittspreis noch Ticketweg.",
+    "quellen": [
+      "https://www.sv.tum.de/fsforst/startseite/",
+      "https://www.sv.tum.de/fsforst/projekte/",
+      "https://www.sv.tum.de/fsforst/projekte/nikofete/",
+      "https://www.sv.tum.de/fsforst/projekte/sommerfest/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.sv.tum.de/fsforst/startseite/",
+      "https://www.sv.tum.de/fsforst/projekte/",
+      "https://www.sv.tum.de/fsforst/projekte/nikofete/",
+      "https://www.sv.tum.de/fsforst/projekte/sommerfest/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Zweites Event: Sommerfest am Forstzentrum (Seite Stand 2023). Helfende bekommen laut Nikofete-Seite „freien Eintritt“, Gäste zahlen also vermutlich; nicht belegt, eintritt_frei deshalb offen. Außerdem verlinkt: linktr.ee/tumforst (nicht gelesen). Die AStA-Vorverkaufsseite (sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/) wurde einmal gemeinsam für alle sechs Aufträge gelesen: Dort gibt es laut Text auch VVK-Karten für diverse Fachschaftspartys (genannt: esp, Unity, Brückenfest, MeUp), diese Fachschaft ist nicht genannt, deshalb nicht als manuell gewertet. ",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.sv.tum.de/fsforst/startseite/",
+      "https://www.sv.tum.de/fsforst/projekte/",
+      "https://www.sv.tum.de/fsforst/projekte/nikofete/",
+      "https://www.sv.tum.de/fsforst/projekte/sommerfest/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.sv.tum.de/fsforst/startseite/",
+          "https://www.sv.tum.de/fsforst/projekte/",
+          "https://www.sv.tum.de/fsforst/projekte/nikofete/",
+          "https://www.sv.tum.de/fsforst/projekte/sommerfest/"
+        ],
+        "ansprechperson": [
+          "https://www.sv.tum.de/fsforst/startseite/",
+          "https://www.sv.tum.de/fsforst/projekte/",
+          "https://www.sv.tum.de/fsforst/projekte/nikofete/",
+          "https://www.sv.tum.de/fsforst/projekte/sommerfest/"
+        ]
+      }
+    }
+  }
+}

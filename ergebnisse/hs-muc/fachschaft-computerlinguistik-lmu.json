@@ -1,0 +1,72 @@
+{
+  "verein": {
+    "name": "Fachschaft Computerlinguistik LMU",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://fachschaft.cis.lmu.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "pretix (tickets.fs.lmu.de)",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 5,
+    "halle": "Oettingenstraße 67, München (Institutsräume)",
+    "kapazitaet": null,
+    "instagram": "fachschaft_computerlinguistik",
+    "ansprechperson": null,
+    "naechstes_heimspiel": "Weihnachtsmarkt am Chinesischen Turm am 16.12.2026, 17 Uhr (ohne Preis und Anmeldung)",
+    "beobachtung": "Zur Absolvierendenfeier am 7.11.2026 lief die Anmeldung über den pretix-Shop tickets.fs.lmu.de/fscl/absolvi26, 5 € pro Person und Begleitperson.",
+    "quellen": [
+      "https://fachschaft.cis.lmu.de/events/",
+      "https://fachschaft.cis.lmu.de/",
+      "https://tickets.fs.lmu.de/",
+      "https://fachschaft.cis.lmu.de/events/2026-12-16-weihnachtsmarkt",
+      "https://fachschaft.cis.lmu.de/events/2026-11-07_absolvierendenfeier"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://fachschaft.cis.lmu.de/events/",
+      "https://fachschaft.cis.lmu.de/",
+      "https://tickets.fs.lmu.de/",
+      "https://fachschaft.cis.lmu.de/events/2026-12-16-weihnachtsmarkt",
+      "https://fachschaft.cis.lmu.de/events/2026-11-07_absolvierendenfeier"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Nutzt das kostenlose pretix der LMU-Fachschaften, belegt nur für die Absolvierendenfeier; die übrigen Termine (Partys, Glühwein, Waffeltag, Stammtisch) zeigen auf den gelesenen Seiten keine Anmeldung, teils gegen Spende. Der Preisfund 43 € aus dem Vorlauf ist kein Eventpreis. Der deutsche Text der Feier nennt 2025 statt 2026 (Tippfehler auf der Seite). Keine Funktionsadresse der Fachschaft gefunden. Ein Abruf mehr als vorgesehen, um die Anbieterfrage zu klären.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fachschaft.cis.lmu.de/events/",
+      "https://fachschaft.cis.lmu.de/",
+      "https://tickets.fs.lmu.de/",
+      "https://fachschaft.cis.lmu.de/events/2026-12-16-weihnachtsmarkt",
+      "https://fachschaft.cis.lmu.de/events/2026-11-07_absolvierendenfeier"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://fachschaft.cis.lmu.de/events/",
+          "https://fachschaft.cis.lmu.de/",
+          "https://fachschaft.cis.lmu.de/events/2026-12-16-weihnachtsmarkt",
+          "https://fachschaft.cis.lmu.de/events/2026-11-07_absolvierendenfeier"
+        ],
+        "anbieter": [
+          "https://tickets.fs.lmu.de/"
+        ],
+        "ticketpreis_eur": [
+          "https://fachschaft.cis.lmu.de/events/2026-11-07_absolvierendenfeier"
+        ]
+      }
+    }
+  }
+}

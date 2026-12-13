@@ -1,0 +1,41 @@
+{
+  "verein": {
+    "name": "Münchner Debatte (Debattierclub)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.muenchnerdebatte.de",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "muenchnerdebatte.de zeigt ohne JavaScript nur den Titel „Münchner Debatte“; Termine, Anmeldung und Kontakt ließen sich nicht lesen.",
+    "quellen": [],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "muenchnerdebatte.de/veranstaltungen gibt 404. Gelesen wurde außerdem https://www.debattierclub-muenchen.de/ samt /events/ (Debattierclub München, Instagram munichdebate, vorstand@debattierclub-muenchen.de, Angebot laut Seite kostenlos, keine kommenden Termine). Die Seiten erwähnen weder „Münchner Debatte“ noch die Domain und nennen sich an „beiden Münchner Universitäten“ akkreditiert; ob das derselbe Veranstalter wie im HM-Verzeichnis ist, ist offen, deshalb nichts davon übernommen. Vor einer Ansprache im Browser prüfen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {}
+    }
+  }
+}

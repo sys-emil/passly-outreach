@@ -1,0 +1,47 @@
+{
+  "verein": {
+    "name": "StuDnD",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://studnd.org/",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Website studnd.org zeigte beim Abruf nur den Titel „StuDnD | MUC“, ohne Termine, Tickets oder Kontakt.",
+    "quellen": [
+      "https://studnd.org/"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "studnd.club löst laut Vorlauf nicht auf, studnd.org (laut Vorlauf von sv.tum.de verlinkt) liefert ohne JavaScript nur den Titel; auch /events, /ball, /workshops und /contact zeigten dasselbe. Ball und Workshops stammen allein aus dem Fundlauf. Eine Websuche ohne Treffer zu StuDnD.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://studnd.org/"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://studnd.org/"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {}
+    }
+  }
+}

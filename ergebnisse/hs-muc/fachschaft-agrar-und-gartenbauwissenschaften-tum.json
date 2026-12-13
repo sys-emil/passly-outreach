@@ -1,0 +1,68 @@
+{
+  "verein": {
+    "name": "Fachschaft Agrar- und Gartenbauwissenschaften TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.sv.tum.de/fsagrar/startseite/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "StudiTUM (Schneeball 2026)",
+    "kapazitaet": null,
+    "instagram": "fsagrar",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft (offizielle Anfragen)",
+      "kontakt": "agrar.fs@ls.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Fachschaftsseite zeigt den „Schneeball“ am 11.01.2026 im StudiTUM, nennt dazu aber weder Preis noch Ticketweg; der Terminkalender ist leer.",
+    "quellen": [
+      "https://www.sv.tum.de/fsagrar/startseite/",
+      "https://www.sv.tum.de/fsagrar/veranstaltungen/",
+      "https://www.sv.tum.de/fsagrar/terminkalender/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.sv.tum.de/fsagrar/startseite/",
+      "https://www.sv.tum.de/fsagrar/veranstaltungen/",
+      "https://www.sv.tum.de/fsagrar/terminkalender/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Schneeball läuft offenbar jährlich (14.12.2023, 11.12.2024, 11.01.2026); für diesen Winter ist auf den Seiten nichts angekündigt. Ein Hoffest in Dürnast ist nicht erwähnt. Vierter Abruf war die sv.tum.de-Startseite ohne Fachschaftsangaben (nicht als Quelle geführt). Die AStA-Vorverkaufsseite (sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/) wurde einmal gemeinsam für alle sechs Aufträge gelesen: Dort gibt es laut Text auch VVK-Karten für diverse Fachschaftspartys (genannt: esp, Unity, Brückenfest, MeUp), diese Fachschaft ist nicht genannt, deshalb nicht als manuell gewertet. ",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.sv.tum.de/fsagrar/startseite/",
+      "https://www.sv.tum.de/fsagrar/veranstaltungen/",
+      "https://www.sv.tum.de/fsagrar/terminkalender/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.sv.tum.de/fsagrar/startseite/",
+          "https://www.sv.tum.de/fsagrar/veranstaltungen/",
+          "https://www.sv.tum.de/fsagrar/terminkalender/"
+        ],
+        "ansprechperson": [
+          "https://www.sv.tum.de/fsagrar/startseite/",
+          "https://www.sv.tum.de/fsagrar/veranstaltungen/",
+          "https://www.sv.tum.de/fsagrar/terminkalender/"
+        ]
+      }
+    }
+  }
+}

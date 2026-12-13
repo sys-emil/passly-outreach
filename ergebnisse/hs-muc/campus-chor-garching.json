@@ -1,0 +1,54 @@
+{
+  "verein": {
+    "name": "Campus-Chor Garching",
+    "ort": "Garching",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.ccg.tum.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Bürgerhaus Garching; Laudatekirche Garching",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Terminseite (Stand 13.10.2026) listet zuletzt das Jubiläumskonzert am 12.11.2026 im Bürgerhaus Garching und am 21.11.2026 in Landshut, ohne Angaben zu Eintritt, Tickets oder Reservierung; ein neuer Termin steht nicht dort.",
+    "quellen": [
+      "https://www.ccg.tum.de/",
+      "https://www.ccg.tum.de/index.php/termine",
+      "https://www.ccg.tum.de/index.php/impressum"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Funktionsadresse nur per JavaScript sichtbar (Spamschutz), deshalb ansprechperson = null. Kein Instagram auf den gelesenen Seiten. Laut Terminseite stehen Details in der Konzertmeister-App (Chorverwaltung, kein Ticketanbieter). Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.ccg.tum.de/",
+      "https://www.ccg.tum.de/index.php/termine",
+      "https://www.ccg.tum.de/index.php/impressum"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://www.ccg.tum.de/",
+      "https://www.ccg.tum.de/index.php/termine",
+      "https://www.ccg.tum.de/index.php/impressum"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {},
+      "sicherheit_vorher": "mittel"
+    }
+  }
+}

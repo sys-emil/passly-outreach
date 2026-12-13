@@ -1,0 +1,50 @@
+{
+  "verein": {
+    "name": "Fachschaft MUC.DAI HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://fs-mucdai.de",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "N-Bau, Infanteriestraße 13, München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": "Glühweinrave am 18.12.2026, 19 bis 2 Uhr, N-Bau (Christmas themed Techno)",
+    "beobachtung": "Glühweinrave am 18.12.2026 ab 19 Uhr im N-Bau; der StuVe-Kalender nennt weder Eintritt noch Tickets oder Anmeldung.",
+    "quellen": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "fs-mucdai.de am 13.12. weder per http noch https erreichbar (Zeitüberschreitung), www-Adresse ohne DNS-Eintrag. Deshalb vorverkauf unbekannt. Laut Fundlauf Instagram @fs_mucdai (nicht von einer Website verlinkt, daher nicht eingetragen). Glühweinwanderung mit FS06 war laut StuVe-Kalender am 1.12. Keine Funktionsadresse gefunden.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {}
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "verein": {
+    "name": "Fachschaft 06 Angewandte Naturwissenschaften und Mechatronik HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://www.fachschaft06.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Hörsaal G 0.01 (Weihnachtsvorlesung)",
+    "kapazitaet": null,
+    "instagram": "fachschaft06_hm",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft 06",
+      "kontakt": "kontakt@fachschaft06.de"
+    },
+    "naechstes_heimspiel": "Weihnachtsvorlesung am 16.12.2026, 15:00",
+    "beobachtung": "fachschaft06.de beschreibt wiederkehrende Formate wie PubQuiz, Beerpong-Turnier, Kastenlauf und Erstsemesterfahrt, nennt dazu aber weder Preis noch Anmeldeweg.",
+    "sicherheit": "niedrig",
+    "quellen": [
+      "https://www.fachschaft06.de/veranstaltungen",
+      "https://www.fachschaft06.de/",
+      "https://www.fachschaft06.de/party-und-plaene",
+      "https://www.fachschaft06.de/kontakt",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://www.fachschaft06.de/veranstaltungen",
+      "https://www.fachschaft06.de/",
+      "https://www.fachschaft06.de/party-und-plaene",
+      "https://www.fachschaft06.de/kontakt",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://stuve.hm.edu/kalender/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Terminliste und Kalender auf fachschaft06.de werden per JavaScript nachgeladen und waren nicht lesbar; ein Anmeldeweg könnte dort stehen. Termin der Weihnachtsvorlesung aus dem StuVe-Kalender. Glühweinwanderung (01.12., mit MUC.DAI) ist vorbei.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.fachschaft06.de/veranstaltungen",
+      "https://www.fachschaft06.de/",
+      "https://www.fachschaft06.de/party-und-plaene",
+      "https://www.fachschaft06.de/kontakt",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.fachschaft06.de/veranstaltungen",
+          "https://www.fachschaft06.de/",
+          "https://www.fachschaft06.de/party-und-plaene",
+          "https://www.fachschaft06.de/kontakt",
+          "https://stuve.hm.edu/fachschaften/"
+        ],
+        "ansprechperson": [
+          "https://www.fachschaft06.de/veranstaltungen",
+          "https://www.fachschaft06.de/",
+          "https://www.fachschaft06.de/party-und-plaene",
+          "https://www.fachschaft06.de/kontakt",
+          "https://stuve.hm.edu/fachschaften/"
+        ]
+      }
+    }
+  }
+}

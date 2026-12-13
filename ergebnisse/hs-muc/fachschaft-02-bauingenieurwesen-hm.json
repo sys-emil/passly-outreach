@@ -1,0 +1,77 @@
+{
+  "verein": {
+    "name": "Fachschaft 02 Bauingenieurwesen HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://fachschaftbau.wordpress.com",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Subaula am Campus Karlstraße",
+    "kapazitaet": null,
+    "instagram": "bauingenieurwesenhm",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft 02 Bauingenieurwesen",
+      "kontakt": "fachschaftbau02@gmail.com"
+    },
+    "naechstes_heimspiel": "Glühweinparty Karlstraße am 17.12.2026, 17:30–23:30 (mit FS01 und FS08)",
+    "beobachtung": "Die Glühweinparty am 17.12. steht im StuVe-Kalender ohne Preis oder Ticketweg; die eigene Website der Fachschaft hat ihren letzten Beitrag vom 27.09.2022.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://fachschaftbau.wordpress.com/",
+      "https://fachschaftbau.wordpress.com/exkursionen/",
+      "https://fachschaftbau.wordpress.com/about/",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/fachschaften/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://fachschaftbau.wordpress.com/",
+      "https://fachschaftbau.wordpress.com/exkursionen/",
+      "https://fachschaftbau.wordpress.com/about/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Instagram: Die StuVe-Übersicht verlinkt bauingenieurwesenhm, die veraltete eigene Website dagegen fk02_bau. Übernommen ist der Handle der StuVe-Übersicht.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fachschaftbau.wordpress.com/",
+      "https://fachschaftbau.wordpress.com/exkursionen/",
+      "https://fachschaftbau.wordpress.com/about/",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://fachschaftbau.wordpress.com/",
+          "https://fachschaftbau.wordpress.com/exkursionen/",
+          "https://fachschaftbau.wordpress.com/about/",
+          "https://stuve.hm.edu/fachschaften/"
+        ],
+        "instagram": [
+          "https://stuve.hm.edu/fachschaften/"
+        ]
+      }
+    }
+  }
+}

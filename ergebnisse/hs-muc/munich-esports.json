@@ -1,0 +1,70 @@
+{
+  "verein": {
+    "name": "Munich eSports",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://munich-esports.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Haus der Jugendarbeit (Super Smash Bros Weekly)",
+    "kapazitaet": null,
+    "instagram": "munichesports",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand (Munich eSports e.V.)",
+      "kontakt": "vorstand@munich-esports.de"
+    },
+    "naechstes_heimspiel": "Super Smash Bros Weekly („MEW“), jeden Mittwoch (ohne einzelnes Datum)",
+    "beobachtung": "Zum Super-Smash-Bros-Weekly kommen laut munich-esports.de jeden Mittwoch 20 bis 40 Spieler ins Haus der Jugendarbeit; Startgeld oder Anmeldeweg nennt die Eventseite nicht.",
+    "quellen": [
+      "https://munich-esports.de/",
+      "https://munich-esports.de/events/",
+      "https://munich-esports.de/kontakt/",
+      "https://munich-esports.de/impressum/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://munich-esports.de/",
+      "https://munich-esports.de/events/",
+      "https://munich-esports.de/kontakt/",
+      "https://munich-esports.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Nur wiederkehrende Formate (Gaming-Abend alle zwei Wochen samstags, Stammtisch am zweiten Freitag im Monat, Weekly), keine datierten Turniere oder Public Viewings mit Tickets. Die Weekly-Unterseite /teams/super-smash-bros/ (könnte ein Startgeld nennen) und /mitglied-werden/ wurden nicht gelesen. Das im Vorlauf gefundene Google-Formular stammt vom Streamerprogramm und ist keine Event-Anmeldung, daher nicht mehr „manuell“. Allgemeine Adresse: info@munich-esports.de.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://munich-esports.de/",
+      "https://munich-esports.de/events/",
+      "https://munich-esports.de/kontakt/",
+      "https://munich-esports.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://munich-esports.de/",
+          "https://munich-esports.de/events/",
+          "https://munich-esports.de/kontakt/",
+          "https://munich-esports.de/impressum/"
+        ],
+        "ansprechperson": [
+          "https://munich-esports.de/impressum/"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Campus Cneipe C2 Garching",
+    "ort": "Garching",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.c2.tum.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "CampusCneipe C2, Boltzmannstraße 19, 85748 Garching (Mensagebäude)",
+    "kapazitaet": 200,
+    "instagram": "campus_cneipe",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Event-Anfragen (Studentische Initiative Campusleben Garching e.V.)",
+      "kontakt": "event@campus-cneipe.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die C2 nennt Platz für bis zu 200 Stehgäste bei größeren Partys und vermietet für 150 € plus Personalkosten; auf Start-, Kontakt-, Impressums- und Mietseite stehen weder Termine noch ein Ticket- oder Anmeldeweg.",
+    "quellen": [
+      "https://www.c2.tum.de/",
+      "https://www.c2.tum.de/kontakt",
+      "https://www.c2.tum.de/impressum",
+      "https://www.c2.tum.de/mieten"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.c2.tum.de/",
+      "https://www.c2.tum.de/kontakt",
+      "https://www.c2.tum.de/impressum",
+      "https://www.c2.tum.de/mieten"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "/events lädt per JavaScript und war laut Vorlauf leer, die Termine der C2 sind also nicht geprüft. Sitzplätze rund 80 bis 90, Stehplätze bis 200 (kapazitaet = 200). Sonstige Anfragen: info@campus-cneipe.de. Laut der bei Fachschaft MPIC gelesenen UNITY-Seite ist die C2 eine der Vorverkaufsstellen (bar).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.c2.tum.de/",
+      "https://www.c2.tum.de/kontakt",
+      "https://www.c2.tum.de/impressum",
+      "https://www.c2.tum.de/mieten"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.c2.tum.de/",
+          "https://www.c2.tum.de/kontakt",
+          "https://www.c2.tum.de/impressum",
+          "https://www.c2.tum.de/mieten"
+        ],
+        "ansprechperson": [
+          "https://www.c2.tum.de/kontakt"
+        ],
+        "kapazitaet": [
+          "https://www.c2.tum.de/mieten"
+        ]
+      }
+    }
+  }
+}

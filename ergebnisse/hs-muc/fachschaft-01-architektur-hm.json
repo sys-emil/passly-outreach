@@ -1,0 +1,70 @@
+{
+  "verein": {
+    "name": "Fachschaft 01 Architektur HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://ar.hm.edu/fakultaet/fachschaft.de.html",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Subaula am Campus Karlstraße",
+    "kapazitaet": null,
+    "instagram": "fachschaftarchitektur",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft 01 Architektur",
+      "kontakt": "fachschaft.fk01@gmail.com"
+    },
+    "naechstes_heimspiel": "Glühweinparty Karlstraße am 17.12.2026, 17:30–23:30 (mit FS02 und FS08)",
+    "beobachtung": "Die Glühweinparty der Fachschaften 01, 02 und 08 am 17.12. in der Subaula steht im StuVe-Kalender ohne Eintrittspreis, Anmeldung oder Ticketlink.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://ar.hm.edu/fakultaet/fachschaft.de.html",
+      "https://stuve.hm.edu/fachschaften/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 8,
+    "quellen_belegt": [
+      "https://ar.hm.edu/fakultaet/fachschaft.de.html",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Keine eigene Website; als website die Fachschaftsseite der Fakultät. Sie nennt außerdem eine Semester-Opening-Party im Herbst und die Absolventenfeier (mit Organisation und Catering), ohne Ticketangaben. Zwei Erstsemester-Broschüren aus der Suche lieferten HTTP 404. Raumangaben widersprechen sich (Fakultätsseite F 4.14, StuVe K 414).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://ar.hm.edu/fakultaet/fachschaft.de.html",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://ar.hm.edu/fakultaet/fachschaft.de.html",
+          "https://stuve.hm.edu/fachschaften/"
+        ],
+        "ansprechperson": [
+          "https://ar.hm.edu/fakultaet/fachschaft.de.html",
+          "https://stuve.hm.edu/fachschaften/"
+        ]
+      }
+    }
+  }
+}

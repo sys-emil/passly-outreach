@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "IKOM TUM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.ikom-tum.de",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "IKOM Bau: Audimax und Immatrikulationshalle, Arcisstraße 21",
+    "kapazitaet": null,
+    "instagram": "ikom.tum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Studierendenkontakt IKOM",
+      "kontakt": "studenteninfo@ikom-tum.de"
+    },
+    "naechstes_heimspiel": "Exkursion Wacker & Clariant am 14.–15.1.2027",
+    "beobachtung": "Für die Exkursion zu Wacker & Clariant am 14.–15.1.2027 läuft die Anmeldung laut Website über einen Link, der zu einem Microsoft-Forms-Formular weiterleitet; die nächste Messe ist die IKOM Bau am 25.–26.1.2027.",
+    "quellen": [
+      "https://www.ikom-tum.de/",
+      "https://www.ikom-tum.de/ikom",
+      "https://www.ikom-tum.de/about",
+      "https://ikom.link/exkursion"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.ikom-tum.de/",
+      "https://www.ikom-tum.de/ikom",
+      "https://www.ikom-tum.de/about"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "ikom.link/exkursion leitet auf https://forms.cloud.microsoft/e/zP5NwcGH1y weiter; der Formularinhalt lud nicht, Preis oder Gebühr der Exkursion daher unbekannt. Ob der Messebesuch frei und ohne Anmeldung ist, ließ sich nicht lesen (FAQ-Antworten fehlten im Abruf), deshalb eintritt_frei offen. Wie man sich zu Workshops anmeldet, steht auf den gelesenen Seiten nicht (dort nur ein Abo für Workshop-Infos). Seite nennt über 320 Unternehmen und rund 15.000 Besucher über die Foren hinweg. Ticketpreis: keiner gefunden. Fußzeile nennt als Betreiber einen Verein der Fachschaft Maschinenbau (Studiendruck), vor Ansprache prüfen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.ikom-tum.de/",
+      "https://www.ikom-tum.de/ikom",
+      "https://www.ikom-tum.de/about",
+      "https://ikom.link/exkursion"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://ikom.link/exkursion"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.ikom-tum.de/",
+          "https://www.ikom-tum.de/ikom",
+          "https://www.ikom-tum.de/about"
+        ],
+        "ansprechperson": [
+          "https://www.ikom-tum.de/",
+          "https://www.ikom-tum.de/ikom",
+          "https://www.ikom-tum.de/about"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}

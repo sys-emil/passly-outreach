@@ -1,0 +1,66 @@
+{
+  "verein": {
+    "name": "TSM Championship TUM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://miasantum.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "miasantum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand (Studylife München e.V.)",
+      "kontakt": "miasantum@gmail.com"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Für die Euromasters der WHU (5.–7.11.2026) konnte man sich bei Mia san TUM bis 4.10. über ein Formular auf miasantum.de bewerben; Teilnahmegebühr oder Zahlweg nennt die Seite nicht.",
+    "quellen": [
+      "https://miasantum.de/",
+      "https://miasantum.de/bewerben/",
+      "https://miasantum.de/impressum/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://miasantum.de/",
+      "https://miasantum.de/bewerben/",
+      "https://miasantum.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Name „TSM Championship“ kommt auf den gelesenen Seiten nicht vor. Mia san TUM stellt die TUM-Delegation für Turniere anderer Hochschulen; ein eigenes Event mit Eintritt oder Startgeld ist nicht belegt, ein nächstes Event nicht genannt. „manuell“ bezieht sich auf das Bewerbungsformular. ?page_id=76 und ?page_id=79 liefern 404 (ein Abruf davon mitgezählt), /cheerleading/ wurde nicht gelesen. | Korrektur beim Zusammenführen (2026-12-13): vorverkauf manuell → keine_angabe, weil das Formular eine Bewerbung für die TUM-Delegation zu fremden Turnieren ist, kein Ticketweg eines eigenen Events (Regel in recherche.md).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://miasantum.de/",
+      "https://miasantum.de/bewerben/",
+      "https://miasantum.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://miasantum.de/",
+          "https://miasantum.de/bewerben/",
+          "https://miasantum.de/impressum/"
+        ],
+        "ansprechperson": [
+          "https://miasantum.de/impressum/"
+        ]
+      }
+    }
+  }
+}

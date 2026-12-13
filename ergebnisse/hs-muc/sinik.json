@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "Sinik",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://sinik-munich.de/WER-WIR-SIND/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Allgemeiner Kontakt der Gruppe",
+      "kontakt": "info@sinik-munich.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Sinik bietet laut Website seit 2004 Workshops zur interkulturellen Sensibilisierung an; Termine, Preise und ein Anmeldeweg für einzelne Workshops stehen nicht auf den Seiten, nur ein allgemeines Kontaktformular.",
+    "quellen": [
+      "https://sinik-munich.de/WER-WIR-SIND/",
+      "https://sinik-munich.de/WAS-WIR-BIETEN/",
+      "https://sinik-munich.de/KONTAKT/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://sinik-munich.de/WER-WIR-SIND/",
+      "https://sinik-munich.de/WAS-WIR-BIETEN/",
+      "https://sinik-munich.de/KONTAKT/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kein Instagram verlinkt (nur Facebook und LinkedIn, nicht gelesen). Die Workshops wirken wie Trainings auf Anfrage, nicht wie Events mit Tickets; als Passly-Kunde unwahrscheinlich.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://sinik-munich.de/WER-WIR-SIND/",
+      "https://sinik-munich.de/WAS-WIR-BIETEN/",
+      "https://sinik-munich.de/KONTAKT/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://sinik-munich.de/WER-WIR-SIND/",
+          "https://sinik-munich.de/WAS-WIR-BIETEN/",
+          "https://sinik-munich.de/KONTAKT/"
+        ]
+      }
+    }
+  }
+}

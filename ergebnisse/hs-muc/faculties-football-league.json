@@ -1,0 +1,77 @@
+{
+  "verein": {
+    "name": "Faculties Football League",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://facultiesfootballleague.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Eigene App „Touch Grass“ (Zahlung über Stripe)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 2.99,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "ffl_munich",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Studentischer Vorstand / Support (Faculties Football League e.V.)",
+      "kontakt": "support@facultiesfootballleague.de"
+    },
+    "naechstes_heimspiel": "Winterturnier in Planung (Termine noch offen)",
+    "beobachtung": "Die FFL verlangt laut FAQ einen Season Pass für 2,99 € je Spieler und Saison, bezahlt über Stripe in der eigenen App; die Termine für das geplante Winterturnier stehen noch nicht fest.",
+    "quellen": [
+      "https://facultiesfootballleague.de/",
+      "https://facultiesfootballleague.de/winter-terms",
+      "https://facultiesfootballleague.de/contact",
+      "https://facultiesfootballleague.de/faq"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://facultiesfootballleague.de/",
+      "https://facultiesfootballleague.de/contact",
+      "https://facultiesfootballleague.de/faq"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Preis ist Startgeld je Spieler (Sommersaison 2026), kein Eintritt und keine Teamgebühr; für das Winterturnier ist kein Preis genannt. Anmeldung mit Hochschul-Login (DFN-AAI), mindestens 20 Spieler je Team. Spielfelder buchen und bezahlen die Teams selbst. Zuschauer-Eintritt wird nicht erwähnt. Das Formular auf der Startseite sucht nur Helfer. Anmeldung und Zahlung sind damit bereits selbst gelöst.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://facultiesfootballleague.de/",
+      "https://facultiesfootballleague.de/winter-terms",
+      "https://facultiesfootballleague.de/contact",
+      "https://facultiesfootballleague.de/faq"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://facultiesfootballleague.de/winter-terms"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://facultiesfootballleague.de/",
+          "https://facultiesfootballleague.de/faq"
+        ],
+        "instagram": [
+          "https://facultiesfootballleague.de/",
+          "https://facultiesfootballleague.de/contact",
+          "https://facultiesfootballleague.de/faq"
+        ],
+        "ansprechperson": [
+          "https://facultiesfootballleague.de/contact"
+        ],
+        "anbieter": [
+          "https://facultiesfootballleague.de/faq"
+        ]
+      }
+    }
+  }
+}

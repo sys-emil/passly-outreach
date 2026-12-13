@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "Munich Animal Rights Club (MARC)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.municharc.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "StudiTUM am TUM-Stammgelände, Raum 1.01",
+    "kapazitaet": null,
+    "instagram": "municharc",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Allgemeiner Kontakt des Clubs",
+      "kontakt": "info@municharc.de"
+    },
+    "naechstes_heimspiel": "MARC Monday (Arbeitstreffen) am 14.12.2026, 18:30",
+    "beobachtung": "Als nächstes Event steht nur der „MARC Monday“ am 14.12. um 18:30 im StudiTUM auf der Website; laut Startseite kann man einfach vorbeikommen, das verlinkte Google-Formular steht unter „Join us!“.",
+    "quellen": [
+      "https://www.municharc.de/",
+      "https://www.municharc.de/events.html"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.municharc.de/",
+      "https://www.municharc.de/events.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Vorschlag „manuell“ verworfen: das Google-Formular dient dem Beitritt, nicht der Eventanmeldung. Keine Preise genannt. Nebenbefund: der Mail-Link hinter „info@municharc.de“ zeigt laut Abruf auf donate@yourwebsite.com (Vorlagenrest), Adresse also abtippen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.municharc.de/",
+      "https://www.municharc.de/events.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.municharc.de/",
+          "https://www.municharc.de/events.html"
+        ],
+        "ansprechperson": [
+          "https://www.municharc.de/",
+          "https://www.municharc.de/events.html"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "verein": {
+    "name": "Fachschaft Architektur TUM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.fachschaft-architektur.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "fachschaft.architektur",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft, allgemeiner Kontakt",
+      "kontakt": "info@fachschaft-architektur.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Für den TuesdayTreff (jeden zweiten Dienstag) läuft die Anmeldung laut Fachschaftsseite über ein Google-Formular; Sommerfest und Glühweinfest sind ohne Datum und Eintrittsangabe beschrieben.",
+    "quellen": [
+      "https://www.fachschaft-architektur.de/",
+      "https://www.fachschaft-architektur.de/aktuelles",
+      "https://www.fachschaft-architektur.de/fachschaft",
+      "https://www.fachschaft-architektur.de/anmeldung/archicad"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.fachschaft-architektur.de/fachschaft"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.fachschaft-architektur.de/aktuelles",
+      "https://www.fachschaft-architektur.de/anmeldung/archicad"
+    ],
+    "notiz": "manuell stützt sich auf den TuesdayTreff (Skillshare-Abend), nicht auf eine Party; ob er Eintritt kostet, steht nicht da. Kein Party-Vorverkauf auf den gelesenen Seiten. Nur aus Suchtreffern: Das AStA-Büro der SV TUM verkauft Karten für Partys der Studierendenvertretungen (https://www.sv.tum.de/en/service/kartenvorverkauf/); dass die FS Architektur das nutzt, ist nicht belegt. Kein kommendes Event mit Datum auf /aktuelles. Kurse (ArchiCAD) mit eigenem Anmeldeformular auf der Website. Eine Suche, vier Abrufe.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.fachschaft-architektur.de/",
+      "https://www.fachschaft-architektur.de/aktuelles",
+      "https://www.fachschaft-architektur.de/fachschaft",
+      "https://www.fachschaft-architektur.de/anmeldung/archicad"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://www.fachschaft-architektur.de/"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.fachschaft-architektur.de/fachschaft"
+        ],
+        "ansprechperson": [
+          "https://www.fachschaft-architektur.de/fachschaft"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Fusian Dance Crew",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://fusiandance.github.io/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "fusiandance",
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "fusianmunich@gmail.com"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Fusian nennt auf der Website „Annual showcases“, führt aber weder Termin noch Eintritt oder Tickets dafür auf; der letzte belegte Auftritt war bei der Frühlingsfest-Gala der CSSA München am 31.1.2026.",
+    "quellen": [
+      "https://fusiandance.github.io/",
+      "https://fusiandance.github.io/events/",
+      "https://fusiandance.github.io/about",
+      "https://fusiandance.github.io/audition"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://fusiandance.github.io/",
+      "https://fusiandance.github.io/events/",
+      "https://fusiandance.github.io/about",
+      "https://fusiandance.github.io/audition"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Eigene Showcases werden nur als Stichwort genannt, Ort und Eintritt fehlen; Tanzabende kommen nicht vor. Das Google-Formular auf /audition ist eine Bewerbung zum Vortanzen, keine Event-Anmeldung. Der „Upcoming“-Eintrag (Club Fair Garching, 21.10.2026) ist vorbei. Drei ältere Events auf /events sind eingeklappt und wurden nicht gelesen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fusiandance.github.io/",
+      "https://fusiandance.github.io/events/",
+      "https://fusiandance.github.io/about",
+      "https://fusiandance.github.io/audition"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://fusiandance.github.io/",
+          "https://fusiandance.github.io/events/",
+          "https://fusiandance.github.io/about",
+          "https://fusiandance.github.io/audition"
+        ],
+        "ansprechperson": [
+          "https://fusiandance.github.io/",
+          "https://fusiandance.github.io/events/",
+          "https://fusiandance.github.io/about",
+          "https://fusiandance.github.io/audition"
+        ]
+      }
+    }
+  }
+}

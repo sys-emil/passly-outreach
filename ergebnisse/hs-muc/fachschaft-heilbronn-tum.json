@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Fachschaft Heilbronn TUM",
+    "ort": "Heilbronn",
+    "land": "BW",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://hn.fs.tum.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Mobilat Club (Winter Semester Opening Party)",
+    "kapazitaet": null,
+    "instagram": "tum.fs.hn",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft Heilbronn (allgemein)",
+      "kontakt": "contact@hn.fs.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Winter Semester Opening Party am 10.10.2026 ab 22 Uhr im Mobilat Club steht auf hn.fs.tum.de ohne Preis, Ticketlink oder Anmeldung.",
+    "quellen": [
+      "https://hn.fs.tum.de/",
+      "https://hn.fs.tum.de/events/",
+      "https://hn.fs.tum.de/events/erstiwoche-2026-opening-party/",
+      "https://hn.fs.tum.de/services/tumshop"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://hn.fs.tum.de/",
+      "https://hn.fs.tum.de/events/",
+      "https://hn.fs.tum.de/events/erstiwoche-2026-opening-party/",
+      "https://hn.fs.tum.de/services/tumshop"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kein kommendes Event mit Datum erkennbar. Ob der Club den Eintritt kassiert, steht nicht da. Ein Abruf von /kontakt/ lief in eine 404, deshalb 5 Schritte. Die Erstiwochen-Programmseite (/en/studium/studienbeginn/erstiwoche/) und die übrigen Event-Detailseiten wurden nicht gelesen. Die AStA-Vorverkaufsseite (sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/) wurde einmal gemeinsam für alle sechs Aufträge gelesen: Dort gibt es laut Text auch VVK-Karten für diverse Fachschaftspartys (genannt: esp, Unity, Brückenfest, MeUp), diese Fachschaft ist nicht genannt, deshalb nicht als manuell gewertet. ",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://hn.fs.tum.de/",
+      "https://hn.fs.tum.de/events/",
+      "https://hn.fs.tum.de/events/erstiwoche-2026-opening-party/",
+      "https://hn.fs.tum.de/services/tumshop"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://hn.fs.tum.de/",
+          "https://hn.fs.tum.de/events/",
+          "https://hn.fs.tum.de/events/erstiwoche-2026-opening-party/",
+          "https://hn.fs.tum.de/services/tumshop"
+        ],
+        "ansprechperson": [
+          "https://hn.fs.tum.de/",
+          "https://hn.fs.tum.de/events/",
+          "https://hn.fs.tum.de/events/erstiwoche-2026-opening-party/",
+          "https://hn.fs.tum.de/services/tumshop"
+        ]
+      }
+    }
+  }
+}

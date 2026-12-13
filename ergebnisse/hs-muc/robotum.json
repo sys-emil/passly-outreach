@@ -1,0 +1,55 @@
+{
+  "verein": {
+    "name": "RoboTUM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.robotum.info",
+    "vorverkauf": "anbieter",
+    "anbieter": "Luma",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Zentrum München (genaue Adresse nur für Angemeldete)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "RoboTUM hat „Europe Embodied – The Summit“ am 26.6.2026 mit START Munich und ESRA veranstaltet; die Anmeldung lief über Luma, die Seite zeigt „1,059 Went“ und keine Preise.",
+    "quellen": [
+      "https://luma.com/ee26-summit",
+      "https://www.tum.de/aktuelles/veranstaltungen/details/europe-embodied"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://luma.com/ee26-summit"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.tum.de/aktuelles/veranstaltungen/details/europe-embodied"
+    ],
+    "notiz": "robotum.info und robotum.info/events liefern nur den Seitentitel (JavaScript), daher kein Instagram, keine Funktionsadresse und kein kommender Termin. Der „Munich Robotics Summit“ aus dem Fundlauf kommt auf keiner gelesenen Seite vor; ob Europe Embodied sein Nachfolger ist, ist nicht belegt. Instagram europe_embodied gehört zum Festival, nicht zu RoboTUM. Ob der Summit Eintritt kostete, ist offen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://luma.com/ee26-summit",
+      "https://www.tum.de/aktuelles/veranstaltungen/details/europe-embodied"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://luma.com/ee26-summit"
+        ]
+      }
+    }
+  }
+}

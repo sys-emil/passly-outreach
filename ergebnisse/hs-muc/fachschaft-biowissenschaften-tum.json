@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Fachschaft Biowissenschaften TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.biowiss.fs.tum.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "fs_biowiss",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft (allgemein)",
+      "kontakt": "biowiss.fs@ls.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf Start-, News-, Kalender- und Kontaktseite von biowiss.fs.tum.de steht keine Party und nichts zu Tickets; die Kalenderseite meldet „Kein Kalender konfiguriert“.",
+    "quellen": [
+      "https://www.biowiss.fs.tum.de/",
+      "https://biowiss.fs.tum.de/kalender",
+      "https://biowiss.fs.tum.de/news",
+      "https://biowiss.fs.tum.de/kontakt"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.biowiss.fs.tum.de/",
+      "https://biowiss.fs.tum.de/kalender",
+      "https://biowiss.fs.tum.de/news",
+      "https://biowiss.fs.tum.de/kontakt"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die Biowiss-Party im Nachtcafé aus dem Fundlauf ist auf keiner gelesenen Seite erwähnt. Die Kontaktseite führt ein eigenes Ressort für Ersti-Veranstaltungen (nur mit Personen, nicht übernommen). Die AStA-Vorverkaufsseite (sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/) wurde einmal gemeinsam für alle sechs Aufträge gelesen: Dort gibt es laut Text auch VVK-Karten für diverse Fachschaftspartys (genannt: esp, Unity, Brückenfest, MeUp), diese Fachschaft ist nicht genannt, deshalb nicht als manuell gewertet. ",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.biowiss.fs.tum.de/",
+      "https://biowiss.fs.tum.de/kalender",
+      "https://biowiss.fs.tum.de/news",
+      "https://biowiss.fs.tum.de/kontakt"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.biowiss.fs.tum.de/",
+          "https://biowiss.fs.tum.de/kalender",
+          "https://biowiss.fs.tum.de/news",
+          "https://biowiss.fs.tum.de/kontakt"
+        ],
+        "ansprechperson": [
+          "https://www.biowiss.fs.tum.de/",
+          "https://biowiss.fs.tum.de/kalender",
+          "https://biowiss.fs.tum.de/news",
+          "https://biowiss.fs.tum.de/kontakt"
+        ]
+      }
+    }
+  }
+}

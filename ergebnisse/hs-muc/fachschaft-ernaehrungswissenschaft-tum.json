@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Fachschaft Ernährungswissenschaft TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.erni.fs.tum.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "tum_ernie",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft (Partys, Veranstaltungen, Erstsemesterevents)",
+      "kontakt": "ernoek@fs.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Laut erni.fs.tum.de findet einmal im Semester die „Ernie-Party“ statt; Termin, Preis und ein Ticketweg stehen auf den gelesenen Seiten nicht.",
+    "quellen": [
+      "https://www.erni.fs.tum.de/",
+      "https://www.erni.fs.tum.de/events/",
+      "https://www.erni.fs.tum.de/events/2022/ernie-partys/",
+      "https://www.erni.fs.tum.de/fs/ueber-uns/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.erni.fs.tum.de/",
+      "https://www.erni.fs.tum.de/events/",
+      "https://www.erni.fs.tum.de/events/2022/ernie-partys/",
+      "https://www.erni.fs.tum.de/fs/ueber-uns/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die Party-Seite stammt von 2022 (geändert 17.11.2023) und nennt als mögliche Orte Club, Prüfungszelte oder Mensa; Nachtcafé kommt nicht vor, deshalb halle leer. Erwähnt werden nur Helferschichten (Kasse, Bar, Garderobe). Die AStA-Vorverkaufsseite (sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/) wurde einmal gemeinsam für alle sechs Aufträge gelesen: Dort gibt es laut Text auch VVK-Karten für diverse Fachschaftspartys (genannt: esp, Unity, Brückenfest, MeUp), diese Fachschaft ist nicht genannt, deshalb nicht als manuell gewertet. ",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.erni.fs.tum.de/",
+      "https://www.erni.fs.tum.de/events/",
+      "https://www.erni.fs.tum.de/events/2022/ernie-partys/",
+      "https://www.erni.fs.tum.de/fs/ueber-uns/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.erni.fs.tum.de/",
+          "https://www.erni.fs.tum.de/events/",
+          "https://www.erni.fs.tum.de/events/2022/ernie-partys/",
+          "https://www.erni.fs.tum.de/fs/ueber-uns/"
+        ],
+        "ansprechperson": [
+          "https://www.erni.fs.tum.de/",
+          "https://www.erni.fs.tum.de/events/",
+          "https://www.erni.fs.tum.de/events/2022/ernie-partys/",
+          "https://www.erni.fs.tum.de/fs/ueber-uns/"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "Japanese Culture Club München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://jacc-munich.de",
+    "vorverkauf": "eintritt_frei",
+    "anbieter": null,
+    "eintritt_frei": true,
+    "ticketpreis_eur": null,
+    "halle": "Campus Cneipe C2 (Karaoke am 17.12.)",
+    "kapazitaet": null,
+    "instagram": "jacc.muenchen",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand (Japanese Culture Club Munich e.V.)",
+      "kontakt": "contact-us@jacc-munich.de"
+    },
+    "naechstes_heimspiel": "JACC Karaoke / C2 Börsensaufen am 17.12.2026, 18–22 Uhr",
+    "beobachtung": "Für den 17.12. (Karaoke in der Campus Cneipe C2, 18–22 Uhr) und den 18.12. (Jahresabschluss nur für Organisatoren und Mitglieder) steht im orbi-Kalender des JaCC jeweils „Free“.",
+    "quellen": [
+      "https://jacc-munich.de/",
+      "https://jacc-munich.de/events/",
+      "https://orbi.io/de/en/organizations/jacc-munich.358096be-df04-482d-9b86-d57c7cecf18a",
+      "https://jacc-munich.de/impressum"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://jacc-munich.de/",
+      "https://jacc-munich.de/events/",
+      "https://orbi.io/de/en/organizations/jacc-munich.358096be-df04-482d-9b86-d57c7cecf18a",
+      "https://jacc-munich.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Termine stehen nicht auf der eigenen Website, sondern in der App orbi (laut Website) und auf Instagram. Im Kalender war kein Anmelde- oder Bezahlknopf sichtbar; die einzelnen Eventseiten und vergangene Events wurden nicht gelesen, eine Anmeldung über orbi ist also möglich. Das Jahr 2026 ist erschlossen, der Kalender nennt nur Tag und Monat. Es gibt eine JaCC-Mitgliedschaft über orbi. Bezahlte Events sind nicht belegt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://jacc-munich.de/",
+      "https://jacc-munich.de/events/",
+      "https://orbi.io/de/en/organizations/jacc-munich.358096be-df04-482d-9b86-d57c7cecf18a",
+      "https://jacc-munich.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://jacc-munich.de/",
+          "https://jacc-munich.de/events/",
+          "https://orbi.io/de/en/organizations/jacc-munich.358096be-df04-482d-9b86-d57c7cecf18a",
+          "https://jacc-munich.de/impressum"
+        ],
+        "ansprechperson": [
+          "https://orbi.io/de/en/organizations/jacc-munich.358096be-df04-482d-9b86-d57c7cecf18a",
+          "https://jacc-munich.de/impressum"
+        ],
+        "vorverkauf": [
+          "https://orbi.io/de/en/organizations/jacc-munich.358096be-df04-482d-9b86-d57c7cecf18a",
+          "https://jacc-munich.de/impressum"
+        ]
+      }
+    }
+  }
+}

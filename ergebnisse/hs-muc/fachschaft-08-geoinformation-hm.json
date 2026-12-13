@@ -1,0 +1,72 @@
+{
+  "verein": {
+    "name": "Fachschaft 08 Geoinformation HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://geo.hm.edu/studierende/fachschaft/fachschaft.de.html",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Subaula am Campus Karlstraße",
+    "kapazitaet": null,
+    "instagram": "fachschaft_08",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft 08",
+      "kontakt": "fachschaft-fk08@hm.edu"
+    },
+    "naechstes_heimspiel": "Glühweinparty Karlstraße am 17.12.2026, 17:30–23:30 (mit FS01 und FS02)",
+    "beobachtung": "Die Fachschaft 08 führt auf ihrer Seite eine Semesteropening-Party mit FK01 und FK02 und eine Alumnifeier auf; dort und beim Kalendereintrag zur Glühweinparty am 17.12. steht kein Preis oder Ticketweg.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://geo.hm.edu/studierende/index.de.html",
+      "https://geo.hm.edu/studierende/fachschaft/fachschaft.de.html",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/fachschaften/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://geo.hm.edu/studierende/fachschaft/fachschaft.de.html",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://geo.hm.edu/studierende/index.de.html",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. fachschaft08.de war im Vorlauf nicht auflösbar (ENOTFOUND), wird aber noch auf der StuVe-Übersicht verlinkt; als website die Seite auf geo.hm.edu.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://geo.hm.edu/studierende/index.de.html",
+      "https://geo.hm.edu/studierende/fachschaft/fachschaft.de.html",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://geo.hm.edu/studierende/fachschaft/fachschaft.de.html",
+          "https://stuve.hm.edu/fachschaften/"
+        ],
+        "instagram": [
+          "https://stuve.hm.edu/fachschaften/"
+        ]
+      }
+    }
+  }
+}

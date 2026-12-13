@@ -13,7 +13,9 @@ export function bewerte(r) {
     case 'keiner': add(40, 'nur Abendkasse'); break;
     case 'manuell': add(35, 'Vorverkauf per Mail/Telefon/Liste'); break;
     // Wer einen Shop hat, verlinkt ihn; eine Vereinsseite ohne jedes Wort zu Tickets ist fast immer Abendkasse.
-    case 'keine_angabe': add(30, 'Website ohne Ticketangabe, kein Shop verlinkt'); break;
+    // Hochschulgruppen (seit 2026-12-13) kündigen Events meist nur auf Instagram an: eine leere Website ist dort
+    // kaum ein Hinweis auf eine Lücke. Mit +30 lagen 2026-12-13 zwölf Gruppen ohne jeden Beleg gleichauf mit echten Lücken.
+    case 'keine_angabe': r.verein.sport === 'Hochschule' ? add(15, 'Website ohne Ticketangabe (Hochschulgruppe, Events oft nur auf Instagram)') : add(30, 'Website ohne Ticketangabe, kein Shop verlinkt'); break;
     case 'unbekannt': add(15, 'Vorverkauf nicht feststellbar'); break;
     // −15 statt 0 (2026-11-13, ProB): mit bekannter Kapazität kam ein Verein mit Shop sonst über die Entwurfsschwelle.
     case 'anbieter': add(-15, `verkauft bereits online (${e.anbieter ?? 'Anbieter unbekannt'})`); break;

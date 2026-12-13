@@ -1,0 +1,70 @@
+{
+  "verein": {
+    "name": "Fachschaft Landschaft TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "landschaft.plus",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft (allgemeine Anfragen)",
+      "kontakt": "landschaft.fs@ls.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf den gelesenen Seiten der Fachschaft Landschaft steht weder ein Fasching noch eine andere Party und nichts zu Tickets oder Anmeldung.",
+    "quellen": [
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/fachschaft/kontakt/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/leben/leben-in-muenchen/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/fachschaft/kontakt/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/leben/leben-in-muenchen/"
+    ],
+    "notiz": "Der Landespfleger-Fasching aus dem Fundlauf ist nicht erwähnt, auch die Zuordnung zur Fachschaft bleibt ungeklärt. Die Startseite nennt AGs für Veranstaltungen ohne Kontakt. Instagram ist der naheliegende nächste Blick. Die AStA-Vorverkaufsseite (sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/) wurde einmal gemeinsam für alle sechs Aufträge gelesen: Dort gibt es laut Text auch VVK-Karten für diverse Fachschaftspartys (genannt: esp, Unity, Brückenfest, MeUp), diese Fachschaft ist nicht genannt, deshalb nicht als manuell gewertet. ",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/fachschaft/kontakt/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/leben/leben-in-muenchen/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+          "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/fachschaft/kontakt/"
+        ],
+        "ansprechperson": [
+          "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+          "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/fachschaft/kontakt/"
+        ]
+      }
+    }
+  }
+}

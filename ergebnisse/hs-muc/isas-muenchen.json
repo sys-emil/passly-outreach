@@ -1,0 +1,71 @@
+{
+  "verein": {
+    "name": "ISAS München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.isas-muenchen.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": 75,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "isasmuenchen",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand",
+      "kontakt": "info@isas-muenchen.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Fürs ISAS-Hüttenwochenende (29.11.–01.12.2024, 75 € Kostenbeitrag) lief die Anmeldung laut isas-muenchen.de per E-Mail an huettenwochenende@isas-muenchen.de; auch Teams fürs Watten melden sich laut Website per Mail an.",
+    "quellen": [
+      "https://www.isas-muenchen.de/",
+      "https://www.isas-muenchen.de/events/",
+      "https://www.isas-muenchen.de/2024/09/22/huettenwochenende/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.isas-muenchen.de/",
+      "https://www.isas-muenchen.de/events/",
+      "https://www.isas-muenchen.de/2024/09/22/huettenwochenende/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Vorschlag eintritt_frei korrigiert: frei ist laut Website nur einzelnes wie das Törggelen, bezahlte Events laufen per Mail-Anmeldung. 75 € ist der Kostenbeitrag einer Hüttenfahrt mit Übernachtung und Essen (Beitrag von 2024, Jahr aus dem Veröffentlichungsdatum abgeleitet), kein Partyticket. Ältere Preise: Zagreb-Reise 2022 100 €, Wattturnier 2020 10 € pro Team. Die Events-Seite nennt für das Wintersemester 2025/26 Erstsemestertörggelen, Prag-Reise (14.11.–16.11.), Preiswatten und Stammtisch ohne Preis oder Anmeldung; ein Termin ab 13.12.2026 war nicht zu finden. Stammtisch 2022 in der Campus Cneipe C2, Garching. Keine bezahlte Party gefunden.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.isas-muenchen.de/",
+      "https://www.isas-muenchen.de/events/",
+      "https://www.isas-muenchen.de/2024/09/22/huettenwochenende/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.isas-muenchen.de/",
+          "https://www.isas-muenchen.de/2024/09/22/huettenwochenende/"
+        ],
+        "instagram": [
+          "https://www.isas-muenchen.de/",
+          "https://www.isas-muenchen.de/events/",
+          "https://www.isas-muenchen.de/2024/09/22/huettenwochenende/"
+        ],
+        "ansprechperson": [
+          "https://www.isas-muenchen.de/"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "verein": {
+    "name": "Hongkong-Macau Student Society München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://hkmss.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "KHG (Länderabend 2025)",
+    "kapazitaet": null,
+    "instagram": "hkmss.muenchen",
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "info@hkmss.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Zum Länderabend am 24.11.2025 kamen laut hkmss.de über 150 Gäste; Preis, Anmeldung oder Tickets nennt die Seite nicht.",
+    "quellen": [
+      "https://hkmss.de/",
+      "https://hkmss.de/past-events/2025/",
+      "https://hkmss.de/news/",
+      "https://hkmss.de/contact/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://hkmss.de/",
+      "https://hkmss.de/past-events/2025/",
+      "https://hkmss.de/news/",
+      "https://hkmss.de/contact/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kein kommendes Event gelistet; zuletzt angekündigt: Career Stammtisch am 24.4.2026. Nicht gelesen: /join/, /past-events/2026/ und der Artikel zum Stammtisch. Es gibt einen WhatsApp-Ankündigungskanal. Die Mailadresse ist auf der Seite per Cloudflare verschleiert und wurde aus dem Link entschlüsselt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://hkmss.de/",
+      "https://hkmss.de/past-events/2025/",
+      "https://hkmss.de/news/",
+      "https://hkmss.de/contact/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://hkmss.de/",
+          "https://hkmss.de/past-events/2025/",
+          "https://hkmss.de/news/",
+          "https://hkmss.de/contact/"
+        ],
+        "ansprechperson": []
+      }
+    }
+  }
+}

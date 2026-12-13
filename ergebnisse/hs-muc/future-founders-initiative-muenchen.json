@@ -1,0 +1,76 @@
+{
+  "verein": {
+    "name": "Future Founders Initiative München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://ffievents.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Luma",
+    "eintritt_frei": true,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "futurefoundersinitiative",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Verein Future Founders Initiative e.V. (Website-Kontakt)",
+      "kontakt": "info@ffievents.com"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Future Founders Initiative ist laut Impressum ein e.V. mit Sitz in Stuttgart; München steht nicht in der Standortliste, das letzte gefundene Münchner Event (13.11.2025, Munich Urban Colab) war kostenlos mit Anmeldung über Luma.",
+    "quellen": [
+      "https://luma.com/ffi",
+      "https://ffievents.com/",
+      "https://luma.com/pjf31zha",
+      "https://ffievents.com/impressum"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://luma.com/ffi",
+      "https://ffievents.com/",
+      "https://luma.com/pjf31zha",
+      "https://ffievents.com/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Keine Firma, sondern eingetragener Verein (VR 3296, Amtsgericht Friedberg), aber auf den gelesenen Seiten keine Hochschulgruppe und an keine Münchner Uni gebunden. Standorte laut Website: Stuttgart, Frankfurt, Düsseldorf, Online. Kein künftiges Münchner Event gefunden; der Luma-Kalender wurde möglicherweise nur teilweise geladen. Alte Homepage ffievents.com/event/muenchen/ aus dem Vorlauf ist 404. Instagram ist auf den Luma-Seiten verlinkt. Für die Münchner Liste eher streichen. | Kein Zielkunde für hs-muc: e.V. aus Stuttgart, keine Münchner Hochschulgruppe (Zusammenführen 2026-12-13).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://luma.com/ffi",
+      "https://ffievents.com/",
+      "https://luma.com/pjf31zha",
+      "https://ffievents.com/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://luma.com/ffi",
+          "https://ffievents.com/",
+          "https://luma.com/pjf31zha",
+          "https://ffievents.com/impressum"
+        ],
+        "instagram": [
+          "https://luma.com/ffi",
+          "https://luma.com/pjf31zha"
+        ],
+        "ansprechperson": [
+          "https://ffievents.com/",
+          "https://luma.com/pjf31zha",
+          "https://ffievents.com/impressum"
+        ]
+      }
+    }
+  }
+}

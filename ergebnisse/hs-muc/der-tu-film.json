@@ -1,0 +1,69 @@
+{
+  "verein": {
+    "name": "der tu film",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.tu-film.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": null,
+    "halle": "Hörsaal 1200, Stammgelände TUM (weitere Vorstellungen am im Programm mit „GAR“ bezeichneten Standort)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Allgemeiner Kontakt (Filmclub an der TUM e. V.)",
+      "kontakt": "tu-film@tu-film.de"
+    },
+    "naechstes_heimspiel": "Kinovorstellung „Your Name“ (OmdU) am 15.12.2026, 20 Uhr, Hörsaal 1200",
+    "beobachtung": "tu film verkauft laut Ticketseite Online-Tickets zu den Vorstellungen und hält bei Online-Ausverkauf ein Kontingent an der Abendkasse (Ausnahme: Feuerzangenbowle); nächste Vorstellung am 15.12.2026, „Your Name“.",
+    "quellen": [
+      "https://www.tu-film.de/",
+      "https://www.tu-film.de/pages/tickets/",
+      "https://www.tu-film.de/program/ws2026/",
+      "https://www.tu-film.de/program/ws2026/1517/",
+      "https://www.tu-film.de/pages/impressum/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.tu-film.de/",
+      "https://www.tu-film.de/pages/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.tu-film.de/pages/tickets/",
+      "https://www.tu-film.de/program/ws2026/",
+      "https://www.tu-film.de/program/ws2026/1517/"
+    ],
+    "notiz": "Vorschlag des Vorlaufs („keiner“) korrigiert: Es gibt Online-Vorverkauf plus Abendkasse. Eintrittspreis und Shop-Anbieter stehen auf keiner gelesenen Seite; die Ticketseite enthält im abgerufenen Text keinen Shop-Link, ein per Skript eingebundener Shop ist möglich. Das Impressum spricht von „externen Ticket- und Bestellprozessen“. Fünf Abrufe (einer über dem Limit, für Preis und Anbieter). Kein Instagram-Link im gelesenen Text, Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.tu-film.de/",
+      "https://www.tu-film.de/pages/tickets/",
+      "https://www.tu-film.de/program/ws2026/",
+      "https://www.tu-film.de/program/ws2026/1517/",
+      "https://www.tu-film.de/pages/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.tu-film.de/",
+          "https://www.tu-film.de/pages/impressum/"
+        ]
+      }
+    }
+  }
+}

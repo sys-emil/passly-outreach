@@ -1,0 +1,47 @@
+{
+  "verein": {
+    "name": "Akademischer Börsenzirkel München e.V.",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.abz-muenchen.de/",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Website führt laut Sitemap Seiten für Events und News, die sich ohne JavaScript nicht lesen lassen; Termine und Anmeldeweg sind offen.",
+    "quellen": [
+      "https://www.abz-muenchen.de/sitemap.xml"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Startseite und /veranstaltungen kamen leer zurück, die Seite des Studierendenwerks mit HTTP 403. Die Sitemap zeigt News mit Änderungsdaten bis 3.12.2026, die Seite wird also offenbar gepflegt. Nächster Schritt: /events und /impressum im Browser ansehen. Nur aus Suchtreffer (nicht gelesen): Studierendenwerk führt den ABZ mit Anschrift Geschwister-Scholl-Platz 1 und als Mitglied im Börsenverein-Bundesverband BVH.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.abz-muenchen.de/sitemap.xml"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://www.abz-muenchen.de/sitemap.xml"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {}
+    }
+  }
+}

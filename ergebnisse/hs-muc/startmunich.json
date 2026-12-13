@@ -1,0 +1,77 @@
+{
+  "verein": {
+    "name": "STARTmunich",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.startmunich.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Luma",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 10,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "startmunich",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Verein STARTmunich e.V. (Impressum)",
+      "kontakt": "info@startmunich.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Beim Road to START Summit am 9.12.2026 in der Freiheitshalle liefen die Tickets (10 €, mit Warteliste) über Luma; auch die anderen Termine auf der Events-Seite verlinken meist auf Luma.",
+    "quellen": [
+      "https://www.startmunich.de/events",
+      "https://www.startmunich.de/",
+      "https://luma.com/road-to-start-summit",
+      "https://www.startmunich.de/legal-notice"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.startmunich.de/events",
+      "https://www.startmunich.de/",
+      "https://luma.com/road-to-start-summit",
+      "https://www.startmunich.de/legal-notice"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Unter Upcoming Events stand „Nothing on the calendar right now“, daher kein nächstes Event. 10 € ist der einzige gesehene Preis (Summit), nicht zwingend typisch. Luma zeigte dort 349 Teilnahmen, keine Kapazität. Der Hackathon-Zweig nutzt zusätzlich app.hackleague.org, der CV-Upload Tally. Nächste Bewerbungsrunde für Mitglieder laut Startseite im April 2027.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.startmunich.de/events",
+      "https://www.startmunich.de/",
+      "https://luma.com/road-to-start-summit",
+      "https://www.startmunich.de/legal-notice"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://www.startmunich.de/events",
+          "https://luma.com/road-to-start-summit"
+        ],
+        "instagram": [
+          "https://www.startmunich.de/events",
+          "https://www.startmunich.de/",
+          "https://luma.com/road-to-start-summit",
+          "https://www.startmunich.de/legal-notice"
+        ],
+        "ticketpreis_eur": [
+          "https://luma.com/road-to-start-summit"
+        ],
+        "ansprechperson": [
+          "https://www.startmunich.de/legal-notice"
+        ]
+      }
+    }
+  }
+}

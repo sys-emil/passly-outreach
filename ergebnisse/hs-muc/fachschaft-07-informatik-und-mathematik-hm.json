@@ -1,0 +1,82 @@
+{
+  "verein": {
+    "name": "Fachschaft 07 Informatik und Mathematik HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://fs.cs.hm.edu",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "R0.012 (Weihnachtsspecial), sonst R0.013",
+    "kapazitaet": null,
+    "instagram": "fachschaft07",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft 07",
+      "kontakt": "info@fs.cs.hm.edu"
+    },
+    "naechstes_heimspiel": "Spieleabend meets Weihnachtsspecial am 17.12.2026 ab 17:30",
+    "beobachtung": "Die „Fachschaft 07 Christmas Party“ mit Spieleabend am 17.12. in R0.012 ist auf fs.cs.hm.edu ohne Eintrittspreis und ohne Anmeldung angekündigt.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://fs.cs.hm.edu/",
+      "https://fs.cs.hm.edu/blog/weihnachtsspecial-x-spieleabend/",
+      "https://fs.cs.hm.edu/blog/events-dezember/",
+      "https://fs.cs.hm.edu/fachschaft/events/spieleabend",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://fs.cs.hm.edu/",
+      "https://fs.cs.hm.edu/blog/weihnachtsspecial-x-spieleabend/",
+      "https://fs.cs.hm.edu/blog/events-dezember/",
+      "https://fs.cs.hm.edu/fachschaft/events/spieleabend",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://stuve.hm.edu/kalender/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Spieleabend jeden zweiten Mittwoch mit Freibier laut Website, spricht für Zutritt ohne Ticket, „Eintritt frei“ steht aber nirgends. Glühweinverkauf im R-Bau am 08.12. und 11.12. ist vorbei.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fs.cs.hm.edu/",
+      "https://fs.cs.hm.edu/blog/weihnachtsspecial-x-spieleabend/",
+      "https://fs.cs.hm.edu/blog/events-dezember/",
+      "https://fs.cs.hm.edu/fachschaft/events/spieleabend",
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/fachschaften/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://fs.cs.hm.edu/",
+          "https://fs.cs.hm.edu/blog/weihnachtsspecial-x-spieleabend/",
+          "https://fs.cs.hm.edu/blog/events-dezember/",
+          "https://fs.cs.hm.edu/fachschaft/events/spieleabend",
+          "https://stuve.hm.edu/fachschaften/"
+        ],
+        "ansprechperson": [
+          "https://fs.cs.hm.edu/",
+          "https://fs.cs.hm.edu/blog/weihnachtsspecial-x-spieleabend/",
+          "https://fs.cs.hm.edu/blog/events-dezember/",
+          "https://fs.cs.hm.edu/fachschaft/events/spieleabend",
+          "https://stuve.hm.edu/fachschaften/"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "verein": {
+    "name": "HOKO Hochschulkontaktmesse München (VWI-HG München e.V.)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://hochschulkontaktmesse.com/",
+    "vorverkauf": "eintritt_frei",
+    "anbieter": null,
+    "eintritt_frei": true,
+    "ticketpreis_eur": null,
+    "halle": "Hochschule München, Lothstraße 64",
+    "kapazitaet": null,
+    "instagram": "hoko_official",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Projektleitung HOKO (VWI-HG München e.V.)",
+      "kontakt": "info@hoko-online.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die HOKO am 3./4.11.2026 war laut Website kostenlos und ohne vorherige Registrierung; nur für die CV-Checks konnte man Slots buchen, die alle vergeben waren.",
+    "quellen": [
+      "https://hochschulkontaktmesse.com/",
+      "https://hochschulkontaktmesse.com/studierende/cv-checks-anmeldung",
+      "https://hochschulkontaktmesse.com/studierende",
+      "https://hochschulkontaktmesse.com/kontakt"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://hochschulkontaktmesse.com/",
+      "https://hochschulkontaktmesse.com/studierende/cv-checks-anmeldung",
+      "https://hochschulkontaktmesse.com/studierende",
+      "https://hochschulkontaktmesse.com/kontakt"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kein Folgetermin angekündigt, die Seite sagt nur, die Messe sei jedes Jahr Anfang November. Womit die CV-Check-Slots gebucht werden, war im Abruf nicht erkennbar (vermutlich eingebettetes Widget). Workshops oder Abendevents mit Anmeldung wurden auf den gelesenen Seiten nicht gefunden. Nicht gelesen: Helferanmeldung, Jobwall, Bewerbungsfotos. Für Ticketing derzeit wenig Ansatz.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://hochschulkontaktmesse.com/",
+      "https://hochschulkontaktmesse.com/studierende/cv-checks-anmeldung",
+      "https://hochschulkontaktmesse.com/studierende",
+      "https://hochschulkontaktmesse.com/kontakt"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://hochschulkontaktmesse.com/",
+          "https://hochschulkontaktmesse.com/studierende/cv-checks-anmeldung",
+          "https://hochschulkontaktmesse.com/studierende",
+          "https://hochschulkontaktmesse.com/kontakt"
+        ],
+        "ansprechperson": [
+          "https://hochschulkontaktmesse.com/",
+          "https://hochschulkontaktmesse.com/studierende/cv-checks-anmeldung",
+          "https://hochschulkontaktmesse.com/studierende",
+          "https://hochschulkontaktmesse.com/kontakt"
+        ],
+        "vorverkauf": [
+          "https://hochschulkontaktmesse.com/",
+          "https://hochschulkontaktmesse.com/studierende/cv-checks-anmeldung",
+          "https://hochschulkontaktmesse.com/studierende"
+        ]
+      }
+    }
+  }
+}

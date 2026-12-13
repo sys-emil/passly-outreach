@@ -1,0 +1,68 @@
+{
+  "verein": {
+    "name": "TUM Jazzband",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://tumjazzband.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "TUM Audimax",
+    "kapazitaet": null,
+    "instagram": "tum_jazzband",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Allgemeiner Kontakt (TUM JazzBand e. V.)",
+      "kontakt": "info@tumjazzband.de"
+    },
+    "naechstes_heimspiel": "Jahreskonzert am 06.02.2027 im TUM Audimax",
+    "beobachtung": "Jahreskonzert am 06.02.2027 im TUM Audimax angekündigt; auf der Konzertseite stehen dazu weder Eintritt noch Ticketlink oder Reservierung.",
+    "quellen": [
+      "https://web1.tum.de/jazzband/",
+      "https://web1.tum.de/jazzband/konzerte/",
+      "https://web1.tum.de/jazzband/konzerte/letzte-konzerte/jahreskonzert-2026/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://web1.tum.de/jazzband/",
+      "https://web1.tum.de/jazzband/konzerte/",
+      "https://web1.tum.de/jazzband/konzerte/letzte-konzerte/jahreskonzert-2026/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "tumjazzband.de leitet per 301 auf web1.tum.de/jazzband/ weiter (als eigener Abruf gezählt). Preis offen: Zum Jahreskonzert 2026 gibt es laut Suchtreffer eine Veranstaltungsseite auf tum.de, die nicht gelesen wurde (Abruflimit). Die Seite „Jahreskonzert 2026“ ist im Text mit 2025 beschriftet. Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://web1.tum.de/jazzband/",
+      "https://web1.tum.de/jazzband/konzerte/",
+      "https://web1.tum.de/jazzband/konzerte/letzte-konzerte/jahreskonzert-2026/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://web1.tum.de/jazzband/",
+          "https://web1.tum.de/jazzband/konzerte/",
+          "https://web1.tum.de/jazzband/konzerte/letzte-konzerte/jahreskonzert-2026/"
+        ],
+        "ansprechperson": [
+          "https://web1.tum.de/jazzband/",
+          "https://web1.tum.de/jazzband/konzerte/",
+          "https://web1.tum.de/jazzband/konzerte/letzte-konzerte/jahreskonzert-2026/"
+        ]
+      }
+    }
+  }
+}

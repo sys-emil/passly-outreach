@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "Cico Jazz Orchester",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": null,
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": 20,
+    "halle": "Alte Floßlände Wolfratshausen (nächster Termin); zuletzt Kulturbühne Hinterhalt, Geretsried-Gelting",
+    "kapazitaet": null,
+    "instagram": "cicojazzorchester",
+    "ansprechperson": null,
+    "naechstes_heimspiel": "„Cico Plays Bond“ beim Fluss Festival Wolfratshausen am 21.07.2027, 20 Uhr",
+    "beobachtung": "Beim Konzert am 24.10.2026 in der Kulturbühne Hinterhalt galt „20€ Abendkasse, Ermäßigung auf Anfrage“ mit dringend empfohlener Reservierung; als nächster Termin ist der 21.07.2027 beim Fluss Festival Wolfratshausen gelistet.",
+    "quellen": [
+      "https://hinterhalt.de/veranstaltung/cico-jazz-orchester-2/",
+      "https://muenchner.de/musiknacht/en/archiv/2026/technische-universitaet-muenchen/",
+      "https://www.in-muenchen.de/events/fluss-festival-wolfratshausen.html"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://hinterhalt.de/veranstaltung/cico-jazz-orchester-2/"
+    ],
+    "quellen_nur_suchtreffer": [
+      "https://www.facebook.com/p/CJO-Cico-Jazz-Orchester-100069391087924/"
+    ],
+    "quellen_nicht_nachvollziehbar": [
+      "https://muenchner.de/musiknacht/en/archiv/2026/technische-universitaet-muenchen/",
+      "https://www.in-muenchen.de/events/fluss-festival-wolfratshausen.html"
+    ],
+    "notiz": "Keine eigene Homepage gefunden. vorverkauf = unbekannt, weil es keine Seite der Band gibt: Preis und Reservierung oben stammen von der Seite des Spielorts, beim Festival verkauft der Veranstalter (die Festivalseite verlinkt München Ticket, aber für einen anderen Festivaltag). Instagram-Link von der Spielort-Seite, nicht von einer eigenen Website. Laut Suchtreffer gibt es eine Facebook-Seite „CJO - Cico Jazz Orchester“ (nicht gelesen). Keine Funktionsadresse gefunden.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://hinterhalt.de/veranstaltung/cico-jazz-orchester-2/",
+      "https://muenchner.de/musiknacht/en/archiv/2026/technische-universitaet-muenchen/",
+      "https://www.in-muenchen.de/events/fluss-festival-wolfratshausen.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://hinterhalt.de/veranstaltung/cico-jazz-orchester-2/"
+        ],
+        "instagram": [
+          "https://hinterhalt.de/veranstaltung/cico-jazz-orchester-2/"
+        ]
+      }
+    }
+  }
+}

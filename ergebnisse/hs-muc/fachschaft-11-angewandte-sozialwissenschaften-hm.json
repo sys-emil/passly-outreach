@@ -1,0 +1,53 @@
+{
+  "verein": {
+    "name": "Fachschaft 11 Angewandte Sozialwissenschaften HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": null,
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Campus Pasing (WinterBasar: K-Bau)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Rock'n'Roll Hochschule (8.12.2026) und WinterBasar (10.12.2026) stehen im StuVe-Kalender ohne jede Angabe zu Eintritt, Tickets oder Anmeldung.",
+    "quellen": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/rocknroll-hochschule/",
+      "https://stuve.hm.edu/events/winterbasar-fs11/"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Keine eigene Website gefunden (eine Websuche). Eigene Kanäle der Fachschaft nicht gelesen, deshalb vorverkauf unbekannt. Laut Fundlauf nur Instagram @fachschaft11 (nicht von einer Website verlinkt, daher nicht eingetragen). Keine Funktionsadresse auf den gelesenen Seiten; vorstand-stuve@hm.edu gehört der StuVe. Am 13.12. kein weiteres FS11-Event im StuVe-Kalender. Seiten über den web-fetch-Unteragenten gelesen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/rocknroll-hochschule/",
+      "https://stuve.hm.edu/events/winterbasar-fs11/"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/rocknroll-hochschule/",
+      "https://stuve.hm.edu/events/winterbasar-fs11/"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {}
+    }
+  }
+}
