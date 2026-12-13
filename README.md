@@ -69,6 +69,10 @@ In Claude Code: „Mail für <Verein> vorbereiten". Regeln in `anleitung/mail.md
 
 Unverlangte Werbe-E-Mails sind nach § 7 Abs. 2 UWG auch an Vereine und Unternehmen unzulässig (Abmahnrisiko). Deshalb sendet nichts hier etwas, und die Mail-Entwürfe sind fürs Nachfassen nach einem ersten Kontakt gedacht. Zulässig und wirksamer: persönliche Instagram-DM, Anruf bei einem Verein, dessen Kerngeschäft das Thema ist (mutmaßliche Einwilligung im B2B), Postkarte, Empfehlung über Verband oder Pilotkunden.
 
+## Hochschulen (seit 2026-12-13)
+
+Veranstalter an Hochschulen (Fachschaften, AStA/StuVe, Hochschulgruppen, Ensembles, Career/Gründung, Alumni) mit allen Eventarten. Weil es keine Verbandsliste gibt, kommt vor dem Vorlauf ein **Fundlauf** je Hochschule (`anleitung/hochschule-fund.md`): Er liest die Verzeichnisse der Hochschulgruppen und die Seiten der Studierendenvertretung und schreibt die Veranstalter nach `katalog/hochschulen-<region>.json`. Die Hochschulen selbst stehen in `katalog/hochschulen.json` (Region München angelegt). Danach läuft alles wie bei einer Staffel: `npm run vorlauf -- --liga hs-muc --schreibe`, Recherche, `pruefe`, `bericht`, `sync`. Im Admin erscheint das als Sportart „Hochschule“. Gratis-Events mit Anmeldung per Formular zählen als „manuell“ (Passly kann sie gebührenfrei abbilden), Gratis ohne Anmeldung als „Eintritt frei“.
+
 ## Nächste Ausbaustufen
 
 - Weitere Ligen in `vereine.json` (Handball 3. Liga, Basketball ProB, Eishockey Landesliga), gleiches Schema.

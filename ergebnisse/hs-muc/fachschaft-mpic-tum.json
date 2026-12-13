@@ -1,0 +1,74 @@
+{
+  "verein": {
+    "name": "Fachschaft MPIC TUM",
+    "ort": "Garching",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://mpic.fs.tum.de/en/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": 13,
+    "halle": "MI Magistrale, TUM Campus Garching, Boltzmannstraße 3",
+    "kapazitaet": null,
+    "instagram": "mpic_tum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Ball-Organisation (Studienförderung der Fachschaft MPIC e. V.)",
+      "kontakt": "ball@fs.tum.de"
+    },
+    "naechstes_heimspiel": "Winterball am 15.1.2027 ab 19 Uhr (Karten ausverkauft)",
+    "beobachtung": "Die Karten für den Winterball am 15.1.2027 (13 €, max. 2 pro Person) wurden laut ball.fs.tum.de nur vor Ort in der MI Magistrale gegen Bargeld verkauft und sind inzwischen ausverkauft.",
+    "quellen": [
+      "https://mpic.fs.tum.de/en/news/2026/winterball/",
+      "https://mpic.fs.tum.de/en/",
+      "https://ball.fs.tum.de/",
+      "https://mpic.fs.tum.de/en/news/2026/unity-vvk/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://mpic.fs.tum.de/en/news/2026/winterball/",
+      "https://mpic.fs.tum.de/en/",
+      "https://ball.fs.tum.de/",
+      "https://mpic.fs.tum.de/en/news/2026/unity-vvk/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "UNITY (21.05.2026, ab 21 Uhr, MI-Gebäude): VVK 10 € an Ständen u. a. in MI, Chemie, Physik, MW, AStA-Büro und Campus Cneipe, Abendkasse 12 €, nur bar, max. 10 Karten im VVK. Laut Ball-Seite war der Vorverkauf am 10.12.2026; Anmeldung zum Tanzkurs (10 €, max. 30 Paare) direkt beim Kartenkauf. Weitere Adresse: fsmpic@fs.tum.de. Gesamtkapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://mpic.fs.tum.de/en/news/2026/winterball/",
+      "https://mpic.fs.tum.de/en/",
+      "https://ball.fs.tum.de/",
+      "https://mpic.fs.tum.de/en/news/2026/unity-vvk/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://mpic.fs.tum.de/en/news/2026/winterball/",
+          "https://ball.fs.tum.de/"
+        ],
+        "instagram": [
+          "https://mpic.fs.tum.de/en/news/2026/winterball/",
+          "https://mpic.fs.tum.de/en/",
+          "https://mpic.fs.tum.de/en/news/2026/unity-vvk/"
+        ],
+        "ansprechperson": [
+          "https://ball.fs.tum.de/"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+ "hochschule": "Ludwig-Maximilians-Universität München",
+ "stand": "2026-12-13",
+ "verzeichnisse": [
+  "https://www.lmu.de/stuve/de/hochschulgruppen/",
+  "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+ ],
+ "eintraege": [
+  {
+   "name": "UniKult e.V.",
+   "web": "https://www.unikult.lmu.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Ball",
+    "Party",
+    "Sommerfest",
+    "Konzert",
+    "Kultur"
+   ],
+   "hinweis": "Bezahlt. Uni-Ball am 16.01.2027 mit Ticketverkauf (Start laut Startseite 13.12.2026, 20 Uhr), eigener Ticketshop tickets.unikult.lmu.de; dazu Uni-Sommerfest, Semesteropening, Uni-Kunst, U.Kino. Größter studentischer Veranstalter der Funde, hat schon ein Ticketsystem. Mail laut Uni-Kunst-Seite: info@uni-kult.de (Seite wirkt veraltet).",
+   "quelle": "https://www.unikult.lmu.de/"
+  },
+  {
+   "name": "UniversitätsChor München",
+   "web": "https://www.unichor.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert"
+   ],
+   "hinweis": "Bezahlt. Matthäus-Passion am 14. und 15.03.2027 in der Großen Aula der LMU, eigener Online-Shop (unichor.de/shop), MünchenTicket angekündigt. Die Startseite nennt keine formale Zugehörigkeit zur LMU.",
+   "quelle": "https://www.unichor.de/"
+  },
+  {
+   "name": "Abaco-Orchester",
+   "web": "https://abaco-orchester.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert",
+    "Konzert"
+   ],
+   "hinweis": "Bezahlt. Herkulessaal 01.02.2027 und Backstage 20.02.2027, Kartenverkauf über karten.abaco-orchester.de. Studierende und junge Berufstätige, spielt in der Aula der LMU; keine formale LMU-Zugehörigkeit genannt.",
+   "quelle": "https://abaco-orchester.de/"
+  },
+  {
+   "name": "UNIsono Chor München",
+   "web": "https://unisono-muenchen.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Bezahlt. Konzerte am 13.02.2027 und 21.02.2027, Verkauf über pretix (Überweisung oder PayPal). Unsicher: Bezug zur LMU auf der gelesenen Seite nicht genannt.",
+   "quelle": "https://unisono-muenchen.de/konzerte/"
+  },
+  {
+   "name": "Fachschaft Ethnologie LMU",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Bezahlt. Fachschaftsparty am 15.01.2027 in der Glockenbachwerkstatt, Vorverkauf 7 € (von der Fachschaft organisiert), Abendkasse 10 €. Eigene Website und Instagram noch nicht gesucht.",
+   "quelle": "https://www.in-muenchen.de/events/ethno-party-glockenbachwerkstatt-2027.html"
+  },
+  {
+   "name": "Fachschaft Computerlinguistik LMU",
+   "web": "https://fachschaft.cis.lmu.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party",
+    "Erstiwoche",
+    "Sommerfest",
+    "Absolventenfeier"
+   ],
+   "hinweis": "Ersti Party 16.10.2026, Sommerfest 03.07.2026, Absolvierendenfeier 07.11.2026 (Anmeldung über tickets.fs.lmu.de, keine Preise angezeigt), Weihnachtsfeier 11.12.2026. Kein bezahltes Event belegt.",
+   "quelle": "https://fachschaft.cis.lmu.de/events/"
+  },
+  {
+   "name": "MESA e.V. (Münchner Erasmus Studenten Assoziation)",
+   "web": "http://mesa.esn-germany.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Party",
+    "Kultur"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Willkommensparty jedes Semester, Karaoke- und Barabende, Sightseeing. Aktivität und Eintritt nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "AEGEE-München e.V.",
+   "web": "http://aegee-muenchen.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Kultur",
+    "Sport",
+    "Workshops"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Reisen, Seminare, Kultur- und Sportevents. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Akademischer Börsenzirkel München e.V.",
+   "web": "https://www.abz-muenchen.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Networking"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Veranstaltungen zu Finanzen und Networking. Hochschulübergreifend, bei TUM auf Dublette prüfen. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "bonding-studenteninitiative München",
+   "web": "https://münchen.bonding.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Firmenkontaktmesse",
+    "Workshops"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Messen und Trainings. Hochschulübergreifend, bei TUM auf Dublette prüfen. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Sinik",
+   "web": "http://sinik-munich.de/WER-WIR-SIND/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Workshops"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Workshops zu interkultureller Kompetenz. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Munich Animal Rights Club (MARC)",
+   "web": "https://www.municharc.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Networking"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Community-Events. Bezahlte Events nicht belegt, Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  }
+ ],
+ "notiz": "Verzeichnisse: StuVe-Tabelle der registrierten Hochschulgruppen 2026/2027 (27 Einträge, ohne Event-Angaben) und LMU-Seite 'Studentische Vereine und Initiativen'. Eine Liste der Fachschaften mit Links wurde auf stuve/de/ und stuve/de/struktur/ nicht gefunden (Unterseiten der Struktur und Termine-Seite nicht gelesen); Fachschaften sind deshalb stark untervertreten. Abrufbudget (ca. 15) ist aufgebraucht. Nächste Spur: tickets.fs.lmu.de (pretix-Dienst der Fachschaften, keine öffentliche Shopliste; Kontakt root@fs.lmu.de). Nur in Suchtreffern gesehen, nicht gelesen und deshalb nicht aufgenommen: Fachschaft Psychologie (Abschlussfeier 2026), Fachschaft Geschichte (Historikerparty SoSe 2026), Medizinerorchester und -chor (Konzerte Juli 2026, Spenden), Collegium MuWicum, Studiobühne twm. Weggelassen: StuDnD (TTRPG-Events), Studentischer Klavierverein, Theatergruppe Die Physiker (keine eigene Website/Instagram bekannt, lohnt einen zweiten Blick); TUM JazzBand, Kulturklub, MUNTUM, TU Investment Club (TUM-Lauf); TutoRIA (International Office); GAF (keine eigenen Termine); Theaterwerkstatt Blickwechsel (kein Hochschulbezug). Uni-Ball-Preise (laut Suchtreffer 89 € / 59 € ermäßigt) sind nicht durch Abruf belegt."
+}

@@ -90,28 +90,30 @@ function brieftext(r, w, anschriftQuelle) {
   const verein = r.verein.name.replace(/\s*[—–]\s*/g, ' - ');
   const kultur = r.verein.sport === 'Kultur';
   const club = r.verein.sport === 'Club';
+  // Hochschul-Veranstalter (seit 2026-12-13): Fachschaft, AStA, Hochschulgruppe; oft auch kostenlose Events mit Anmeldung.
+  const hs = r.verein.sport === 'Hochschule';
   const quelle = anschriftQuelle ?? e.website ?? 'eurer Website';
-  const termin = kultur ? 'eure nächste Vorstellung' : club ? 'eure nächste Clubnacht' : 'euer nächstes Heimspiel';
-  const seite = kultur ? 'getpassly.de' : club ? 'getpassly.de/clubs' : 'getpassly.de/sportvereine';
+  const termin = kultur ? 'eure nächste Vorstellung' : club ? 'eure nächste Clubnacht' : hs ? 'euer nächstes Event' : 'euer nächstes Heimspiel';
+  const seite = kultur || hs ? 'getpassly.de' : club ? 'getpassly.de/clubs' : 'getpassly.de/sportvereine';
   const kasse = r.verein.land === 'AT' ? 'Abendkassa' : 'Abendkasse';
-  const passly = `Passly ist eine Ticketplattform für Vereine und Veranstalter. Gäste kaufen vorab per Karte oder Apple Pay, an der Tür scannt euer Team einen wechselnden QR-Code mit dem Handy, und ${kultur ? `die ${kasse} läuft` : `${kasse} und Dauerkarten laufen`} im selben System.`;
+  const passly = `Passly ist eine Ticketplattform für Vereine und Veranstalter. Gäste kaufen vorab per Karte oder Apple Pay, an der Tür scannt euer Team einen wechselnden QR-Code mit dem Handy, und ${kultur || hs ? `die ${kasse} läuft` : `${kasse} und Dauerkarten laufen`} im selben System.`;
   let betreff, absatz1, angebot;
   if (w) {
     const an = (e.anbieter ?? 'einen Ticketanbieter').replace(/\s*\(.*$/, '').replace(/^eigener? /i, 'euren eigenen ');
-    betreff = `Ticketing für ${kultur ? 'eure Vorstellungen' : 'eure Heimspiele'}: ein Vorschlag`;
+    betreff = `Ticketing für ${kultur ? 'eure Vorstellungen' : hs ? 'eure Events' : 'eure Heimspiele'}: ein Vorschlag`;
     absatz1 = `ihr verkauft eure Tickets schon online über ${an}. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?`;
-    angebot = `Mein Vorschlag: Ihr probiert Passly bei einem einzelnen Spiel aus, etwa einem Derby oder einem Sonderspiel, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt.`;
+    angebot = `Mein Vorschlag: Ihr probiert Passly bei ${hs ? 'einem einzelnen Event aus, etwa eurer nächsten Party' : 'einem einzelnen Spiel aus, etwa einem Derby oder einem Sonderspiel'}, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt.`;
   } else {
     // Ohne Entwurf: ein belegtes Zitat aus der Beobachtung, wenn der Verkaufsweg belegt ist.
     const zitat = (e.beobachtung ?? '').match(/„([^“]{20,200})“/)?.[1];
     const belegt = !(r.meta?.pruefung?.fakten?.vorverkauf?.length === 0);
     const a = aufhaenger(r.entwurf) ?? (zitat && belegt ? `Auf eurer Website steht: „${zitat.replace(/\s+/g, ' ').trim()}“.` : null);
-    betreff = kultur ? 'Kartenverkauf für eure Vorstellungen' : club ? 'Tickets für eure Clubnächte' : 'Ticketverkauf für eure Heimspiele';
+    betreff = kultur ? 'Kartenverkauf für eure Vorstellungen' : club ? 'Tickets für eure Clubnächte' : hs ? 'Tickets und Anmeldungen für eure Events' : 'Ticketverkauf für eure Heimspiele';
     absatz1 = a ?? 'Auf eurer Website habe ich keinen Online-Kartenverkauf gefunden.';
     angebot = `Mein Vorschlag: Wir richten ${termin} gemeinsam ein, als Testlauf ohne Verpflichtung.`;
   }
   const kosten = 'Für euch ist das kostenlos: Die Servicegebühr zahlt der Gast mit dem Ticket, der Ticketpreis kommt vollständig bei euch an.';
-  const platz = kultur ? ' Passly eignet sich für Vorstellungen mit freier Platzwahl.' : '';
+  const platz = kultur ? ' Passly eignet sich für Vorstellungen mit freier Platzwahl.' : hs ? ' Kostenlose Anmeldungen, etwa für Workshops oder Networking-Abende, sind bei Passly gebührenfrei.' : '';
   return [
     ABS,
     '',

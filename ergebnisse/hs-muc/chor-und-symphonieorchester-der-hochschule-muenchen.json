@@ -1,0 +1,61 @@
+{
+  "verein": {
+    "name": "Chor und Symphonieorchester der Hochschule München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.hm.edu/musik",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Große Aula der LMU (Winterkonzert 2026)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Prof. Matthias Stoffels",
+      "rolle": "Dirigent",
+      "kontakt": "matthias.stoffels@hm.edu"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Zum Winterkonzert am 5.12.2026 in der Großen Aula der LMU gab es laut Website Online-Vorbestellungen mit Abholung an der Abendkasse, Restkarten nur dort ab 17:15 Uhr.",
+    "quellen": [
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/konzerte.de.html",
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/konzerte.de.html",
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Vorlauf-Vorschlag „keiner“ korrigiert: Vorbestellung plus Abholung = manuell. Die Konzertseite nennt nicht ausdrücklich, welches Ensemble das Winterkonzert spielt (Haydn/Beethoven). Weder Preis noch „Eintritt frei“ genannt; Formularsystem unbekannt. Konzert liegt in der Vergangenheit, kein neuer Termin. Instagram auf der Seite ist nur das Konto der Hochschule, deshalb null. www.hm.edu/musik leitet auf gs.hm.edu weiter. Flyer-PDF Sommer 2024 nicht ausgewertet (veraltet).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/konzerte.de.html",
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "vorverkauf": [
+          "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/konzerte.de.html"
+        ],
+        "ansprechperson": [
+          "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+        ]
+      }
+    }
+  }
+}

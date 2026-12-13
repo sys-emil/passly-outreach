@@ -1,0 +1,190 @@
+{
+ "hochschule": "Hochschule München",
+ "stand": "2026-12-13",
+ "verzeichnisse": [
+  "https://hm.edu/studium_1/im_studium/rund_ums_studium/aktivitaeten/index.en.html",
+  "https://stuve.hm.edu/",
+  "https://stuve.hm.edu/fachschaften/",
+  "https://stuve.hm.edu/kalender/",
+  "https://stuve.hm.edu/events/"
+ ],
+ "eintraege": [
+  {
+   "name": "Studierendenvertretung HM (StuVe)",
+   "web": "https://stuve.hm.edu",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Studierendenvertretung",
+   "eventarten": ["Kultur"],
+   "hinweis": "Project X-Mas am 10.12.2026 laut Kalender; betreibt den zentralen Eventkalender (Einreichen laut Seite pausiert). Instagram @hmstuve",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 01 Architektur HM",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Party"],
+   "hinweis": "Glühweinparty Karlstraße am 17.12.2026 gemeinsam mit FS02 und FS08. Nur Instagram @fachschaftarchitektur",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 02 Bauingenieurwesen HM",
+   "web": "http://fachschaftbau.wordpress.com",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Party"],
+   "hinweis": "Glühweinparty Karlstraße am 17.12.2026 gemeinsam mit FS01 und FS08. Instagram @bauingenieurwesenhm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 03 Maschinenbau, Fahrzeug- und Flugzeugtechnik HM",
+   "web": "http://www.fachschaft03.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Feier"],
+   "hinweis": "Nikolaustag am 08.12.2026 laut Kalender. Instagram @fachschaft03_hm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 04 Elektrotechnik und Informationstechnik HM (HM-Kino)",
+   "web": "http://fs04.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Kultur", "Networking"],
+   "hinweis": "HM-Kino mit Terminen bis 14.01.2027 (nur Studierende und Hochschulangehörige, kein Preis auf den gelesenen Seiten), Firmen-Speeddating zuletzt 15.04.2026. Instagram @fs04_hm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 06 Angewandte Naturwissenschaften und Mechatronik HM",
+   "web": "http://www.fachschaft06.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Feier"],
+   "hinweis": "Weihnachtsvorlesung am 16.12.2026; Glühweinwanderung am 01.12.2026 mit MUC.DAI. Instagram @fachschaft06_hm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 07 Informatik und Mathematik HM",
+   "web": "http://fs.cs.hm.edu",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Feier"],
+   "hinweis": "Spieleabend Weihnachtsspecial am 17.12.2026, Glühweinverkauf. Instagram @fachschaft07",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 08 Geoinformation HM",
+   "web": "http://fachschaft08.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Party"],
+   "hinweis": "Glühweinparty Karlstraße am 17.12.2026 gemeinsam mit FS01 und FS02. Instagram @fachschaft_08",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 09 Wirtschaftsingenieurwesen HM",
+   "web": "http://fs09.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Party", "Fahrt", "Erstiwochenende", "Feier"],
+   "hinweis": "Semesteropening- und Semesterclosing-Party (Zero Nine Party), Skifahrt Winter School's Out, Summer School's Out, Isar-Rafting. Ohne Datum, Preis und Ticketweg auf der Startseite. Instagram @fs09_munich, Kontakt info@fs09.de",
+   "quelle": "http://fs09.de"
+  },
+  {
+   "name": "Fachschaft Betriebswirtschaft HM (Business School)",
+   "web": "https://www.fsbw-hm.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [],
+   "hinweis": "UNBELEGT, prüfen: Laut Suchtreffer Semester Opening Party (24.03.2026) und Ersti-Stadtrallye mit Tickets über Eventbrite; Programm-PDF nicht abrufbar (404), eigene Website mit Timeout. Instagram @fachschaft_betriebswirtschaft",
+   "quelle": "https://stuve.hm.edu/fachschaften/"
+  },
+  {
+   "name": "Fachschaft 11 Angewandte Sozialwissenschaften HM",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Kultur", "Feier"],
+   "hinweis": "Rock'n'Roll Hochschule (08.12.2026) und WinterBasar (10.12.2026). Nur Instagram @fachschaft11",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft MUC.DAI HM",
+   "web": "http://fs-mucdai.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": ["Party", "Feier"],
+   "hinweis": "Glühweinrave am 18.12.2026 im N-Bau, Glühweinwanderung mit FS06. Instagram @fs_mucdai; Website beim Fundlauf nicht erreichbar",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Chor und Symphonieorchester der Hochschule München",
+   "web": "https://www.hm.edu/musik",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Ensemble",
+   "eventarten": ["Konzert"],
+   "hinweis": "Gemeinsames Semesterabschlusskonzert, z. B. Herkulessaal oder Große Aula der LMU (Flyer 2024, kein Eintrittspreis genannt, aktueller Termin offen). Angebot der Fakultät 13, Verkauf könnte über die Hochschule laufen",
+   "quelle": "https://mediapool.hm.edu/media/fk13/fk13_lokal/2023_studium_generale___aw/aw/musik_3/Flyer_Musikensembles_Sommer_2024.pdf"
+  },
+  {
+   "name": "Big Band der Hochschule München",
+   "web": "https://www.hm.edu/musik",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Ensemble",
+   "eventarten": ["Konzert"],
+   "hinweis": "Eigenes Konzert an der Hochschule, Auftritte bei Festivals und Sommerfesten (Flyer 2024, kein Eintrittspreis genannt). Angebot der Fakultät 13",
+   "quelle": "https://mediapool.hm.edu/media/fk13/fk13_lokal/2023_studium_generale___aw/aw/musik_3/Flyer_Musikensembles_Sommer_2024.pdf"
+  },
+  {
+   "name": "HOKO Hochschulkontaktmesse München (VWI-HG München e.V.)",
+   "web": "https://hochschulkontaktmesse.com/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Career/Gründung",
+   "eventarten": ["Firmenkontaktmesse"],
+   "hinweis": "30. HOKO am 03./04.11.2026 an der HM; Besuch kostenlos und ohne Anmeldung, also kein Ticketbedarf beim Messeeintritt. Kontakt info@hoko-online.de",
+   "quelle": "https://hochschulkontaktmesse.com/"
+  },
+  {
+   "name": "Münchner Debatte (Debattierclub)",
+   "web": "https://www.muenchnerdebatte.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Hochschulgruppe",
+   "eventarten": ["Debatte"],
+   "hinweis": "Schwacher Beleg: nur im HM-Verzeichnis als Debating Society genannt, keine Termine oder Aktivität geprüft",
+   "quelle": "https://hm.edu/studium_1/im_studium/rund_ums_studium/aktivitaeten/index.en.html"
+  }
+ ],
+ "notiz": "Verzeichnisse: HM-Seite 'Aktivitäten' (rund 30 Gruppen, ohne Termine), StuVe-Fachschaftenliste, StuVe-Kalender und -Archiv. Ein vollständiges Initiativen-Verzeichnis wurde nicht gefunden. Auf keiner gelesenen Seite steht ein Eintrittspreis. Keine Theatergruppe und kein Hochschulball gefunden. Nicht geladen: fsbw-hm.de und fs-mucdai.de (Timeout), Ensemble-Seite gs.hm.edu und FK10-Erstiprogramm (404). Nicht aufgenommen, weil auf den gelesenen Seiten kein Event belegt ist: FS05, FS12, FS13, FS14, FS MUC.HEALTH, Finance Network Munich, 180 Degrees Consulting, Academy Consult, MTP, TEG, Women in Business, I-Club, EKHG, PAOSO, c.lab, Green Office, Technikteams; diese lohnen einen zweiten Durchgang. Aus den Fachschaften fehlen Erstsemester- und Absolventenfeiern. Studierendenwerk, Gründerzentrum (SCE), Career Service und Alumni wurden nicht geprüft (Abrufgrenze)."
+}

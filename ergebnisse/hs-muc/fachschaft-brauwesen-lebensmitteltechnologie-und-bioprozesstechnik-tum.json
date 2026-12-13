@@ -1,0 +1,71 @@
+{
+  "verein": {
+    "name": "Fachschaft Brauwesen, Lebensmitteltechnologie und Bioprozesstechnik TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.lemibrau.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": 15,
+    "halle": "am Rang",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand der Fachschaft",
+      "kontakt": "vorstand@lemibrau.de"
+    },
+    "naechstes_heimspiel": "Sommerfest der Braustudenten, laut Website immer am letzten Freitag im Juni ab 17 Uhr (2027 also 25.6.; noch nicht ausgeschrieben)",
+    "beobachtung": "Beim Sommerfest der Braustudenten ist der Krug für 15 € die Eintrittskarte: Studierende reservieren online bis zu 2 Krüge, Restbestände gibt es am Festfreitag von 9 bis 12 Uhr unten am FACIT.",
+    "quellen": [
+      "https://www.lemibrau.de/",
+      "https://www.lemibrau.de/kontakt",
+      "https://www.lemibrau.de/a-bis-z",
+      "https://www.sommerfest-braustudenten.de/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.lemibrau.de/",
+      "https://www.sommerfest-braustudenten.de/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.lemibrau.de/kontakt",
+      "https://www.lemibrau.de/a-bis-z"
+    ],
+    "notiz": "Das Sommerfest läuft über eine eigene Seite mit eigenem Orga-Team, von lemibrau.de im A-bis-Z verlinkt; Ansprechpartner dafür ist womöglich nicht der Fachschaftsvorstand. Das Formular der Krugregistrierung selbst war nicht lesbar, Bezahlweg offen. Sonst nur Sitzungen (nächste 15.12.2026), Vollversammlung und Erstsemester-Events ohne Preise. Kein Instagram verlinkt, nur ein Linktree-QR-Code.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.lemibrau.de/",
+      "https://www.lemibrau.de/kontakt",
+      "https://www.lemibrau.de/a-bis-z",
+      "https://www.sommerfest-braustudenten.de/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.lemibrau.de/"
+        ],
+        "ticketpreis_eur": [
+          "https://www.sommerfest-braustudenten.de/"
+        ],
+        "vorverkauf": [
+          "https://www.sommerfest-braustudenten.de/"
+        ]
+      }
+    }
+  }
+}

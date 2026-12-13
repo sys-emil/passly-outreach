@@ -1,0 +1,67 @@
+{
+  "verein": {
+    "name": "Studentische Vertretung Weihenstephan (SCW) TUM",
+    "ort": "Freising-Weihenstephan",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.sv.tum.de/rstv/startseite/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Studentische Vertretung (allgemein)",
+      "kontakt": "scw@fs.tum.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die SCW nennt auf ihrer Website die „Koordination der Feste am Campus“ als Aufgabe, führt auf den gelesenen Seiten aber weder Termine noch einen Ticket- oder Anmeldeweg auf.",
+    "quellen": [
+      "https://www.sv.tum.de/rstv/startseite/",
+      "https://www.sv.tum.de/rstv/der-vorstand/",
+      "https://www.sv.tum.de/rstv/organisation-der-studentischen-vertretung/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.sv.tum.de/rstv/startseite/",
+      "https://www.sv.tum.de/rstv/der-vorstand/",
+      "https://www.sv.tum.de/rstv/organisation-der-studentischen-vertretung/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/"
+    ],
+    "notiz": "SCW-Cafeteria-Party aus dem Fundlauf auf keiner gelesenen Seite erwähnt. Kein Instagram verlinkt. Die SCW ist der Zusammenschluss aller sechs Fachschaften der School of Life Sciences, in Freising lohnt eher der Weg über die einzelnen Fachschaften.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.sv.tum.de/rstv/startseite/",
+      "https://www.sv.tum.de/rstv/der-vorstand/",
+      "https://www.sv.tum.de/rstv/organisation-der-studentischen-vertretung/",
+      "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/aktuelles/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.sv.tum.de/rstv/startseite/",
+          "https://www.sv.tum.de/rstv/der-vorstand/",
+          "https://www.sv.tum.de/rstv/organisation-der-studentischen-vertretung/"
+        ]
+      }
+    }
+  }
+}

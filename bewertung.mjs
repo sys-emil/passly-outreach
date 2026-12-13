@@ -36,7 +36,8 @@ export function bewerte(r) {
   else if (e.sicherheit === 'niedrig') add(-10, 'Einordnung unsicher');
   if (r.meta.quellen_belegt.length === 0) add(-10, 'keine belegte Quelle');
   // Zweit- und Nachwuchsteams verkaufen fast nie selbst (Shop und Konto gehören der ersten Mannschaft).
-  if (/\bII\b|\bBSP\b|\bVCO\b|\bBBA\b|YoungStars|Junior|Academy|Akademie|Amateure|Young Violets|Liefering|Junge Wikinger/i.test(r.verein.name)) add(-25, 'Zweit- oder Nachwuchsteam');
+  // Nicht für Hochschulen (seit 2026-12-13): „Junior Enterprise“, „Akademie der Bildenden Künste“ sind Veranstalter, keine Zweitteams.
+  if (r.verein.sport !== 'Hochschule' && /\bII\b|\bBSP\b|\bVCO\b|\bBBA\b|YoungStars|Junior|Academy|Akademie|Amateure|Young Violets|Liefering|Junge Wikinger/i.test(r.verein.name)) add(-25, 'Zweit- oder Nachwuchsteam');
 
   return { punkte: Math.max(0, Math.min(100, p)), gruende };
 }
@@ -50,7 +51,7 @@ const LIGA_GROESSE = [
   // Österreich (seit 2026-11-20): Land etwa ein Zehntel so groß, die erste und zweite Liga dort zählen als groß.
   [/^(rl-|eh-oberliga|gfl$|prob$|at-hla|at-bb-superliga|at-2liga)/, 20, 'große Liga'],
   [/^(oberliga|bayernliga|hessenliga|mittelrheinliga|bremen-liga|nofv-|hb3-|vbl-pro|gfl2|eh-|hbf2|fbl2|ringen|at-rl-)/, 12, 'mittlere Liga'],
-  [/^(vbl-|bb-rl1|kultur-muc-privattheater|kultur-muc-kleinkunst)/, 8, 'kleinere Liga oder Bühne'],
+  [/^(vbl-|bb-rl1|kultur-muc-privattheater|kultur-muc-kleinkunst|hs-)/, 8, 'kleinere Liga, Bühne oder Hochschulgruppe'],
 ];
 const ANBIETER_ANLASS = [
   [/reservix|eventim|ticketmaster|ticket-onlineshop|etix|adticket|rodrigue|regiondo|eventbrite/i, 20, 'Marktplatz- oder Großanbieter (Gebühren, Kontrolle)'],
@@ -82,6 +83,6 @@ export function wechselwert(r) {
   if (r.verein.land === 'BY') add(10, 'Bayern, Besuch möglich');
   if (e.sicherheit === 'niedrig') add(-10, 'Einordnung unsicher');
   if (KEIN_ZIEL.test(text)) add(-40, 'kein Zielkunde (Profiklub, Kette, Ausland oder Dublette)');
-  if (/\bII\b|\bIII\b|\bBSP\b|YoungStars|Junior|Academy|Akademie|Talents|Amateure|Young Violets|Liefering|Junge Wikinger/i.test(r.verein.name)) add(-30, 'Zweit- oder Nachwuchsteam');
+  if (r.verein.sport !== 'Hochschule' && /\bII\b|\bIII\b|\bBSP\b|YoungStars|Junior|Academy|Akademie|Talents|Amateure|Young Violets|Liefering|Junge Wikinger/i.test(r.verein.name)) add(-30, 'Zweit- oder Nachwuchsteam');
   return { punkte: Math.max(0, Math.min(100, p)), gruende };
 }

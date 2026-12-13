@@ -1,0 +1,67 @@
+{
+  "verein": {
+    "name": "Fachschaft 09 Wirtschaftsingenieurwesen HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://fs09.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand Fachschaftsverein der Wirtschaftsingenieure e.V.",
+      "kontakt": "info@fs09.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Seiten zur Semesteropening- und Semesterclosing-Party auf fs09.de nennen weder Datum noch Preis oder Ticketweg; bei der Skifahrt Winter School’s Out heißt es nur, man solle sich bei Ausbuchung auf die Warteliste schreiben.",
+    "quellen": [
+      "https://fs09.de/",
+      "https://fs09.de/events/semesterclosing-party/",
+      "https://fs09.de/events/semesteropening-party/",
+      "https://fs09.de/events/winter-schools-out/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://fs09.de/",
+      "https://fs09.de/events/semesterclosing-party/",
+      "https://fs09.de/events/semesteropening-party/",
+      "https://fs09.de/events/winter-schools-out/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Die Semesteropening-Party findet laut Seite „in einem renommierten Club in München“ statt (nicht benannt), möglich dass der Club verkauft. Die Startseite zeigt unter Aktuelles nur Beiträge von 2024. Verlinkt ist nur Facebook (hm.fs09); der Instagram-Handle fs09_munich aus dem Fundlauf ist auf der Website nicht verlinkt und deshalb nicht übernommen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fs09.de/",
+      "https://fs09.de/events/semesterclosing-party/",
+      "https://fs09.de/events/semesteropening-party/",
+      "https://fs09.de/events/winter-schools-out/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://fs09.de/",
+          "https://fs09.de/events/semesterclosing-party/",
+          "https://fs09.de/events/semesteropening-party/",
+          "https://fs09.de/events/winter-schools-out/"
+        ]
+      }
+    }
+  }
+}

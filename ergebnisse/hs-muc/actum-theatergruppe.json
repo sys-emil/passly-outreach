@@ -1,0 +1,78 @@
+{
+  "verein": {
+    "name": "AcTUM Theatergruppe",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.ac-tum.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "tickethome.at (Tickets forum2, zuletzt Januar 2026)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "forum2, Olympisches Dorf",
+    "kapazitaet": null,
+    "instagram": "weareactum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Theatergruppe (Impressum)",
+      "kontakt": "actum-hsg@fs.tum.de"
+    },
+    "naechstes_heimspiel": "„The Tempest“ (Shakespeare) am 6./7./9./10. und 14.–16.01.2027",
+    "beobachtung": "„The Tempest“ läuft an sieben Abenden vom 6. bis 16.01.2027 im forum2 im Olympischen Dorf; die verlinkte Ticketseite ac-tum.de/tempest/ zeigte am 13.12.2026 noch keinen Ticketweg.",
+    "quellen": [
+      "https://www.ac-tum.de/",
+      "https://www.ac-tum.de/news",
+      "https://www.ac-tum.de/projekte",
+      "https://www.ac-tum.de/impressum",
+      "https://ac-tum.de/tempest/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.ac-tum.de/",
+      "https://www.ac-tum.de/news",
+      "https://www.ac-tum.de/projekte",
+      "https://www.ac-tum.de/impressum",
+      "https://ac-tum.de/tempest/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "vorverkauf/anbieter stammen von der letzten Produktion (The Government Inspector, Januar 2026): „Der Eintritt ist frei, Tickets gibt es unter Tickets forum2 - tickethome.at“. Für The Tempest ist weder Preis noch Ticketweg belegt; eintritt_frei bleibt deshalb offen. Die Ticketseite könnte Knöpfe enthalten, die der Abruf nicht erfasst. Jahreszahl der Termine auf der Seite als „16.01.27“. Kapazität nicht genannt. Ein Abruf mehr als vorgesehen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.ac-tum.de/",
+      "https://www.ac-tum.de/news",
+      "https://www.ac-tum.de/projekte",
+      "https://www.ac-tum.de/impressum",
+      "https://ac-tum.de/tempest/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.ac-tum.de/",
+          "https://www.ac-tum.de/news",
+          "https://www.ac-tum.de/projekte",
+          "https://www.ac-tum.de/impressum",
+          "https://ac-tum.de/tempest/"
+        ],
+        "anbieter": [
+          "https://www.ac-tum.de/news"
+        ],
+        "ansprechperson": [
+          "https://www.ac-tum.de/news",
+          "https://www.ac-tum.de/impressum"
+        ]
+      }
+    }
+  }
+}

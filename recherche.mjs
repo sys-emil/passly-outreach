@@ -205,7 +205,9 @@ function auftrag(v) {
     `Liga: ${liga.name}, ${liga.sport}, Saison 2026/27`,
     v.hinweis ? `Hinweis: ${v.hinweis}` : null,
     '',
-    'Finde heraus, wie dieser Verein Eintrittskarten für seine Heimspiele in dieser Liga verkauft, und liefere das Ergebnis über das Werkzeug `ergebnis`.',
+    liga.sport === 'Hochschule'
+      ? 'Finde heraus, wie dieser Hochschul-Veranstalter Tickets oder Anmeldungen für seine Events vergibt (Abschnitt „Hochschul-Veranstalter“ der Anleitung), und liefere das Ergebnis über das Werkzeug `ergebnis`.'
+      : 'Finde heraus, wie dieser Verein Eintrittskarten für seine Heimspiele in dieser Liga verkauft, und liefere das Ergebnis über das Werkzeug `ergebnis`.',
   ]
     .filter((l) => l !== null)
     .join('\n');

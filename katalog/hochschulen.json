@@ -1,0 +1,113 @@
+{
+  "stand": "2026-12-13",
+  "hinweis": "Hochschulen für den Fundlauf (anleitung/hochschule-fund.md). Je Region eine Liga in vereine.json (hs-<region>, sport „Hochschule“, quelle typ datei) und eine Datei katalog/hochschulen-<region>.json mit den gefundenen Veranstaltern. status: offen | gefunden. Studierendenzahlen grob, nur zur Reihenfolge.",
+  "regionen": {
+    "muc": {
+      "liga": "hs-muc",
+      "datei": "katalog/hochschulen-muenchen.json",
+      "hochschulen": [
+        {
+          "name": "Ludwig-Maximilians-Universität München",
+          "kurz": "LMU",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://www.lmu.de",
+          "studierendenvertretung": "https://www.lmu.de/stuve/de/",
+          "studierende": 52000,
+          "status": "gefunden",
+          "stand": "2026-12-13",
+          "veranstalter": 12
+        },
+        {
+          "name": "Technische Universität München",
+          "kurz": "TUM",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://www.tum.de",
+          "studierendenvertretung": "https://www.sv.tum.de/",
+          "studierende": 52000,
+          "status": "gefunden",
+          "hinweis": "Standorte München, Garching, Freising-Weihenstephan, Heilbronn (BW): Heilbronn als eigener Ort, nicht BY",
+          "stand": "2026-12-13",
+          "veranstalter": 36
+        },
+        {
+          "name": "Hochschule München",
+          "kurz": "HM",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://hm.edu",
+          "studierendenvertretung": null,
+          "studierende": 18000,
+          "status": "gefunden",
+          "stand": "2026-12-13",
+          "veranstalter": 16
+        },
+        {
+          "name": "Universität der Bundeswehr München",
+          "kurz": "UniBw M",
+          "ort": "Neubiberg",
+          "land": "BY",
+          "web": "https://www.unibw.de",
+          "studierendenvertretung": null,
+          "studierende": 3500,
+          "status": "offen",
+          "hinweis": "Campus mit Zugangskontrolle; Events oft nur intern"
+        },
+        {
+          "name": "Hochschule für Musik und Theater München",
+          "kurz": "HMTM",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://hmtm.de",
+          "studierendenvertretung": null,
+          "studierende": 1200,
+          "status": "offen",
+          "hinweis": "Viele Konzerte, oft über München Ticket oder frei: Studierendenvertretung und Ensembles getrennt prüfen"
+        },
+        {
+          "name": "Hochschule für Fernsehen und Film München",
+          "kurz": "HFF",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://www.hff-muc.de",
+          "studierendenvertretung": null,
+          "studierende": 400,
+          "status": "offen"
+        },
+        {
+          "name": "Akademie der Bildenden Künste München",
+          "kurz": "AdBK",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://www.adbk.de",
+          "studierendenvertretung": null,
+          "studierende": 800,
+          "status": "offen",
+          "hinweis": "Jahresausstellung, Akademiefest"
+        },
+        {
+          "name": "Hochschule für Philosophie München",
+          "kurz": "HFPH",
+          "ort": "München",
+          "land": "BY",
+          "web": "https://hfph.de",
+          "studierendenvertretung": null,
+          "studierende": 500,
+          "status": "offen"
+        },
+        {
+          "name": "Katholische Stiftungshochschule München",
+          "kurz": "KSH",
+          "ort": "München",
+          "land": "BY",
+          "web": null,
+          "studierendenvertretung": null,
+          "studierende": 2500,
+          "status": "offen",
+          "hinweis": "ksh-m.de antwortete am 2026-12-13 nicht; Adresse im Fundlauf klären"
+        }
+      ]
+    }
+  }
+}

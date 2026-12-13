@@ -1,0 +1,59 @@
+{
+  "verein": {
+    "name": "ESN TUMi",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://tumi.esn.world/events",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "ESN TUMi listet auf tumi.esn.world rund drei Dutzend Events, darunter „C2 Karaoke Night: X-Mas Edition“ und „Ice Skating Disco at SAP Garden“; wie man sich anmeldet oder bezahlt, war auf den gelesenen Seiten nicht zu sehen.",
+    "quellen": [
+      "https://tumi.esn.world/events",
+      "https://tumi.esn.world/events/d944cc02-acb3-41a8-83b5-f40ebaeab60f",
+      "https://tumi.esn.world/events/2c19b0ab-c162-40ef-8541-b3aae51db20e",
+      "https://tumi.esn.world/events/cfabac6e-70c8-47eb-a920-d54cd20fb792"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [
+      "https://rausgegangen.de/en/events/esn-tumi-winter-konzert-0",
+      "https://tumi.esn.world/"
+    ],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die gelesenen Seiten liefern nur Titel und abgeschnittene Teaser, ohne Datum, Preis, Plätze, Anmeldeknopf, Instagram oder E-Mail. Nur aus Suchtreffern, nicht geprüft: Anmeldung über tumi.esn.world bzw. die TUMi-App, bei einem Konzert QR-Code zum Einchecken; das spräche für ein eigenes System. Die Seite bei rausgegangen.de zum Winterkonzert antwortete mit 403. Vor einem Anschreiben im Browser nachsehen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://tumi.esn.world/events",
+      "https://tumi.esn.world/events/d944cc02-acb3-41a8-83b5-f40ebaeab60f",
+      "https://tumi.esn.world/events/2c19b0ab-c162-40ef-8541-b3aae51db20e",
+      "https://tumi.esn.world/events/cfabac6e-70c8-47eb-a920-d54cd20fb792"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://tumi.esn.world/events",
+      "https://tumi.esn.world/events/d944cc02-acb3-41a8-83b5-f40ebaeab60f",
+      "https://tumi.esn.world/events/2c19b0ab-c162-40ef-8541-b3aae51db20e",
+      "https://tumi.esn.world/events/cfabac6e-70c8-47eb-a920-d54cd20fb792"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {}
+    }
+  }
+}

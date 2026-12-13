@@ -1,0 +1,55 @@
+{
+  "verein": {
+    "name": "TEDxTUM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.tedxtum.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Eventbrite",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Verkauft Tickets online über Eventbrite (eingebunden auf https://www.tedxtum.com/: https://www.tedxtum.com/).",
+    "quellen": [
+      "https://www.tedxtum.com/",
+      "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "vorlauf.mjs (ohne Modell)",
+    "schritte": 7,
+    "quellen_belegt": [
+      "https://www.tedxtum.com/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+    ],
+    "notiz": "Ohne Modell geklärt. Fundlauf-Name „TEDxTUM“. Gelesen: https://www.tedxtum.com/, https://www.tedxtum.com/events/, https://www.tedxtum.com/events/2026-2/, https://www.tedxtum.com/events/tedxtum-2025-now-what/, https://www.tedxtum.com/events/tedxtum-2024-still-charging/, https://www.tedxtum.com/events/tedxtum-2023-simple-complexity/.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.tedxtum.com/",
+      "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://www.tedxtum.com/"
+        ]
+      }
+    }
+  }
+}

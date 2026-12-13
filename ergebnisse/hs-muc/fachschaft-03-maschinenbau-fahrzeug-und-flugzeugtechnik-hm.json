@@ -1,0 +1,66 @@
+{
+  "verein": {
+    "name": "Fachschaft 03 Maschinenbau, Fahrzeug- und Flugzeugtechnik HM",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "http://www.fachschaft03.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft 03",
+      "kontakt": "fachschaft03@hm.edu"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Der Nikolaustag der Fachschaft 03 am 8.12. (12 bis 22 Uhr) stand im StuVe-Kalender ohne Ort, Preis und Anmeldeweg; die Veranstaltungsseite auf fachschaft03.de zeigt nur drei Platzhalter mit „Termin folgt“.",
+    "quellen": [
+      "https://www.fachschaft03.de/",
+      "https://www.fachschaft03.de/?page_id=7",
+      "https://stuve.hm.edu/events/nikolaustag/",
+      "https://stuve.hm.edu/kalender/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.fachschaft03.de/",
+      "https://www.fachschaft03.de/?page_id=7"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://stuve.hm.edu/events/nikolaustag/",
+      "https://stuve.hm.edu/kalender/"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Der Nikolaustag ist vorbei; ein weiteres Event der Fachschaft 03 steht bis Februar 2027 nicht im Kalender. Kein Instagram auf der Website verlinkt, der Handle fachschaft03_hm aus dem Fundlauf ist deshalb nicht übernommen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.fachschaft03.de/",
+      "https://www.fachschaft03.de/?page_id=7",
+      "https://stuve.hm.edu/events/nikolaustag/",
+      "https://stuve.hm.edu/kalender/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.fachschaft03.de/",
+          "https://www.fachschaft03.de/?page_id=7"
+        ]
+      }
+    }
+  }
+}

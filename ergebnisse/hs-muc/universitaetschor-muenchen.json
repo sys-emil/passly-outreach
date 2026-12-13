@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "UniversitätsChor München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.unichor.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Online-Shop (unichor.de/shop), Zahlung über ePayServiceBayern; MünchenTicket angekündigt",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 35,
+    "halle": "Große Aula der LMU",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": "Matthäus-Passion (J. S. Bach) am 14. und 15.03.2027",
+    "beobachtung": "Matthäus-Passion am 14. und 15.03.2027 in der Großen Aula der LMU, Karten von 15 bis 45 € im eigenen Online-Shop, MünchenTicket laut Website „in Kürze“.",
+    "quellen": [
+      "https://www.unichor.de/",
+      "https://vm01.unichor.de/karten/shop/",
+      "https://vm01.unichor.de/karten/produkt/montag-parkett-kategorie-b-4/",
+      "https://www.unichor.de/kontakt/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://vm01.unichor.de/karten/shop/",
+      "https://vm01.unichor.de/karten/produkt/montag-parkett-kategorie-b-4/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.unichor.de/",
+      "https://www.unichor.de/kontakt/"
+    ],
+    "notiz": "ticketpreis_eur = 35 ist der Normalpreis der mittleren Kategorie B, abgeleitet aus der Spanne 28–35 € und den Optionen „Normalpreis“ / „Schülerin/Studentin“; die Seite nennt den Preis je Option nicht. Kategorien: A 38–45 €, B 28–35 €, C 15–25 € (Parkett und Balkon). Shop läuft auf WordPress, WooCommerce nur vermutet. Sonntag Parkett A war „Fast ausverkauft“. Die Slugs der Produktlinks passen nicht zu den Wochentagen im Titel. Kein Instagram verlinkt, keine Mailadresse (nur Kontaktformular mit Team „Karten“). Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.unichor.de/",
+      "https://vm01.unichor.de/karten/shop/",
+      "https://vm01.unichor.de/karten/produkt/montag-parkett-kategorie-b-4/",
+      "https://www.unichor.de/kontakt/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://vm01.unichor.de/karten/shop/",
+          "https://vm01.unichor.de/karten/produkt/montag-parkett-kategorie-b-4/"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

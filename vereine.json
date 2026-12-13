@@ -1053,6 +1053,17 @@
         "zeilenFilter": "\\{\\{AUT"
       },
       "vereine": []
+    },
+    "hs-muc": {
+      "name": "Hochschulen München",
+      "sport": "Hochschule",
+      "quelle": {
+        "typ": "datei",
+        "name": "Fundlauf",
+        "datei": "katalog/hochschulen-muenchen.json",
+        "url": "katalog/hochschulen.json"
+      },
+      "vereine": []
     }
   }
 }

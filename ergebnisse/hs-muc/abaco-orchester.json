@@ -1,0 +1,70 @@
+{
+  "verein": {
+    "name": "Abaco-Orchester",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://abaco-orchester.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "pretix (tickets.abaco-orchester.de)",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 18,
+    "halle": "Herkulessaal der Residenz; Backstage Kulturzentrum (Arena)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Ticketfragen",
+      "kontakt": "tickets@abaco-orchester.de"
+    },
+    "naechstes_heimspiel": "Sinfoniekonzert am 01.02.2027 im Herkulessaal",
+    "beobachtung": "Sinfoniekonzert am 01.02.2027 im Herkulessaal und Crossover „Symphonic Dance“ mit Live-Tanz am 20.02.2027 im Backstage (18 €, ermäßigt 9 €), Verkauf über einen eigenen pretix-Shop.",
+    "quellen": [
+      "https://abaco-orchester.de/",
+      "https://tickets.abaco-orchester.de/symphonicdance/",
+      "https://tickets.abaco-orchester.de/wise2627/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://tickets.abaco-orchester.de/symphonicdance/",
+      "https://tickets.abaco-orchester.de/wise2627/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://abaco-orchester.de/"
+    ],
+    "notiz": "ticketpreis_eur = 18 gilt für Symphonic Dance (regulär). Für das Herkulessaal-Konzert zeigte der Abruf keine Preise: Der Sitzplan läuft per JavaScript, der Text „Keine Sitzplätze verfügbar“ belegt keinen Ausverkauf. karten.abaco-orchester.de leitet über abaco-orchester.de/pretix/ auf den Shop weiter. Mailadresse teils verschleiert angegeben. Kein Instagram auf den gelesenen Seiten. Kapazität nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://abaco-orchester.de/",
+      "https://tickets.abaco-orchester.de/symphonicdance/",
+      "https://tickets.abaco-orchester.de/wise2627/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://tickets.abaco-orchester.de/symphonicdance/",
+          "https://tickets.abaco-orchester.de/wise2627/"
+        ],
+        "anbieter": [
+          "https://tickets.abaco-orchester.de/symphonicdance/",
+          "https://tickets.abaco-orchester.de/wise2627/"
+        ],
+        "ansprechperson": [
+          "https://tickets.abaco-orchester.de/symphonicdance/"
+        ]
+      }
+    }
+  }
+}

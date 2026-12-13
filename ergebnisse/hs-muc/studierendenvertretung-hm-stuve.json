@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Studierendenvertretung HM (StuVe)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://stuve.hm.edu",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "hmstuve",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Vorstand der StuVe",
+      "kontakt": "vorstand-stuve@hm.edu"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die StuVe-Party Project X-Mas (10./11.12., ausdrücklich „Veranstaltet von der StuVe“) hat auf der Eventseite weder Preis noch Ticket- oder Anmeldeweg; dasselbe gilt für die Fachschafts-Glühweinparty am 17.12. und die Glühweinrave am 18.12. im StuVe-Kalender.",
+    "quellen": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/project-x-mas/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/project-x-mas/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Project X-Mas liegt vor dem Stichtag; im Kalender bis Februar 2027 steht danach keine eigene StuVe-Veranstaltung außer Gremiensitzungen (StuPa 22.02.), deshalb naechstes_heimspiel leer. Glühweinparty (Subaula Karlstraße, FS01/02/08) und Glühweinrave (N-Bau, Infanteriestraße 13, Fachschaft MUC.DAI) sind Fachschafts-Events, nicht StuVe; wer dort verkauft, steht auf den Seiten nicht. Das Einreichen in den Kalender ist laut Seite pausiert. Ein HM-Kino-Vorverkauf an den Kinoabenden (FS04, aus dem Vorlauf) gehört nicht zur StuVe.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://stuve.hm.edu/kalender/",
+      "https://stuve.hm.edu/events/project-x-mas/",
+      "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+      "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://stuve.hm.edu/kalender/",
+          "https://stuve.hm.edu/events/project-x-mas/",
+          "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+          "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+        ],
+        "ansprechperson": [
+          "https://stuve.hm.edu/kalender/",
+          "https://stuve.hm.edu/events/project-x-mas/",
+          "https://stuve.hm.edu/events/gluehweinparty-karlstrasse-fs01-fs02-fs08/",
+          "https://stuve.hm.edu/events/gluehweinrave-muc-dai/"
+        ]
+      }
+    }
+  }
+}

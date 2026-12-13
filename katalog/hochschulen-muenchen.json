@@ -1,0 +1,869 @@
+{
+ "stand": "2026-12-13",
+ "quelle": "Fundlauf je Hochschule nach anleitung/hochschule-fund.md (Verzeichnisse der Hochschulgruppen, Studierendenvertretungen, Veranstaltungskalender); Herkunft je Eintrag in „quelle“",
+ "region": "Hochschulen in München (katalog/hochschulen.json, Region muc)",
+ "eintraege": [
+  {
+   "name": "UniKult e.V.",
+   "web": "https://www.unikult.lmu.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Ball",
+    "Party",
+    "Sommerfest",
+    "Konzert",
+    "Kultur"
+   ],
+   "hinweis": "Bezahlt. Uni-Ball am 16.01.2027 mit Ticketverkauf (Start laut Startseite 13.12.2026, 20 Uhr), eigener Ticketshop tickets.unikult.lmu.de; dazu Uni-Sommerfest, Semesteropening, Uni-Kunst, U.Kino. Größter studentischer Veranstalter der Funde, hat schon ein Ticketsystem. Mail laut Uni-Kunst-Seite: info@uni-kult.de (Seite wirkt veraltet).",
+   "quelle": "https://www.unikult.lmu.de/"
+  },
+  {
+   "name": "UniversitätsChor München",
+   "web": "https://www.unichor.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert"
+   ],
+   "hinweis": "Bezahlt. Matthäus-Passion am 14. und 15.03.2027 in der Großen Aula der LMU, eigener Online-Shop (unichor.de/shop), MünchenTicket angekündigt. Die Startseite nennt keine formale Zugehörigkeit zur LMU.",
+   "quelle": "https://www.unichor.de/"
+  },
+  {
+   "name": "Abaco-Orchester",
+   "web": "https://abaco-orchester.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert",
+    "Konzert"
+   ],
+   "hinweis": "Bezahlt. Herkulessaal 01.02.2027 und Backstage 20.02.2027, Kartenverkauf über karten.abaco-orchester.de. Studierende und junge Berufstätige, spielt in der Aula der LMU; keine formale LMU-Zugehörigkeit genannt.",
+   "quelle": "https://abaco-orchester.de/"
+  },
+  {
+   "name": "UNIsono Chor München",
+   "web": "https://unisono-muenchen.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Bezahlt. Konzerte am 13.02.2027 und 21.02.2027, Verkauf über pretix (Überweisung oder PayPal). Unsicher: Bezug zur LMU auf der gelesenen Seite nicht genannt. | Bezug zur LMU nicht belegt; Münchner Studierendenchor.",
+   "quelle": "https://unisono-muenchen.de/konzerte/"
+  },
+  {
+   "name": "Fachschaft Ethnologie LMU",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Bezahlt. Fachschaftsparty am 15.01.2027 in der Glockenbachwerkstatt, Vorverkauf 7 € (von der Fachschaft organisiert), Abendkasse 10 €. Eigene Website und Instagram noch nicht gesucht.",
+   "quelle": "https://www.in-muenchen.de/events/ethno-party-glockenbachwerkstatt-2027.html"
+  },
+  {
+   "name": "Fachschaft Computerlinguistik LMU",
+   "web": "https://fachschaft.cis.lmu.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party",
+    "Erstiwoche",
+    "Sommerfest",
+    "Absolventenfeier"
+   ],
+   "hinweis": "Ersti Party 16.10.2026, Sommerfest 03.07.2026, Absolvierendenfeier 07.11.2026 (Anmeldung über tickets.fs.lmu.de, keine Preise angezeigt), Weihnachtsfeier 11.12.2026. Kein bezahltes Event belegt.",
+   "quelle": "https://fachschaft.cis.lmu.de/events/"
+  },
+  {
+   "name": "MESA e.V. (Münchner Erasmus Studenten Assoziation)",
+   "web": "http://mesa.esn-germany.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Party",
+    "Kultur"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Willkommensparty jedes Semester, Karaoke- und Barabende, Sightseeing. Aktivität und Eintritt nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "AEGEE-München e.V.",
+   "web": "http://aegee-muenchen.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Kultur",
+    "Sport",
+    "Workshops"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Reisen, Seminare, Kultur- und Sportevents. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Akademischer Börsenzirkel München e.V.",
+   "web": "https://www.abz-muenchen.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Networking"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Veranstaltungen zu Finanzen und Networking. Hochschulübergreifend, bei TUM auf Dublette prüfen. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "bonding-studenteninitiative München",
+   "web": "https://münchen.bonding.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Firmenkontaktmesse",
+    "Workshops"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Messen und Trainings. Hochschulübergreifend, bei TUM auf Dublette prüfen. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Sinik",
+   "web": "http://sinik-munich.de/WER-WIR-SIND/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Workshops"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Workshops zu interkultureller Kompetenz. Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Munich Animal Rights Club (MARC)",
+   "web": "https://www.municharc.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Ludwig-Maximilians-Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Networking"
+   ],
+   "hinweis": "Laut LMU-Verzeichnis Community-Events. Bezahlte Events nicht belegt, Aktivität nicht geprüft.",
+   "quelle": "https://www.lmu.de/de/workspace-fuer-studierende/studieren-und-leben/studentische-initiativen/index.html"
+  },
+  {
+   "name": "Studentische Vertretung TUM (AStA)",
+   "web": "https://www.sv.tum.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Studierendenvertretung",
+   "eventarten": [
+    "Erstiwoche",
+    "Kultur",
+    "Open Air",
+    "Party",
+    "Sommerfest"
+   ],
+   "hinweis": "Startseite verlinkt TUNIX und GARNIX Open Air, maiTUM, GLÜHNIX (14.–16.12.2026), Meine erste Uniparty; Menüpunkt Kartenvorverkauf (nicht gelesen). Kontakt sv@fs.tum.de | Kartenvorverkauf im AStA-Büro (Arcisstraße 17, Mo–Fr 10:30–16:30) für Partys der Fachschaften und des AStA (esp, Unity, Brückenfest, MeUp); eigene Großevents TUNIX Open Air, GARNIX, GLÜHNIX, MeUp. Quelle: https://www.sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/",
+   "quelle": "https://www.sv.tum.de/"
+  },
+  {
+   "name": "Fachschaft MPIC TUM",
+   "web": "https://mpic.fs.tum.de/en/",
+   "ort": "Garching",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Ball",
+    "Party"
+   ],
+   "hinweis": "Winterball 15.01.2027, 13 € Eintritt, Vorverkauf vor Ort (eigene Seite ball.fs.tum.de); Sommerparty UNITY 21.05.2026, 10 € VVK / 12 € Abendkasse, nur bar. Kontakt fsmpic@fs.tum.de",
+   "quelle": "https://mpic.fs.tum.de/en/news/2026/winterball/"
+  },
+  {
+   "name": "Fachschaft Heilbronn TUM",
+   "web": "https://hn.fs.tum.de/",
+   "ort": "Heilbronn",
+   "land": "BW",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party",
+    "Erstiwoche"
+   ],
+   "hinweis": "Semester-Opening-Partys, Erstsemester-Events, Spieleabende. Kontakt contact@hn.fs.tum.de",
+   "quelle": "https://hn.fs.tum.de/"
+  },
+  {
+   "name": "Studentische Vertretung Weihenstephan (SCW) TUM",
+   "web": "https://www.sv.tum.de/rstv/startseite/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Studierendenvertretung",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Dachgremium der Fachschaften der School of Life Sciences; SCW-Cafeteria-Party (ohne Datum und Preis)",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Fachschaft Brauwesen, Lebensmitteltechnologie und Bioprozesstechnik TUM",
+   "web": "https://www.lemibrau.de/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Sommerfest"
+   ],
+   "hinweis": "Sommerfest der Brauer; eingetragener Verein. Kontakt vorstand@lemibrau.de",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Fachschaft Biowissenschaften TUM",
+   "web": "https://www.biowiss.fs.tum.de/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Biowiss-Party im Nachtcafe. Kontakt biowiss.fs@ls.tum.de",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Fachschaft Ernährungswissenschaft TUM",
+   "web": "https://www.erni.fs.tum.de/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Ernie-Party im Nachtcafe. Kontakt ernoek@fs.tum.de",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Fachschaft Forstwissenschaften TUM",
+   "web": "https://www.sv.tum.de/fsforst/startseite/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Niko-Party in den Forstgebäuden; Zuordnung zur Fachschaft aus dem Ort geschlossen. Kontakt pr.forst.fs@ls.tum.de",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Fachschaft Landschaft TUM",
+   "web": "https://www.sv.tum.de/rstv/fachschaften/fachschaft-landschaft/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Landespfleger-Fasching; Zuordnung aus dem Namen geschlossen. Kontakt landschaft.fs@ls.tum.de",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Fachschaft Agrar- und Gartenbauwissenschaften TUM",
+   "web": "https://www.sv.tum.de/fsagrar/startseite/",
+   "ort": "Freising-Weihenstephan",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Feiern"
+   ],
+   "hinweis": "Hoffest in Dürnast wird auf der Seite genannt, Veranstalter dort nicht eindeutig. Kontakt agrar.fs@ls.tum.de",
+   "quelle": "https://www.ls.tum.de/en/ls/studies/during-studies/student-representative-bodies/"
+  },
+  {
+   "name": "Campus Cneipe C2 Garching",
+   "web": "https://www.c2.tum.de/",
+   "ort": "Garching",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Feiern"
+   ],
+   "hinweis": "Studentische Kneipe an der Mensa, organisiert Events; Ort des UNITY-Vorverkaufs",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie"
+  },
+  {
+   "name": "ESN TUMi",
+   "web": "https://tumi.esn.world/events",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Party",
+    "Konzert",
+    "Kultur",
+    "Sport"
+   ],
+   "hinweis": "Events für internationale Studierende, von Kultur bis Party",
+   "quelle": "https://www.sv.tum.de/sv/hochschulgruppen/"
+  },
+  {
+   "name": "TUM Jazzband",
+   "web": "https://tumjazzband.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert"
+   ],
+   "hinweis": "Big Band, Konzerte und Auftritte an der TUM",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=5"
+  },
+  {
+   "name": "Campus-Chor Garching",
+   "web": "https://www.ccg.tum.de/",
+   "ort": "Garching",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert"
+   ],
+   "hinweis": "Eigene Konzerte und Auftritte bei TUM-Veranstaltungen",
+   "quelle": "https://www.sv.tum.de/sv/hochschulgruppen/"
+  },
+  {
+   "name": "Accento Orchester München",
+   "web": "https://accento-muenchen.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Semesterkonzert"
+   ],
+   "hinweis": "Zwei Konzerte je Semester",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie"
+  },
+  {
+   "name": "AcTUM Theatergruppe",
+   "web": "https://www.ac-tum.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Theateraufführung"
+   ],
+   "hinweis": "Studentische Theatergruppe mit eigenen Inszenierungen",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie"
+  },
+  {
+   "name": "Cico Jazz Orchester",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Nur Instagram: @cicojazzorchester; Big Band mit Konzerten und Touren",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie"
+  },
+  {
+   "name": "Studentischer Klavierverein München",
+   "web": "https://www.klavierverein-muc.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Proben und Konzerte",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+  },
+  {
+   "name": "der tu film",
+   "web": "https://www.tu-film.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Kultur"
+   ],
+   "hinweis": "Studentisches Kino, Vorführungen dienstags und donnerstags",
+   "quelle": "https://www.sv.tum.de/sv/hochschulgruppen/"
+  },
+  {
+   "name": "Fusian Dance Crew",
+   "web": "https://fusiandance.github.io/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Kultur"
+   ],
+   "hinweis": "Tanzgruppe mit Auftritten bei Events; eigene Veranstaltungen nicht belegt",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=2"
+  },
+  {
+   "name": "StuDnD",
+   "web": "https://studnd.club/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Ball",
+    "Workshop"
+   ],
+   "hinweis": "Spieleabende, Workshops, Fantasy-Bälle (sv.tum.de verlinkt studnd.org)",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+  },
+  {
+   "name": "IKOM TUM",
+   "web": "https://www.ikom-tum.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Career/Gründung",
+   "eventarten": [
+    "Firmenkontaktmesse",
+    "Workshop",
+    "Vortragsabend"
+   ],
+   "hinweis": "Laut SV Deutschlands größtes studentisches Karriereforum, an allen drei Campus; zahlende Seite sind die Firmen",
+   "quelle": "https://www.sv.tum.de/sv/hochschulgruppen/"
+  },
+  {
+   "name": "TEDxTUM",
+   "web": "https://www.tedxtum.com/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Konferenz"
+   ],
+   "hinweis": "TEDx-Konferenzen",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+  },
+  {
+   "name": "MUNTUM",
+   "web": "https://www.muntum.org/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Konferenz"
+   ],
+   "hinweis": "Internationale Model-UN-Konferenzen",
+   "quelle": "https://www.sv.tum.de/sv/hochschulgruppen/"
+  },
+  {
+   "name": "RoboTUM",
+   "web": "https://www.robotum.info",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Konferenz"
+   ],
+   "hinweis": "Veranstaltet den Munich Robotics Summit",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+  },
+  {
+   "name": "TUM Blockchain Club",
+   "web": "https://www.tum-blockchain.com/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Konferenz",
+    "Workshop"
+   ],
+   "hinweis": "Konferenzen, Hackathons, Workshops",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=5"
+  },
+  {
+   "name": "Future Founders Initiative München",
+   "web": "https://ffievents.com/event/muenchen/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Career/Gründung",
+   "eventarten": [
+    "Networking",
+    "Workshop"
+   ],
+   "hinweis": "Networking-Treffen, Fireside Chats, Hackathons",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=2"
+  },
+  {
+   "name": "STARTmunich",
+   "web": "https://www.startmunich.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Career/Gründung",
+   "eventarten": [
+    "Networking"
+   ],
+   "hinweis": "Gründerinitiative mit Events und Mentoring",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+  },
+  {
+   "name": "ISAS München",
+   "web": "https://www.isas-muenchen.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Turnier",
+    "Erstiwoche",
+    "Networking"
+   ],
+   "hinweis": "Turniere, Pubquizze, Erstsemester-Events, Ausflüge",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=2"
+  },
+  {
+   "name": "Japanese Culture Club München",
+   "web": "https://jacc-munich.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Workshop",
+    "Kultur"
+   ],
+   "hinweis": "Workshops und Events zur japanischen Kultur",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=2"
+  },
+  {
+   "name": "Hongkong-Macau Student Society München",
+   "web": "https://hkmss.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Kultur"
+   ],
+   "hinweis": "Filmabende und kulinarische Events",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=2"
+  },
+  {
+   "name": "Munich eSports",
+   "web": "https://munich-esports.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Turnier"
+   ],
+   "hinweis": "Spieleabende, Public Viewings, Turniere",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=3"
+  },
+  {
+   "name": "Faculties Football League",
+   "web": "https://facultiesfootballleague.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulsport",
+   "eventarten": [
+    "Turnier"
+   ],
+   "hinweis": "Sommer-Fußballliga der Fakultäten (sv.tum.de verlinkt eine Jimdo-Seite)",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=2"
+  },
+  {
+   "name": "TSM Championship TUM",
+   "web": "https://miasantum.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Hochschulsport",
+   "eventarten": [
+    "Turnier",
+    "Sport"
+   ],
+   "hinweis": "Studentische Sportturniere wie WHU Euromasters und Royals Cup",
+   "quelle": "https://www.tum.de/community/campusleben/student-clubs-galerie?tx_solr%5Bpage%5D=4"
+  },
+  {
+   "name": "Studierendenvertretung HM (StuVe)",
+   "web": "https://stuve.hm.edu",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Studierendenvertretung",
+   "eventarten": [
+    "Kultur"
+   ],
+   "hinweis": "Project X-Mas am 10.12.2026 laut Kalender; betreibt den zentralen Eventkalender (Einreichen laut Seite pausiert). Instagram @hmstuve",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 01 Architektur HM",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Glühweinparty Karlstraße am 17.12.2026 gemeinsam mit FS02 und FS08. Nur Instagram @fachschaftarchitektur",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 02 Bauingenieurwesen HM",
+   "web": "http://fachschaftbau.wordpress.com",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Glühweinparty Karlstraße am 17.12.2026 gemeinsam mit FS01 und FS08. Instagram @bauingenieurwesenhm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 03 Maschinenbau, Fahrzeug- und Flugzeugtechnik HM",
+   "web": "http://www.fachschaft03.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Feier"
+   ],
+   "hinweis": "Nikolaustag am 08.12.2026 laut Kalender. Instagram @fachschaft03_hm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 04 Elektrotechnik und Informationstechnik HM (HM-Kino)",
+   "web": "http://fs04.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Kultur",
+    "Networking"
+   ],
+   "hinweis": "HM-Kino mit Terminen bis 14.01.2027 (nur Studierende und Hochschulangehörige, kein Preis auf den gelesenen Seiten), Firmen-Speeddating zuletzt 15.04.2026. Instagram @fs04_hm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 06 Angewandte Naturwissenschaften und Mechatronik HM",
+   "web": "http://www.fachschaft06.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Feier"
+   ],
+   "hinweis": "Weihnachtsvorlesung am 16.12.2026; Glühweinwanderung am 01.12.2026 mit MUC.DAI. Instagram @fachschaft06_hm",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 07 Informatik und Mathematik HM",
+   "web": "http://fs.cs.hm.edu",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Feier"
+   ],
+   "hinweis": "Spieleabend Weihnachtsspecial am 17.12.2026, Glühweinverkauf. Instagram @fachschaft07",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 08 Geoinformation HM",
+   "web": "http://fachschaft08.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party"
+   ],
+   "hinweis": "Glühweinparty Karlstraße am 17.12.2026 gemeinsam mit FS01 und FS02. Instagram @fachschaft_08",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft 09 Wirtschaftsingenieurwesen HM",
+   "web": "http://fs09.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party",
+    "Fahrt",
+    "Erstiwochenende",
+    "Feier"
+   ],
+   "hinweis": "Semesteropening- und Semesterclosing-Party (Zero Nine Party), Skifahrt Winter School's Out, Summer School's Out, Isar-Rafting. Ohne Datum, Preis und Ticketweg auf der Startseite. Instagram @fs09_munich, Kontakt info@fs09.de",
+   "quelle": "http://fs09.de"
+  },
+  {
+   "name": "Fachschaft Betriebswirtschaft HM (Business School)",
+   "web": "https://www.fsbw-hm.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [],
+   "hinweis": "UNBELEGT, prüfen: Laut Suchtreffer Semester Opening Party (24.03.2026) und Ersti-Stadtrallye mit Tickets über Eventbrite; Programm-PDF nicht abrufbar (404), eigene Website mit Timeout. Instagram @fachschaft_betriebswirtschaft",
+   "quelle": "https://stuve.hm.edu/fachschaften/"
+  },
+  {
+   "name": "Fachschaft 11 Angewandte Sozialwissenschaften HM",
+   "web": null,
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Kultur",
+    "Feier"
+   ],
+   "hinweis": "Rock'n'Roll Hochschule (08.12.2026) und WinterBasar (10.12.2026). Nur Instagram @fachschaft11",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Fachschaft MUC.DAI HM",
+   "web": "http://fs-mucdai.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Fachschaft",
+   "eventarten": [
+    "Party",
+    "Feier"
+   ],
+   "hinweis": "Glühweinrave am 18.12.2026 im N-Bau, Glühweinwanderung mit FS06. Instagram @fs_mucdai; Website beim Fundlauf nicht erreichbar",
+   "quelle": "https://stuve.hm.edu/kalender/"
+  },
+  {
+   "name": "Chor und Symphonieorchester der Hochschule München",
+   "web": "https://www.hm.edu/musik",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Gemeinsames Semesterabschlusskonzert, z. B. Herkulessaal oder Große Aula der LMU (Flyer 2024, kein Eintrittspreis genannt, aktueller Termin offen). Angebot der Fakultät 13, Verkauf könnte über die Hochschule laufen",
+   "quelle": "https://mediapool.hm.edu/media/fk13/fk13_lokal/2023_studium_generale___aw/aw/musik_3/Flyer_Musikensembles_Sommer_2024.pdf"
+  },
+  {
+   "name": "Big Band der Hochschule München",
+   "web": "https://www.hm.edu/musik",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Ensemble",
+   "eventarten": [
+    "Konzert"
+   ],
+   "hinweis": "Eigenes Konzert an der Hochschule, Auftritte bei Festivals und Sommerfesten (Flyer 2024, kein Eintrittspreis genannt). Angebot der Fakultät 13",
+   "quelle": "https://mediapool.hm.edu/media/fk13/fk13_lokal/2023_studium_generale___aw/aw/musik_3/Flyer_Musikensembles_Sommer_2024.pdf"
+  },
+  {
+   "name": "HOKO Hochschulkontaktmesse München (VWI-HG München e.V.)",
+   "web": "https://hochschulkontaktmesse.com/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Career/Gründung",
+   "eventarten": [
+    "Firmenkontaktmesse"
+   ],
+   "hinweis": "30. HOKO am 03./04.11.2026 an der HM; Besuch kostenlos und ohne Anmeldung, also kein Ticketbedarf beim Messeeintritt. Kontakt info@hoko-online.de",
+   "quelle": "https://hochschulkontaktmesse.com/"
+  },
+  {
+   "name": "Münchner Debatte (Debattierclub)",
+   "web": "https://www.muenchnerdebatte.de",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Hochschule München",
+   "art": "Hochschulgruppe",
+   "eventarten": [
+    "Debatte"
+   ],
+   "hinweis": "Schwacher Beleg: nur im HM-Verzeichnis als Debating Society genannt, keine Termine oder Aktivität geprüft",
+   "quelle": "https://hm.edu/studium_1/im_studium/rund_ums_studium/aktivitaeten/index.en.html"
+  },
+  {
+   "name": "Fachschaft Maschinenbau TUM",
+   "web": "https://fsmb.de/",
+   "ort": "Garching",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [],
+   "hinweis": "Aus der Fachschaftenliste der SV TUM (Nachtrag beim Zusammenführen); Partys der Fachschaften laufen laut SV über den Kartenvorverkauf im AStA-Büro",
+   "quelle": "https://www.sv.tum.de/sv/fachschaftenrat/fachschaften/"
+  },
+  {
+   "name": "Fachschaft Architektur TUM",
+   "web": "https://www.fachschaft-architektur.de/",
+   "ort": "München",
+   "land": "BY",
+   "hochschule": "Technische Universität München",
+   "art": "Fachschaft",
+   "eventarten": [],
+   "hinweis": "Aus der Fachschaftenliste der SV TUM (Nachtrag beim Zusammenführen)",
+   "quelle": "https://www.sv.tum.de/sv/fachschaftenrat/fachschaften/"
+  }
+ ]
+}

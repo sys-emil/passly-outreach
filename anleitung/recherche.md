@@ -18,3 +18,21 @@ Regeln:
 - „keine_angabe" heißt: Du hast die Vereinsseite und ihre Ticket-/Heimspielseiten gelesen, dort steht nichts zu Tickets und kein Shop ist verlinkt oder eingebunden. Das ist ein Befund, kein Nichtwissen. „unbekannt" nur, wenn du die Seiten nicht lesen konntest oder der Verein nicht auffindbar ist.
 - Die Beobachtung soll ein konkreter, prüfbarer Satz sein, der später den Einstieg in eine persönliche Nachricht liefert. Beispiel: „Heimspiel gegen X am 4.10., Karten laut Website nur an der Abendkasse (8 €)". Keine Bewertung, keine Vermutung.
 - Antworte über das Werkzeug `ergebnis`, nicht als Text.
+
+## Hochschul-Veranstalter (Liga mit Sport „Hochschule“)
+
+Statt eines Vereins steht im Auftrag ein Veranstalter an einer Hochschule: Studierendenvertretung (AStA, StuRa, StuVe), Fachschaft, Hochschulgruppe oder Initiative, Uni-Ensemble (Chor, Orchester, Bigband, Theater), Studierendenwerk, Career Service, Gründerzentrum, Alumni-Verein. Der Hinweis im Kurzauftrag nennt, welche Events der Fundlauf bei ihm gefunden hat. Die Felder des Schemas bleiben, sie bedeuten hier:
+
+- `naechstes_heimspiel` = nächstes Event mit Datum und Art („Winterball am 24.1.“, „Gründer-Stammtisch am 9.12.“).
+- `halle` = üblicher Veranstaltungsort (Hörsaal, Mensa, Club, Theatersaal), `kapazitaet` nur, wenn eine Seite sie nennt.
+- `ticketpreis_eur` = regulärer Preis des typischen bezahlten Events; nur Gratis-Events: `null`.
+- `vorverkauf`, mit diesen Zuordnungen:
+  - Anmeldung oder Tickets per Google Forms, Typeform, Tally, Mail, Liste oder Verkauf am Stand in der Mensa = `manuell`. Auch bei Gratis-Events mit Anmeldung, denn die lassen sich mit Passly abbilden.
+  - Eigener Shop eines Ticketdienstes (Eventbrite, pretix, Luma, Ticket Tailor, tixforgigs, …) = `anbieter`.
+  - Party in einem Club, bei der der Club verkauft = `anbieter` mit dem Anbieter des Clubs, und das in der `beobachtung` sagen.
+  - Gratis ohne jede Anmeldung = `eintritt_frei`.
+  - Nur Abendkasse = `keiner`.
+- Es zählt nur der genannte Veranstalter, nicht die Hochschule als Ganzes. Der zentrale Veranstaltungskalender der Hochschule ist kein Ticketweg der Gruppe.
+- `ansprechperson`: das Amt, das Events macht (Kulturreferat, Veranstaltungsreferat, Vorstand der Gruppe), mit der öffentlich angegebenen Funktionsadresse. Keine privaten Adressen einzelner Studierender eintragen.
+- `instagram` ist hier oft der wichtigste Kanal; viele Gruppen kündigen Events nur dort an. Den Handle nur übernehmen, wenn die Website ihn verlinkt.
+- Lehrveranstaltungen, Vorlesungsreihen und Sprechstunden sind keine Events im Sinne des Auftrags.

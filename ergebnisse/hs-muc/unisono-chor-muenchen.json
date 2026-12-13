@@ -1,0 +1,51 @@
+{
+  "verein": {
+    "name": "UNIsono Chor München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://unisono-muenchen.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "pretix",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Verkauft Tickets online über pretix (eingebunden auf https://unisono-muenchen.de/konzerte/: https://unisono-muenchen.de/konzerte/).",
+    "quellen": [
+      "https://unisono-muenchen.de/konzerte/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "vorlauf.mjs (ohne Modell)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://unisono-muenchen.de/konzerte/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Ohne Modell geklärt. Fundlauf-Name „UNIsono Chor München“. Gelesen: https://unisono-muenchen.de/, https://unisono-muenchen.de/konzerte/.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://unisono-muenchen.de/konzerte/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://unisono-muenchen.de/konzerte/"
+        ]
+      }
+    }
+  }
+}

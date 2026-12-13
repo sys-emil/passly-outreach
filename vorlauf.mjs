@@ -77,6 +77,10 @@ const ANBIETER = [
   [/nono-events\.de/, 'nono events'],
   [/pass-consulting\.com/, 'PassShop (pass consulting)'],
   [/solingen-live\.de/, 'solingen-live.de'],
+  // Hochschul-Veranstalter (seit 2026-12-13): Anmeldetools für Workshops und Networking.
+  [/(?:^|\/\/)lu\.ma\//, 'Luma'],
+  [/buytickets\.at|tickettailor\.com/, 'Ticket Tailor'],
+  [/(?:^|\/\/)ti\.to\//, 'Tito'],
   [/getpassly\.de/, 'Passly'],
 ];
 
@@ -90,11 +94,15 @@ const SIGNALE = {
   dauerkarte: /dauerkarte|saisonkarte/,
   bar: /nur bar|barzahlung|bargeld/,
 };
+// Anmeldung über ein Formular statt einen Shop (seit 2026-12-13, Hochschulen): zählt als „manuell“.
+const FORMULAR = /docs\.google\.com\/forms|forms\.gle\/|typeform\.com|tally\.so\/|forms\.office\.com|nuudel|terminplaner|dudle/i;
 
 const args = parseArgs(process.argv.slice(2));
 const ligaId = args.liga ?? 'vbl-pro';
 const vereineJson = JSON.parse(await fs.readFile(path.join(HERE, 'vereine.json'), 'utf8'));
 const liga = vereineJson.ligen[ligaId];
+// Hochschul-Veranstalter nennen ihre Ticketseiten anders als Vereine (Events, Termine, Anmeldung).
+const HOCHSCHULE = liga?.sport === 'Hochschule';
 // Quelle der Teamliste: in vereine.json je Liga („quelle"), sonst VBL über VBL_PFAD.
 const QUELLE = liga?.quelle ?? (VBL_PFAD[ligaId] ? { typ: 'vbl', pfad: VBL_PFAD[ligaId] } : null);
 if (!liga || !QUELLE) {
@@ -395,11 +403,14 @@ async function stufe0WikiListe(q) {
 
 // Teamliste aus einer Datei im Repo (seit 2026-11-16, Laienbühnen Umland): [{name, web, ort,
 // land, quelle}], zusammengestellt aus mehreren Quellen; „quelle“ je Eintrag belegt die Herkunft.
+// Hochschulen (seit 2026-12-13) ergänzen je Eintrag hochschule, art und eventarten aus dem Fundlauf;
+// sie landen als Hinweis im Kurzauftrag, damit das Modell weiß, welche Events gemeint sind.
 async function stufe0Datei(q) {
   const liste = JSON.parse(await fs.readFile(path.join(HERE, q.datei), 'utf8'));
   listeUrl = q.url ?? q.datei;
   return liste.eintraege.map((e) => ({ verband_name: e.name, team_id: e.name, homepage: e.web ?? null, ticketlink: null,
     ort: e.ort ?? null, land: e.land ?? null, land_fest: !!e.land,
+    verband_hinweis: e.hochschule ? `${e.art ?? 'Veranstalter'} an ${e.hochschule}; Events laut Fundlauf: ${(e.eventarten ?? []).join(', ') || 'unbekannt'}${e.hinweis ? `; ${e.hinweis}` : ''}` : e.hinweis ?? null,
     verband_team_url: e.quelle ?? listeUrl, verband_kontakt_url: e.quelle ?? listeUrl, verband_kontakte: [], verband_emails: [] }));
 }
 
@@ -542,7 +553,7 @@ for (const t of teams) {
       for (const [href, txt] of links(s.roh, s.url)) {
         if (seiten.length >= 7) break;
         const h = new URL(href).host.replace(/^www\./, '');
-        if (h === host && /ticket|karten|eintritt|heimspiel|zuschauer|spieltag|preise/i.test(`${href} ${txt}`) && !/\.(pdf|jpe?g|png)$/i.test(href)) seiten.push(href);
+        if (h === host && (HOCHSCHULE ? /ticket|karten|eintritt|event|veranstaltung|termine|programm|anmeld|party|ball\b/i : /ticket|karten|eintritt|heimspiel|zuschauer|spieltag|preise/i).test(`${href} ${txt}`) && !/\.(pdf|jpe?g|png)$/i.test(href) && !(HOCHSCHULE && /sitzung|beschl|ordnung|wahl|gremi|protokoll/i.test(`${href} ${txt}`))) seiten.push(href);
       }
     }
   }
@@ -622,6 +633,7 @@ function auswerten(t, s) {
     if (a && a !== 'Passly' && !t.anbieter) t.anbieter = { name: a, beleg: s.url, wie: `Link auf ${s.url}` };
     const ig = href.match(/instagram\.com\/([A-Za-z0-9_.]{2,30})\/?(?:[?#]|$)/i)?.[1];
     if (ig && !/^(p|reel|reels|explore|stories|accounts|sharer|share)$/i.test(ig)) t.instagram.push(ig.toLowerCase());
+    if (FORMULAR.test(href) && !t.funde.formular) t.funde.formular = { url: s.url, stelle: `Anmeldeformular verlinkt: ${href.slice(0, 120)}` };
     const mail = href.match(/^mailto:([^?]+)/i)?.[1];
     if (mail) t.emails.push(decodeURIComponent(mail).trim().toLowerCase());
   }
@@ -642,6 +654,7 @@ function vorschlag(t) {
   if (t.funde.eintritt_frei) return 'eintritt_frei';
   if (t.funde.abendkasse && !t.funde.vorverkauf) return 'keiner';
   if (t.funde.von_hand && /karte|ticket/i.test(t.funde.von_hand.stelle)) return 'manuell';
+  if (t.funde.formular) return 'manuell';
   if (t.gelesen.length) return 'keine_angabe';
   return 'unbekannt';
 }
@@ -708,7 +721,7 @@ Vorausgefüllte Felder stammen aus dem Vorlauf: behalten, wenn du sie bestätigs
 korrigieren; „TODO" ersetzen. vorverkauf ist der Vorschlag des Vorlaufs, prüfe ihn.
 
 ## Startpunkte
-- Homepage: ${t.homepage ?? 'keine'}
+- Homepage: ${t.homepage ?? 'keine'}${t.verband_hinweis ? `\n- Hinweis: ${t.verband_hinweis}` : ''}
 - Ticketlink (${QUELLE.name}): ${t.ticketlink ?? 'keiner'}${t.ticket_hotline ? `\n- Ticket-Hotline laut ${QUELLE.name}: ${t.ticket_hotline}` : ''}${t.kapazitaet ? `\n- Kapazität laut ${QUELLE.name}: ${t.kapazitaet}` : ''}
 - Schon gelesen: ${t.gelesen.join(', ') || 'nichts'}${t.nicht_lesbar.length ? `\n- Nicht lesbar: ${t.nicht_lesbar.join(', ')}` : ''}
 - ${QUELLE.name}-Seite des Teams: ${t.verband_kontakt_url}

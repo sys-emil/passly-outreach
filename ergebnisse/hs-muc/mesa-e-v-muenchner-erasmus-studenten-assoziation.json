@@ -1,0 +1,77 @@
+{
+  "verein": {
+    "name": "MESA e.V. (Münchner Erasmus Studenten Assoziation)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://mesa.esn-germany.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "pretix (tickets.esn-germany.de)",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 11,
+    "halle": "wechselnd (z. B. Shamrock, Backstage)",
+    "kapazitaet": null,
+    "instagram": "esnmesa",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "PR",
+      "kontakt": "pr@esnmesa.org"
+    },
+    "naechstes_heimspiel": "Karaoke Night am 15.12.2026, 20:30, Shamrock Munich (gratis, ohne Anmeldung)",
+    "beobachtung": "MESA führt im Dezember 2026 einen dichten Kalender im eigenen pretix-Shop; beim Bayern-Basketball am 22.12. (10 €, 9 € mit ESNcard) ist das Kontingent ausverkauft.",
+    "quellen": [
+      "https://tickets.esn-germany.de/esnmesamunich/",
+      "https://tickets.esn-germany.de/esnmesamunich/closingparty25ws/",
+      "https://tickets.esn-germany.de/esnmesamunich/karoake-ws26-12/",
+      "https://tickets.esn-germany.de/esnmesamunich/fcb-basketball-wise26-3/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://tickets.esn-germany.de/esnmesamunich/",
+      "https://tickets.esn-germany.de/esnmesamunich/closingparty25ws/",
+      "https://tickets.esn-germany.de/esnmesamunich/karoake-ws26-12/",
+      "https://tickets.esn-germany.de/esnmesamunich/fcb-basketball-wise26-3/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Ticketpreis 11 € = regulärer Preis der letzten belegten Party (Semester Closing Night mit TUMi, 23.01.2026, Backstage; 9 € mit ESNcard). Instagram und Website sind in der Fußzeile des Ticketshops verlinkt; mesa.esn-germany.de selbst lädt nur per JavaScript. Der Shop wird vom Dachverband ESN Deutschland gestellt, ein Wechsel hängt vermutlich auch an dessen Vorgaben (Einschätzung, nicht belegt). Am 13.12. selbst läuft laut Kalender eine Wanderung zum Eibsee.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://tickets.esn-germany.de/esnmesamunich/",
+      "https://tickets.esn-germany.de/esnmesamunich/closingparty25ws/",
+      "https://tickets.esn-germany.de/esnmesamunich/karoake-ws26-12/",
+      "https://tickets.esn-germany.de/esnmesamunich/fcb-basketball-wise26-3/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://tickets.esn-germany.de/esnmesamunich/",
+          "https://tickets.esn-germany.de/esnmesamunich/closingparty25ws/",
+          "https://tickets.esn-germany.de/esnmesamunich/karoake-ws26-12/",
+          "https://tickets.esn-germany.de/esnmesamunich/fcb-basketball-wise26-3/"
+        ],
+        "instagram": [
+          "https://tickets.esn-germany.de/esnmesamunich/",
+          "https://tickets.esn-germany.de/esnmesamunich/closingparty25ws/",
+          "https://tickets.esn-germany.de/esnmesamunich/karoake-ws26-12/",
+          "https://tickets.esn-germany.de/esnmesamunich/fcb-basketball-wise26-3/"
+        ],
+        "ticketpreis_eur": [
+          "https://tickets.esn-germany.de/esnmesamunich/closingparty25ws/"
+        ],
+        "ansprechperson": []
+      }
+    }
+  }
+}

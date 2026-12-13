@@ -1,0 +1,65 @@
+{
+  "verein": {
+    "name": "Big Band der Hochschule München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://hm-bigband.bastianpusch.de/",
+    "vorverkauf": "eintritt_frei",
+    "anbieter": null,
+    "eintritt_frei": true,
+    "ticketpreis_eur": null,
+    "halle": "Hochschule München, Lothstraße (Konzerte an der HM)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Bastian Pusch",
+      "rolle": "Dirigent",
+      "kontakt": "bastian.pusch@hm.edu"
+    },
+    "naechstes_heimspiel": "Winterkonzert an der HM am 14.12.2026, 19:30 Uhr",
+    "beobachtung": "Winterkonzert an der HM am 14.12.2026 um 19:30 Uhr (Einlass 19 Uhr), Eintritt frei, ohne genannte Anmeldung.",
+    "quellen": [
+      "https://hm-bigband.bastianpusch.de/",
+      "https://www.bastianpusch.de/bands/big-band-der-hochschule-muenchen/",
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://hm-bigband.bastianpusch.de/",
+      "https://www.bastianpusch.de/bands/big-band-der-hochschule-muenchen/",
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Vorlauf-Vorschlag „keiner“ korrigiert: Eintritt frei, kein Ticketweg. Außerdem 16.12.2026 „Xmas Singalong“ im Foyer R-Bau, Eintritt frei. Laut HM-Seite auch Auftritte bei Tanzveranstaltungen, Sommerfesten und externen Konzerten. Auf der Big-Band-Seite weicht das mailto-Ziel (mail@bastianpusch.de) von der sichtbaren hm.edu-Adresse ab; die hm.edu-Adresse steht auch auf gs.hm.edu. Kein Instagram, Kapazität nicht genannt. 4 der 6 Abrufe (HM-Seiten) gemeinsam mit Chor und Orchester.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://hm-bigband.bastianpusch.de/",
+      "https://www.bastianpusch.de/bands/big-band-der-hochschule-muenchen/",
+      "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ansprechperson": [
+          "https://hm-bigband.bastianpusch.de/",
+          "https://gs.hm.edu/studium_generale_aw/kultur_geschichte_und_musik/musik/musik.de.html"
+        ],
+        "vorverkauf": [
+          "https://www.bastianpusch.de/bands/big-band-der-hochschule-muenchen/"
+        ]
+      }
+    }
+  }
+}

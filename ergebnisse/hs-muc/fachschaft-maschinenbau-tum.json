@@ -1,0 +1,69 @@
+{
+  "verein": {
+    "name": "Fachschaft Maschinenbau TUM",
+    "ort": "Garching",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://fsmb.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": true,
+    "ticketpreis_eur": null,
+    "halle": "TUM Maschinenwesen, Boltzmannstraße 15, Garching",
+    "kapazitaet": null,
+    "instagram": "fsmb_tum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Fachschaft (allgemein)",
+      "kontakt": "info@fsmb-tum.de"
+    },
+    "naechstes_heimspiel": "Tanzabend #3 am 14.1.2027, 19 bis 22 Uhr",
+    "beobachtung": "Für das Poker Turnier am 25.1.2027 (kostenlos, Einlass ab 18) läuft die Anmeldung laut fsmb.de über ein Microsoft-Forms-Formular.",
+    "quellen": [
+      "https://fsmb.de/events/",
+      "https://fsmb.de/",
+      "https://fsmb.de/events/tanzabende/tanzabend-3/",
+      "https://fsmb.de/events/poker-turnier/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://fsmb.de/events/",
+      "https://fsmb.de/",
+      "https://fsmb.de/events/tanzabende/tanzabend-3/",
+      "https://fsmb.de/events/poker-turnier/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Auf der Eventseite nur kostenlose Termine (Tanzabende ohne Anmeldung, Poker mit Forms) und wöchentliche Hochschulpolitik-Treffen; keine Fachschaftsparty und kein bezahltes Event gelistet. Ob Partys der FS über den AStA-Vorverkauf laufen, steht auf fsmb.de nicht. E-Mail auf der Seite verschleiert als „info (at) fsmb-tum (dot) de“.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://fsmb.de/events/",
+      "https://fsmb.de/",
+      "https://fsmb.de/events/tanzabende/tanzabend-3/",
+      "https://fsmb.de/events/poker-turnier/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://fsmb.de/events/",
+          "https://fsmb.de/",
+          "https://fsmb.de/events/tanzabende/tanzabend-3/",
+          "https://fsmb.de/events/poker-turnier/"
+        ],
+        "ansprechperson": [],
+        "vorverkauf": []
+      }
+    }
+  }
+}

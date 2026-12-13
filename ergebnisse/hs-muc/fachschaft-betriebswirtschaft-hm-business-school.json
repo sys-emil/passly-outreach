@@ -1,0 +1,58 @@
+{
+  "verein": {
+    "name": "Fachschaft Betriebswirtschaft HM (Business School)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.fsbw-hm.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Eventbrite",
+    "eintritt_frei": false,
+    "ticketpreis_eur": null,
+    "halle": "089 Bar, Lucky Who (Clubs, je nach Party)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Fachschaft Business School e.V. hat für das Semester Opening am 6.10. in der 089 Bar und das Semester Closing am 23.7. im Lucky Who Tickets über Eventbrite angeboten; beide Verkäufe sind beendet, ein neuer Termin ist auf den gelesenen Seiten nicht zu sehen.",
+    "quellen": [
+      "https://www.eventbrite.de/e/semester-opening-wise-2627-der-hm-munchen-in-der-089-bar-tickets-2002154481952",
+      "https://www.eventbrite.de/e/semester-closing-sose-26-im-lucky-who-der-hm-munchen-tickets-1993689157940"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.eventbrite.de/e/semester-opening-wise-2627-der-hm-munchen-in-der-089-bar-tickets-2002154481952",
+      "https://www.eventbrite.de/e/semester-closing-sose-26-im-lucky-who-der-hm-munchen-tickets-1993689157940"
+    ],
+    "quellen_nur_suchtreffer": [
+      "https://www.eventbrite.de/e/semester-opening-party-2026-tickets-1981580667118",
+      "https://www.fsbw-hm.de/die-fachschaft"
+    ],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Hinweis des Fundlaufs zu Eventbrite ist belegt (Veranstalter auf beiden Seiten: Fachschaft Business School e.V.). Jahr steht auf den Seiten nicht, ergibt sich aus „WiSe 26/27“ und „SoSe 26“. Preise waren im Abruf nicht sichtbar, daher null; laut Suchtreffern 6,39 € (Opening März 2026) und 7 € Vorverkauf (Closing Juli 2026), nicht belegt. fsbw-hm.de lief erneut in einen Timeout. Kein Instagram und keine Funktionsadresse belegt. Ob der Club selbst oder die Fachschaft verkauft: Eventbrite nennt die Fachschaft.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.eventbrite.de/e/semester-opening-wise-2627-der-hm-munchen-in-der-089-bar-tickets-2002154481952",
+      "https://www.eventbrite.de/e/semester-closing-sose-26-im-lucky-who-der-hm-munchen-tickets-1993689157940"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "anbieter": [
+          "https://www.eventbrite.de/e/semester-opening-wise-2627-der-hm-munchen-in-der-089-bar-tickets-2002154481952",
+          "https://www.eventbrite.de/e/semester-closing-sose-26-im-lucky-who-der-hm-munchen-tickets-1993689157940"
+        ]
+      }
+    }
+  }
+}

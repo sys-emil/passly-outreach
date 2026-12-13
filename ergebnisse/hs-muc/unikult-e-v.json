@@ -1,0 +1,74 @@
+{
+  "verein": {
+    "name": "UniKult e.V.",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.unikult.lmu.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "pretix (eigener Shop tickets.unikult.lmu.de)",
+    "eintritt_frei": false,
+    "ticketpreis_eur": 89,
+    "halle": "Große Aula der LMU, Geschwister-Scholl-Platz 1",
+    "kapazitaet": null,
+    "instagram": "unikult",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Ticketing (Kontakt im Ticketshop)",
+      "kontakt": "tickets@unikult.lmu.de"
+    },
+    "naechstes_heimspiel": "Uni-Ball am 16.01.2027",
+    "beobachtung": "Uni-Ball am 16.01.2027 in der Großen Aula der LMU, Verkaufsstart 13.12.2026: Karten 89 € (ermäßigt 59 €) nur online im eigenen pretix-Shop, keine Abendkasse.",
+    "quellen": [
+      "https://www.unikult.lmu.de/uni-ball/",
+      "https://tickets.unikult.lmu.de/",
+      "https://tickets.unikult.lmu.de/ball27/",
+      "https://www.unikult.lmu.de/veranstaltungen/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.unikult.lmu.de/uni-ball/",
+      "https://tickets.unikult.lmu.de/ball27/",
+      "https://www.unikult.lmu.de/veranstaltungen/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Anbieter ist pretix (Fußzeile „Event-Ticketing-Software von pretix“). Uhrzeit des Verkaufsstarts widersprüchlich: Shop 12 Uhr, Uni-Ball-Seite 18 Uhr, laut Vorlauf Startseite 20 Uhr. Der Knopf „Zum Ticketshop“ auf der Uni-Ball-Seite zeigt laut Abruf auf eine Adresse von 2026 (tickets.unikult.de/lmu/uniball2026/). Max. 6 Tickets je Person, personalisiert, Umschreibung 5 € ab 09.01.2027. Mailadresse im Shop verschleiert angegeben (tickets[at]unikult[dot]lmu[dot]de). Kapazität auf keiner Seite genannt. Weitere Formate ohne Termin: Uni-Sommerfest, Semesteropening, Uni-Kunst, U.Kino.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.unikult.lmu.de/uni-ball/",
+      "https://tickets.unikult.lmu.de/",
+      "https://tickets.unikult.lmu.de/ball27/",
+      "https://www.unikult.lmu.de/veranstaltungen/"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://tickets.unikult.lmu.de/"
+    ],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.unikult.lmu.de/uni-ball/",
+          "https://tickets.unikult.lmu.de/ball27/"
+        ],
+        "instagram": [
+          "https://www.unikult.lmu.de/uni-ball/",
+          "https://www.unikult.lmu.de/veranstaltungen/"
+        ],
+        "anbieter": [
+          "https://tickets.unikult.lmu.de/ball27/"
+        ],
+        "ansprechperson": []
+      }
+    }
+  }
+}

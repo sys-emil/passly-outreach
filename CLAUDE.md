@@ -100,6 +100,23 @@ einzelnen Verein, optional eine freigegebene Referenz. Ohne Angabe: `vbl-pro`.
    („Recherche <liga>: N Vereine") und pushen. Im Abschluss: Rangliste der oberen fünf,
    welche Vereine `pruefe` auf `niedrig` gesetzt hat, und was offen blieb.
 
+## Auftrag: Hochschule erschließen
+
+Emil sagt z. B. „Hochschulen München“ oder „TUM erschließen“. Ziel: Veranstalter an Hochschulen
+(Fachschaften, Studierendenvertretung, Hochschulgruppen, Ensembles, Career/Gründung, Alumni) mit
+allen Eventarten: Kultur, Feiern, Workshops, Networking, Konferenzen, Bälle, Sport.
+
+1. **Fundlauf** je Hochschule aus `katalog/hochschulen.json` mit `status: "offen"`, genau nach
+   `anleitung/hochschule-fund.md`. Ergebnis: Einträge in der Datei der Region
+   (`katalog/hochschulen-<region>.json`). Eine Hochschule je Subagent, höchstens drei parallel;
+   der Subagent bekommt nur `anleitung/hochschule-fund.md` und den Eintrag seiner Hochschule.
+   Neue Region: Eintrag in `katalog/hochschulen.json`, leere Datei wie `hochschulen-muenchen.json`,
+   Liga `hs-<region>` in `vereine.json` (Kopie von `hs-muc`).
+2. Danach weiter wie bei einer Staffel ab „Ablauf“ Schritt 0 mit `--liga hs-<region>`. Die
+   Recherche folgt dem Abschnitt „Hochschul-Veranstalter“ in `anleitung/recherche.md`.
+3. Briefe gehen an die Funktionsadresse der Gruppe (meist die Hochschuladresse), nie an private
+   Anschriften von Studierenden.
+
 ## Auftrag: Mail für einen Verein
 
 Emil sagt z. B. „Mail für TV SUSPA Altdorf vorbereiten".

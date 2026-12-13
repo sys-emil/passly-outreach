@@ -1,0 +1,64 @@
+{
+  "verein": {
+    "name": "Fachschaft Ethnologie LMU",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.fachschaft.ethnologie.uni-muenchen.de/index.html",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": false,
+    "ticketpreis_eur": 7,
+    "halle": "Glockenbachwerkstatt, Blumenstraße 7, 80331 München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": "Ethnoparty am Freitag, 15.01.2027, 20 Uhr, Glockenbachwerkstatt (7 € Vorverkauf, 10 € Abendkasse)",
+    "beobachtung": "Ethnoparty am 15.1.2027 in der Glockenbachwerkstatt, Vorverkauf durch die Fachschaft 7 €, Abendkasse 10 €; bei den Partys im Januar 2025 und 2026 lief der Vorverkauf per PayPal-Überweisung an eine Privatperson mit Namen für die Gästeliste.",
+    "quellen": [
+      "https://www.in-muenchen.de/events/ethno-party-glockenbachwerkstatt-2027.html",
+      "https://www.glockenbachwerkstatt.de/events/grosse-ethno-party-2/",
+      "https://www.ethnologie.uni-muenchen.de/aktuelles/archiv/2025-veranstaltungen/2025-01-ethnoparty/index.html",
+      "https://www.fachschaft.ethnologie.uni-muenchen.de/index.html"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 6,
+    "quellen_belegt": [
+      "https://www.in-muenchen.de/events/ethno-party-glockenbachwerkstatt-2027.html",
+      "https://www.glockenbachwerkstatt.de/events/grosse-ethno-party-2/",
+      "https://www.ethnologie.uni-muenchen.de/aktuelles/archiv/2025-veranstaltungen/2025-01-ethnoparty/index.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.fachschaft.ethnologie.uni-muenchen.de/index.html"
+    ],
+    "notiz": "Seiten über den web-fetch-Unteragenten (WebFetch) gelesen. Der PayPal-Weg ist für 2025 und 2026 belegt, für 2027 noch nicht angekündigt. Kein pretix (tickets.fs.lmu.de) verlinkt. Die Fachschaftsseite nennt weder E-Mail noch Social-Media-Konto (Unterseite Kontakt nicht gelesen), Ansprechperson und Instagram bleiben leer. Ticketpreis = Vorverkaufspreis. Ein Abruf mehr als vorgesehen, um die fehlende Website zu finden.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.in-muenchen.de/events/ethno-party-glockenbachwerkstatt-2027.html",
+      "https://www.glockenbachwerkstatt.de/events/grosse-ethno-party-2/",
+      "https://www.ethnologie.uni-muenchen.de/aktuelles/archiv/2025-veranstaltungen/2025-01-ethnoparty/index.html",
+      "https://www.fachschaft.ethnologie.uni-muenchen.de/index.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.in-muenchen.de/events/ethno-party-glockenbachwerkstatt-2027.html",
+          "https://www.glockenbachwerkstatt.de/events/grosse-ethno-party-2/",
+          "https://www.ethnologie.uni-muenchen.de/aktuelles/archiv/2025-veranstaltungen/2025-01-ethnoparty/index.html"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}

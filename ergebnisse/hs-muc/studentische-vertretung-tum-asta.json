@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "Studentische Vertretung TUM (AStA)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "hs-muc",
+    "liga_name": "Hochschulen München",
+    "sport": "Hochschule"
+  },
+  "ergebnis": {
+    "website": "https://www.sv.tum.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "GLÜHNIX: Vorplatz der Fakultät für Mathematik/Informatik",
+    "kapazitaet": null,
+    "instagram": "sv4tum",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Referat für Veranstaltungen",
+      "kontakt": "vr@fs.tum.de"
+    },
+    "naechstes_heimspiel": "GLÜHNIX, 14. bis 16.12.2026, täglich 11 bis 21.30 Uhr",
+    "beobachtung": "Vorverkaufskarten für Partys der Fachschaften und des AStA (z. B. esp, Unity, Brückenfest, MeUp) gibt es laut Website im AStA-Büro in der Arcisstraße 17, Montag bis Freitag 10.30 bis 16.30 Uhr; ein Online-Verkauf ist auf den gelesenen Seiten nicht verlinkt.",
+    "quellen": [
+      "https://www.sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/",
+      "https://www.sv.tum.de/sv/startseite/",
+      "https://www.sv.tum.de/sv/team/vorsitz-1/veranstaltungsreferat/",
+      "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/",
+      "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/gluehnix/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-13",
+    "modell": "claude-sonnet-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/",
+      "https://www.sv.tum.de/sv/startseite/",
+      "https://www.sv.tum.de/sv/team/vorsitz-1/veranstaltungsreferat/",
+      "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/",
+      "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/gluehnix/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kein Shop, pretix, Eventbrite oder Formular für Gäste auf Vorverkaufs-, Start-, Referats-, Übersichts- und GLÜHNIX-Seite. GLÜHNIX: kein Ticket und kein Preis genannt, Eintritt frei steht dort nicht; Helfer-Anmeldung über helfen.fs.tum.de. TUNIX, GARNIX und MeUp haben eigene Unterseiten, die nicht gelesen wurden (laut Übersicht TUNIX/GARNIX Juni/Juli, MeUp Oktober, maiTUM Mai). Die SV ist zugleich Verkaufsstelle für Fachschaftspartys, also ein Hebel zu mehreren Gruppen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/",
+      "https://www.sv.tum.de/sv/startseite/",
+      "https://www.sv.tum.de/sv/team/vorsitz-1/veranstaltungsreferat/",
+      "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/",
+      "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/gluehnix/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-13",
+      "fakten": {
+        "instagram": [
+          "https://www.sv.tum.de/sv/das-machen-wir/service/kartenvorverkauf/",
+          "https://www.sv.tum.de/sv/startseite/",
+          "https://www.sv.tum.de/sv/team/vorsitz-1/veranstaltungsreferat/",
+          "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/",
+          "https://www.sv.tum.de/sv/das-machen-wir/veranstaltungen/gluehnix/"
+        ],
+        "ansprechperson": [
+          "https://www.sv.tum.de/sv/team/vorsitz-1/veranstaltungsreferat/"
+        ],
+        "vorverkauf": []
+      }
+    }
+  }
+}
