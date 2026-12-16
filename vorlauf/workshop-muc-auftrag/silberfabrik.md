@@ -1,0 +1,81 @@
+# Auftrag: silberfabrik (Workshops München)
+
+Regeln: anleitung/recherche.md. Datei schreiben nach ergebnisse/workshop-muc/silberfabrik.json.
+Höchstens vier WebFetch-Abrufe, keine Websuche nach der Website (außer die Homepage fehlt unten). Nur mit WebFetch gelesene
+Seiten in ergebnis.quellen und meta.quellen_belegt (gleiche Liste); meta.schritte = deine Abrufe.
+Vorausgefüllte Felder stammen aus dem Vorlauf: behalten, wenn du sie bestätigst, sonst
+korrigieren; „TODO" ersetzen. vorverkauf ist der Vorschlag des Vorlaufs, prüfe ihn.
+
+## Startpunkte
+- Homepage: https://www.silberfabrik.com/
+- Hinweis: Startseite nennt Workshops, offene Druckwerkstatt und Team-Events in München; Termine und Preise nicht gelesen (Unterseiten lieferten keinen Text). Auch Siebdruck-Kits für zuhause.
+- Ticketlink (Fundlauf): keiner
+- Schon gelesen: https://www.silberfabrik.com/, https://www.silberfabrik.com/siebdruck-workshop-muenchen, https://www.silberfabrik.com/easy-printing-workshop, https://www.silberfabrik.com/super-printing-workshop, https://www.silberfabrik.com/privates-siebdruck-event, https://www.silberfabrik.com/teamevent-muenchen
+- Fundlauf-Seite des Teams: https://www.silberfabrik.com/
+- Kontakte laut Fundlauf: keine
+- E-Mails auf der Vereinsseite: kontakt@silberfabrik.com
+- Instagram auf der Vereinsseite: silberfabrik
+- Preise gefunden: keine
+
+- Shop-Technik auf der Seite (nur Hinweis, verkauft vielleicht nur Ware): Wix Bookings
+
+## Funde (Fundstelle, Seite)
+- keine
+
+## Auszüge der schon gelesenen Seiten (zählen als gelesen)
+### https://www.silberfabrik.com/
+Siebdrucken in der Silberfabrik top of page Versandpause bis 06.01.26 Gutscheine online erhätlich! ONLINESHOP WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS Siebdruck & Kreativität erleben Let's get creative together! Siebdrucken mit der silberfabrik: L […] t 2013 von Sarah, Kunstpädagogin mit Herzblut und Vision MEHR ÜBER UNS Good News! Hier kannst du dich zum silberfabrik Newsletter anmelden: Vorname Email * Hiermit bestätige ich, dass ich den silberfabrik Newsletter erhalten möchte. Eine Abmeldung ist jederzeit möglich. * Anmelden INFOS KONTAKT & ANFAHRT IMPRESSUM DATENSCHUTZ AGB FAQ BLOG INSTAGRAM SIEBDRUCK-WISSEN Eigenes Siebdruck-Motiv erstellen SIEBDRUCK-GLOSSAR Siebdruck selber machen […] s Siebdruck Video-Bibliothek &copy;silberfabrik WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS bottom of page
+
+### https://www.silberfabrik.com/siebdruck-workshop-muenchen
+Siebdruck Workshop München | Silberfabrik top of page Versandpause bis 06.01.26 Gutscheine online erhätlich! ONLINESHOP WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS Siebdruck Workshops Gestalte ganz einfach bunte Siebdrucke auf Stoff oder Papier &ndash; ohne Vo […] ommst oder mit Freund*innen: Du bist herzlich willkommen. PRIVATE PRINTING DIVE DEEP START EASY START EASY Workshop Easy Printing TERMINE Du probierst easy-peasy die Drucktechnik Siebdruck aus und stellst mit unseren Motiven wunderschöne Prints auf Papier und Stoff her. WEITER LESEN 89 Euro DIVE DEEP Workshop Super Printing TERMINE Du lernst die Siebdrucktechnik von A-Z kennen, tauchst intensiv in den kreativen Prozess ein und druckst deine ganz individuellen Motive auf Stoff und Papier. WEITER LESEN 139 Euro So funktioniert Siebdruck Siebdruck besticht durch vielseitige Schablonen, Druckträger und außergewöhnliche Farbqualität. &Uuml;ber eine Schablone wird Farbe gedruck […]  in der silberfabrik auch als privater Workshop möglich! INFOS ANFRAGE Good News! Hier kannst du dich zum silberfabrik Newsletter anmelden: Vorname Email * Hiermit bestätige ich, dass ich den silberfabrik Newsletter erhalten möchte. Eine Abmeldung ist jederzeit möglich. * Anmelden INFOS KONTAKT & ANFAHRT IMPRESSUM DATENSCHUTZ AGB FAQ BLOG INSTAGRAM SIEBDRUCK-WISSEN Eigenes Siebdruck-Motiv erstellen SIEBDRUCK-GLOSSAR Siebdruck selber machen […] s Siebdruck Video-Bibliothek &copy;silberfabrik WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS bottom of page
+
+### https://www.silberfabrik.com/easy-printing-workshop
+Easy Printing Workshop | Silberfabrik top of page Versandpause bis 06.01.26 Gutscheine online erhätlich! ONLINESHOP WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS Easy steht bei uns für wenig Aufwand , großen Output und maximalen Spaß ohne Vorkenntnisse. 3 ST […] u hier genau richtig! Teste ganz einfach die Siebdrucktechnik und kreiere mit unseren Motiven schöne Drucke auf Papier und Stoff. TERMINE Termine Easy Printing Service buchen Start Easy: keine Vorbereitung, großer Output und maximaler Spaß ohne Vorkenntnisse. Jetzt unsere verfügbaren Termine entdecken und buchen. Vorkenntnisse? Nicht nötig! Alle können mitmachen und wir zeigen Dir alles, was Du wissen musst, um super schöne Ergebnisse zu erzielen. Druckträger? Gibt's bei u […] tive vorbereitet. Somit kannst du dich ganz auf das Experimentieren mit Formen und Farben konzentrieren. FAQ Easy Printing Anzahl Teilnehmer*innen Der Easy Printing Workshop findet ab sechs und mit maximal acht Personen statt. Workshop Dauer & effektive Druckzeit Der Workshop Easy Printing dauert dr […] st vor Ort Druckträger erwerben oder alternativ gerne selbst welche mitbringen. Sie sollten aus hellem Material sein! Stornierung Buchungen können nicht storniert oder verschoben werden. Gerne kann jedoch jemand anders stattdessen kommen, in diesem Fall bitten wir um eine kurze Info an kontakt@silberfabrik.com . Termine Easy Printing Service buchen Start Easy: keine Vorbereitung, großer Output und maximaler Spaß ohne Vorkenntnisse. Jetzt unsere verfügbaren Termine entdecken und buchen. Alte Gutscheine (in Papierform) einlösen : Buche einfach deinen gewünschten Workshop im Shop, wähle als Zahlungsmittel &bdquo;Vorkasse/&Uuml;berweisung&ldquo; aus und schreib in das Kommentarfeld, dass du einen Gutschein besitzt. Bring den Gutschein dann zum Workshop mit. So kitschig wie wahr: Nichts ist wertvoller als gemeinsame Erlebnisse. Also komm mit deinen Lieben in die silberfabrik. INFOS ANFRAGE PRIVATER WORKSHOP Good News! Hier kannst du dich zum silberfabrik Newsletter anmelden: Vorname Email * Hiermit bestätige ich, dass ich den silberfabrik Newsletter erhalten möchte. Eine Abmeldung ist jederzeit möglich. * Anmelden INFOS KONTAKT & ANFAHRT IMPRESSUM DATENSCHUTZ AGB FAQ BLOG INSTAGRAM SIEBDRUCK-WISSEN Eigenes Siebdruck-Motiv erstellen SIEBDRUCK-GLOSSAR Siebdruck selber machen […] s Siebdruck Video-Bibliothek &copy;silberfabrik WORKSHOPS EASY 
+
+### https://www.silberfabrik.com/super-printing-workshop
+Super Printing Workshop | Silberfabrik top of page Versandpause bis 06.01.26 Gutscheine online erhätlich! ONLINESHOP WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS Workshop Super Printing Wenn du tief eintauchen möchtest in die Technik des Siebdrucks und eine  […] dividuellen Motiven herstellen willst, dann schau dir unseren Super Printing Workshop an, denn er ist genau darauf zugeschnitten. TERMINE Super steht bei uns für ein intensives Kreativerlebnis , technische Expertise und individuelle Druckergebnisse . 5 STUNDEN 139 EUR INDIVIDUELL DIVE DEEP Termine Super Printing Service buchen Der 5-stündige intensive Siebdruck-Workshop, bei dem du deine ganz individuellen Motive druckst! Jetzt unsere verfügbaren Termine entdecken und buchen. Individuelle Motive? Kannst du umsetzen! Du kannst deine eigenen Motive belichten, oder auch Motive von uns verwenden. Druck dich durch unsere Farbpalette und exp […] orfeld benötigt rudimentäre Grundkenntnisse der Bildbearbeitung oder etwas Muse, sich diese anzueignen! FAQ Super Printing Anzahl Teilnehmer*innen Der Super Printing Workshop findet ab fünf und mit maximal sieben Personen statt. Workshop Dauer & effektive Druckzeit Der Workshop Super Printing dauert […] ve auf einem weißen Papier (kein Recyceltes!) ausgedruckt mit! Kann ich mein Sieb nach Hause nehmen? Ja, gerne kannst du für 49,00€ (anstatt 119,00€ im Onlineshop) dein belichtetes Sieb mit nach Hause nehmen um dort weiter zu drucken. Druckträger Du kannst vor Ort Druckträger erwerben oder alternativ gerne selbst welche mitbringen. Sie sollten aus hellem Material sein! Stornierung Buchungen können nicht storniert oder verschoben werden. Gerne kann jedoch jemand anders stattdessen kommen, in diesem Fall bitten wir um eine kurze Info an kontakt@silbe […]  keine Zeit mehr ein Motiv zu gestalten oder anzupassen. Bitte bringe genau die Größen und Varianten mit die du drucken möchtest. Termine Super Printing Service buchen Der 5-stündige intensive Siebdruck-Workshop, bei dem du deine ganz individuellen Motive druckst! Jetzt unsere verfügbaren Termine entdecken und buchen. Alte Gutscheine (in Papierform) einlösen : Buche einfach deinen gewünschten Workshop im Shop, wähle als Zahlungsmittel &bdquo;Vorkasse/&Uuml;berweisung&ldquo; aus und schreib in das Kommentarfeld, dass du einen Gutschein besitzt. Bring den Gutschein dann zum Workshop mit. So kitschig wie wahr: Nichts ist wert
+
+### https://www.silberfabrik.com/privates-siebdruck-event
+Privates Siebdruck-Event | Silberfabrik top of page Versandpause bis 06.01.26 Gutscheine online erhätlich! ONLINESHOP WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS Privates Siebdruck Event So kitschig wie wahr: Nichts ist wertvoller als gemeinsame Erlebnisse.  […] y. Sei es als Geburtstagsfeier, Junggessellinnenabschied oder einfach als Freundinnentag . ​ Dauer: ab 2 Stunden Kosten: ab 490,00€ ANFRAGEN Individuelles Sieb Wir belichten ein Sieb mit euren Motiven (2-4). Anschließend druckt jede*r sein Lieblingsmotiv auf einen Druckträger ihrer Wahl. Druckträger Für jede*n Teilnehmer*in ist ein Druckträger aus Stoff oder Papier inklusive. z.B. Juterucksack, Shirt, Geschirrtuch, Socken... Gemeinsames Andenken Gemeinsam druckt ihr einzigartig […] mit genug Zeit zum Quatschen und Spaß haben. POP UP PRINTING Wir freuen uns über Anfragen und klären weitere Details und mögliche Termine gerne mit euch persönlich FACTSHEET ANFRAGE FAQ Privater Workshop Wie viele Personen müssen wir für einen privaten Workshop sein? Es gibt keine Mindestpersonenanzahl. Allerdings haben wir einen Pauschalpreis von 490€ für bis zu 10 Personen. Die maximale Anzahl der Personen liegt bei 25. Wir freuen uns über deine Anfrage per Mail ! Wie viel kostet der Private Workshop und was ist enthalten? Die private Printing Party kostet 490€ für bis zu 10 Personen. Für jede weitere Person werden 49€ berechnet. Folgendes ist im Preis enthalten: 2 stündiger Workshop in der silberfabrik mit professioneller Workshop Leitung Jeweils ein Druckträger pro Teilnehmer*in Buttonstation (Gestalte 2 individuelle Buttons pro Person) 1 Glas Prosecco oder Limo pro Teilnehmer*in Cookies ​ Wir freuen uns auf deine Email ! ​ Wie lange dauert der Workshop? Die private Printingparty dauert 2 Stunden. Ihr könnt als private Gruppe allerdings auch einen individuellen Termin für Easy Printing Workshop oder Super Printing Workshop ausmachen. Wir freuen uns über deine Anfrage und erzaählen dir gerne mehr über deine Optionen. Wie viele Dr […] hlt werden. Alternativ könnt ihr eigene Motive im Vorfeld vorbereiten. Die Anleitung für die Erstellung befindet sich hier. Jede Teilnehmer*in druckt eines der drei Motive einmal auf ihren Druckträger. Auf was Drucken wir und wie viel? Für jede*n Teilnehmer*in ist ein Druckträger inklusive z.B. Jutetasche, Shirt*, Geschirrtuch, Socken. Jede Teilnehmer*in druckt ein Motiv einmal auf ihren aus
+
+### https://www.silberfabrik.com/teamevent-muenchen
+Teamevent in München | Silberfabrik top of page Versandpause bis 06.01.26 Gutscheine online erhätlich! ONLINESHOP WORKSHOPS EASY PRINTING SUPER PRINTING PRIVATES SIEBDRUCK EVENT OPEN PRINTING WERTGUTSCHEINE SIEBDRUCK@HOME SIEBDRUCK KITS SIEBE EINZELN DRUCKTRÄGER FARBEN RAKEL WERTGUTSCHEINE FÜR UNTERNEHMEN TEAMEVENT MEETINGRAUM POP-UP PRINTING ÜBER UNS Siebdruck-Workshops als Teamevent Better together! Nichts verbindet mehr als gemeinsames Erleben […] wickelt, die sich wunderbar für dein Teamevent in München eignen. ANFRAGEN Team-Workshop Super Printing Dauer: 3,5 Stunden Jede*r Teilnehmer*in belichtet individuelle Motive Jede*r stellt eigene Kleinserie her Vorbereitung nötig Ab 1190 Euro zzgl. MwSt. Team-Workshop Easy Printing Dauer: 3 Stunden Auswahl an 15 vorbereiteten Motiven für jede*n Teilnehmer*in Jede*r stellt eine Kleinserie her Keinerlei Vorbereitung nötig Ab 890 Euro zzgl. MwSt. Team-Workshop Express Dauer: 2 Stunden Belichtung eines individuellen Siebes für die Gruppe Jede*r Teilnehmer*in druckt einmal 1 Druckträger/Teilnehmer*in inklusive Ab 590 Euro zzgl. MwSt. Einen detaillierten &Uuml;berblick zu Inhalt und Unterschieden der Teamevent-Workshops findet ihr in unserem Factsheet . Wir freuen uns über Anfragen. FA […] erke und handgemachte Erinnerungsstücke für dein Team! ANFRAGE FAQ Teamevent München Wie viele Personen können an einem Teamevent teilnehmen? Ob du ein Teamevent in München für eine kleine Gruppe oder ein größeres Team planst, die silberfabrik ist dein Partner für ein inspirierendes Programm. Wir bieten verschiedene Siebdruckworkshops für Teams an. Je nach Format können bis zu 25 Teilnehmer*innen in der silberfabrik Platz finden. Mehr Infos findest du im Factsheet Können wir unser eigenes Motiv drucken? In den Formaten "Teamprinting Express" und " […] ng" könnt ihr gerne zusätzlich welche mitbringen. Sie sollten aus hellem Material sein! Stornierung Bis 46 Tage vor dem gebuchten Termin könnt ihr kostenlos stornieren, danach fallen folgende Stornierungskosten an: 45-30 Tage vor Termin: 20% des Rechnungsbetrags 29-15 Tage vor Termin: 40% des Rechnungsbetrags 14-7 Tage vor Termin: 50% des Rechnungsbetrags 7-0 Tage vor Termin: 100% des Rechnungsbetrags Keine Zeit, zu uns zu kommen? Wir kommen mit unserem Siebdruck-Equipment zu eurer Veranstaltung und drucken individuelle Erinnerungsstücke &ndash; ob Firmenfeier, Messe oder Party. ANFRAGE MEHR ERFAHREN Good News! Hier kannst du dich zum silberfabrik Newsletter anmelden: Vorname Email * Hiermit bestätige ich, dass ich den silberfabrik Newsletter erhalten möchte. Eine Abmeldung ist jede
+
+## Ergebnis (vorausgefüllt)
+```json
+{
+  "verein": {
+    "name": "silberfabrik",
+    "ort": "München (Haidhausen)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.silberfabrik.com/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "silberfabrik",
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "TODO",
+    "quellen": [],
+    "sicherheit": "TODO"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-opus-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 0,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "TODO",
+    "kosten_usd": 0
+  }
+}
+```

@@ -1,0 +1,83 @@
+{
+  "verein": {
+    "name": "Barista Academy by MAXIM Kaffee",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://barista-academy.eu",
+    "vorverkauf": "anbieter",
+    "anbieter": "Regiondo",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 129,
+    "halle": "Groove Coffee Bar, Reisingerstr. 3, München (Sendlinger Tor)",
+    "kapazitaet": 7,
+    "instagram": "barista_academy_munich",
+    "ansprechperson": {
+      "name": "Rallitsa Vakali",
+      "rolle": "Geschäftsführerin Maxim Kaffee GmbH laut Impressum",
+      "kontakt": "info@barista-academy.eu, +49 179 4268791"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Startseite nennt unter Termine & Tickets direkte Online-Buchung mit Sofortbestätigung per E-Mail und Zahlung per PayPal, Klarna und Kreditkarte; Grundkurs 129 €, Kurszeiten Sa und So 10:00 und 14:00 Uhr, Anzeige des Buchungskalenders über JavaScript und Verweis auf Regiondo.",
+    "quellen": [
+      "https://barista-academy.eu/",
+      "https://barista-academy.eu/barista-grundkurs.html",
+      "https://barista-academy.eu/impressum.html"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-16",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://barista-academy.eu/",
+      "https://barista-academy.eu/barista-grundkurs.html",
+      "https://barista-academy.eu/impressum.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Konkrete Einzeltermine nicht lesbar (Kalender braucht JavaScript, Regiondo-Seite per Cloudflare blockiert), daher naechstes_heimspiel null; feste Kurszeiten Sa und So 10:00 und 14:00, Dienstag 17:30. Ob der Kalender selbst auf Regiondo läuft, ist erschlossen aus dem Link barista-kurse-muenchen.regiondo.de und der Bewertung bei Regiondo.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://barista-academy.eu/",
+      "https://barista-academy.eu/barista-grundkurs.html",
+      "https://barista-academy.eu/impressum.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-16",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://barista-academy.eu/",
+          "https://barista-academy.eu/barista-grundkurs.html"
+        ],
+        "kapazitaet": [
+          "https://barista-academy.eu/",
+          "https://barista-academy.eu/barista-grundkurs.html"
+        ],
+        "anbieter": [
+          "https://barista-academy.eu/",
+          "https://barista-academy.eu/barista-grundkurs.html"
+        ],
+        "ansprechperson": [
+          "https://barista-academy.eu/",
+          "https://barista-academy.eu/barista-grundkurs.html",
+          "https://barista-academy.eu/impressum.html"
+        ],
+        "instagram": [
+          "https://barista-academy.eu/barista-grundkurs.html",
+          "https://barista-academy.eu/impressum.html"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Barista Academy by MAXIM Kaffee\nReisingerstr. 3\n80337 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Barista Academy by MAXIM Kaffee,\n\nIhr vergebt eure Workshop-Plätze schon online über Regiondo. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://barista-academy.eu/impressum.html. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

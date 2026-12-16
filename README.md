@@ -73,6 +73,10 @@ Unverlangte Werbe-E-Mails sind nach § 7 Abs. 2 UWG auch an Vereine und Unterneh
 
 Veranstalter an Hochschulen (Fachschaften, AStA/StuVe, Hochschulgruppen, Ensembles, Career/Gründung, Alumni) mit allen Eventarten. Weil es keine Verbandsliste gibt, kommt vor dem Vorlauf ein **Fundlauf** je Hochschule (`anleitung/hochschule-fund.md`): Er liest die Verzeichnisse der Hochschulgruppen und die Seiten der Studierendenvertretung und schreibt die Veranstalter nach `katalog/hochschulen-<region>.json`. Die Hochschulen selbst stehen in `katalog/hochschulen.json` (Region München angelegt). Danach läuft alles wie bei einer Staffel: `npm run vorlauf -- --liga hs-muc --schreibe`, Recherche, `pruefe`, `bericht`, `sync`. Im Admin erscheint das als Sportart „Hochschule“. Gratis-Events mit Anmeldung per Formular zählen als „manuell“ (Passly kann sie gebührenfrei abbilden), Gratis ohne Anmeldung als „Eintritt frei“.
 
+## Workshops (seit 2026-12-15)
+
+Ateliers, Werkstätten und Läden im Raum München (Liga `workshop-muc`, 121 Anbieter). Gefunden über OpenStreetMap (`npm run workshops-osm`) und Websuche je Sparte (`anleitung/workshop-fund.md`), danach wie eine Staffel: Vorlauf, Recherche (`anleitung/workshop-agent.md`), `pruefe`, `bericht`, `briefe`, `sync`. Eigene Punkteformel: Anmeldung von Hand plus belegter nächster Termin zählt am meisten. Im Admin erscheint das als Sportart „Workshop“.
+
 ## Nächste Ausbaustufen
 
 - Weitere Ligen in `vereine.json` (Handball 3. Liga, Basketball ProB, Eishockey Landesliga), gleiches Schema.

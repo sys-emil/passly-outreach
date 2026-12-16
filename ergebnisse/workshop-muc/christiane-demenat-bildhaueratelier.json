@@ -1,0 +1,84 @@
+{
+  "verein": {
+    "name": "Christiane Demenat (Bildhaueratelier)",
+    "ort": "Schwabhausen-Stetten (Lkr. Dachau)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://bildhaueratelier-demenat.de",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 90,
+    "halle": "Stadtatelier und Landatelier (Offene Werkstatt); Sitz laut Impressum Schwabhausen",
+    "kapazitaet": null,
+    "instagram": "bildhaueratelier",
+    "ansprechperson": {
+      "name": "Christiane Demenat",
+      "rolle": null,
+      "kontakt": "info@bildhaueratelier-demenat.de, 0151 220 71 213"
+    },
+    "naechstes_heimspiel": "Offene Werkstatt im Landatelier, 16./17. Januar 2027",
+    "beobachtung": "Anmeldung zu den Bildhauer-Workshops laut Website über die Buchungshotline 0151 220 71 213 oder per „Noch freie Plätze anfragen“, Preis 90 € pro Tag im Landatelier zuzüglich Material.",
+    "quellen": [
+      "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html",
+      "https://www.bildhaueratelier-demenat.de/fuer-dich/meisterkurs.html",
+      "https://www.bildhaueratelier-demenat.de/impressum.html",
+      "https://www.bildhaueratelier-demenat.de/kontakt.html"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html",
+      "https://www.bildhaueratelier-demenat.de/fuer-dich/meisterkurs.html",
+      "https://www.bildhaueratelier-demenat.de/impressum.html",
+      "https://www.bildhaueratelier-demenat.de/kontakt.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Preis 90 € ist der Tagespreis im Landatelier (Stadtatelier 15 € pro Stunde). Kontaktformular auf /kontakt.html vorhanden. Kapazität nicht genannt. Der Ort des Stadtateliers wurde nicht gelesen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html",
+      "https://www.bildhaueratelier-demenat.de/fuer-dich/meisterkurs.html",
+      "https://www.bildhaueratelier-demenat.de/impressum.html",
+      "https://www.bildhaueratelier-demenat.de/kontakt.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html"
+        ],
+        "instagram": [
+          "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html",
+          "https://www.bildhaueratelier-demenat.de/fuer-dich/meisterkurs.html",
+          "https://www.bildhaueratelier-demenat.de/impressum.html",
+          "https://www.bildhaueratelier-demenat.de/kontakt.html"
+        ],
+        "ansprechperson": [
+          "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html",
+          "https://www.bildhaueratelier-demenat.de/fuer-dich/meisterkurs.html",
+          "https://www.bildhaueratelier-demenat.de/impressum.html",
+          "https://www.bildhaueratelier-demenat.de/kontakt.html"
+        ],
+        "vorverkauf": [
+          "https://www.bildhaueratelier-demenat.de/kontakt.html"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Website läuft die Anmeldung zu den Bildhauer-Workshops über die Buchungshotline. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Christiane Demenat\n- Einstieg: Auf eurer Website läuft die Anmeldung zu den Bildhauer-Workshops über die Buchungshotline.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Christiane Demenat (Bildhaueratelier)\nDorfstr. 1\n85247 Schwabhausen",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Christiane Demenat (Bildhaueratelier),\n\nAuf eurer Website läuft die Anmeldung zu den Bildhauer-Workshops über die Buchungshotline.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.bildhaueratelier-demenat.de/impressum.html. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

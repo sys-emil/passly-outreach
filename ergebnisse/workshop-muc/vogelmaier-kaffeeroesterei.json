@@ -1,0 +1,69 @@
+{
+  "verein": {
+    "name": "VogelMaier Kaffeerösterei",
+    "ort": "München-Haidhausen",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.vogelmaier.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Jimdo)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 99,
+    "halle": "VogelMaier Kaffeerösterei, Einsteinstraße 125, München-Haidhausen",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Stefan Vogelgesang",
+      "rolle": "Inhaber laut Impressum",
+      "kontakt": "0179 1262080"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Das Barista-Basic-Seminar (99 EUR, 3,5 Stunden) wird im Jimdo-Shop mit Terminauswahl und Button \"In den Warenkorb\" verkauft; die beiden angezeigten Termine (21.3. und 18.4.2026) sind vorbei und als ausverkauft markiert.",
+    "quellen": [
+      "https://www.vogelmaier.de/",
+      "https://www.vogelmaier.de/seminare/",
+      "https://www.vogelmaier.de/seminare/barista-basic/",
+      "https://www.vogelmaier.de/impressum/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.vogelmaier.de/seminare/barista-basic/",
+      "https://www.vogelmaier.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.vogelmaier.de/",
+      "https://www.vogelmaier.de/seminare/"
+    ],
+    "notiz": "Kein künftiger Termin gelistet. Mailadresse im Impressum verschlüsselt, daher nur Telefon. Bezahlvorgang nicht durchgespielt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.vogelmaier.de/",
+      "https://www.vogelmaier.de/seminare/",
+      "https://www.vogelmaier.de/seminare/barista-basic/",
+      "https://www.vogelmaier.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.vogelmaier.de/seminare/barista-basic/"
+        ],
+        "ansprechperson": [
+          "https://www.vogelmaier.de/impressum/"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

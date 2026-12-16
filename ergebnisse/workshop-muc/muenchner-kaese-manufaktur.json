@@ -1,0 +1,84 @@
+{
+  "verein": {
+    "name": "Münchner Käse Manufaktur",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Shopify)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 109,
+    "halle": "Das Edelweiss, Edelweißstraße 10, München Giesing",
+    "kapazitaet": null,
+    "instagram": "muenchner_kaese_manufaktur",
+    "ansprechperson": {
+      "name": "Johannes Klappacher",
+      "rolle": "Geschäftsführer (mit Sebastian Kreuels und Franz Stuffer), Münchner Käse Manufaktur GmbH",
+      "kontakt": "servus@muenchner-kaese-manufaktur.de"
+    },
+    "naechstes_heimspiel": "Käse-Kurs (Käse selbst machen), Mi 20.01.2027, 18:30 bis 22 Uhr",
+    "beobachtung": "Der Käse-Kurs ist laut Website im eigenen Shopify-Shop buchbar (Datum wählen, „In den Käsekorb legen“, 109 €), Termine zeigen den Status „Ausverkauft“.",
+    "quellen": [
+      "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+      "https://muenchner-kaese-manufaktur.de/collections/kaese-tastings-muenchen",
+      "https://muenchner-kaese-manufaktur.de/products/kaese-wein-tasting-muenchen",
+      "https://muenchner-kaese-manufaktur.de/pages/impressum"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+      "https://muenchner-kaese-manufaktur.de/collections/kaese-tastings-muenchen",
+      "https://muenchner-kaese-manufaktur.de/products/kaese-wein-tasting-muenchen",
+      "https://muenchner-kaese-manufaktur.de/pages/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "GmbH mit mehreren Standorten (Viktualienmarkt, Giesing), eher mittelgroß; Käse-Wein-Tasting kostet 85 €. Kapazität je Termin nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+      "https://muenchner-kaese-manufaktur.de/collections/kaese-tastings-muenchen",
+      "https://muenchner-kaese-manufaktur.de/products/kaese-wein-tasting-muenchen",
+      "https://muenchner-kaese-manufaktur.de/pages/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+          "https://muenchner-kaese-manufaktur.de/collections/kaese-tastings-muenchen"
+        ],
+        "anbieter": [
+          "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen"
+        ],
+        "instagram": [
+          "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+          "https://muenchner-kaese-manufaktur.de/collections/kaese-tastings-muenchen",
+          "https://muenchner-kaese-manufaktur.de/products/kaese-wein-tasting-muenchen",
+          "https://muenchner-kaese-manufaktur.de/pages/impressum"
+        ],
+        "ansprechperson": [
+          "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+          "https://muenchner-kaese-manufaktur.de/collections/kaese-tastings-muenchen",
+          "https://muenchner-kaese-manufaktur.de/products/kaese-wein-tasting-muenchen",
+          "https://muenchner-kaese-manufaktur.de/pages/impressum"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Münchner Käse Manufaktur\nPrinzregentenstraße 105\n81677 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Münchner Käse Manufaktur,\n\nIhr vergebt eure Workshop-Plätze schon online über euren eigenen Shop. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://muenchner-kaese-manufaktur.de/pages/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

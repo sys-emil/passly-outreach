@@ -1,0 +1,66 @@
+{
+  "verein": {
+    "name": "Vestudio",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.ve-studio.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Squarespace)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 80,
+    "halle": "vestudio, Apianstraße 1, 80796 München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "contact@ve-studio.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Workshop-Seite steht als einziger Eintrag „Material Explorations I: Tissue Paper“ für 80 € im Squarespace-Shop mit dem Status „Sold out“, ein Termin ist nicht genannt, Newsletter für neue Workshops.",
+    "quellen": [
+      "https://www.ve-studio.de/",
+      "https://www.ve-studio.de/workshop",
+      "https://www.ve-studio.de/contact"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.ve-studio.de/workshop",
+      "https://www.ve-studio.de/contact"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.ve-studio.de/"
+    ],
+    "notiz": "Dass der Workshop im Shop bezahlbar ist, ist erschlossen aus Preis und Sold-out-Anzeige im Shop-Raster, der Kaufvorgang selbst war wegen Ausverkauf nicht sichtbar. Kein Datum, keine Ansprechperson mit Namen. Seite ist englischsprachig.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.ve-studio.de/",
+      "https://www.ve-studio.de/workshop",
+      "https://www.ve-studio.de/contact"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.ve-studio.de/workshop"
+        ],
+        "ansprechperson": [
+          "https://www.ve-studio.de/contact"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

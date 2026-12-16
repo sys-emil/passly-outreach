@@ -1,0 +1,85 @@
+{
+  "verein": {
+    "name": "Werkstatt Null",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.werkstattnull.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 65,
+    "halle": "Werkstatt Null, Schellingstraße 46, München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Werkstatt Null",
+      "rolle": "Atelier",
+      "kontakt": "werkstattnull@outlook.de, +49 15562670301"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Workshop-Seite hat jeder Workshop (Leather Journal 59 Euro, Handbuilding Basics 65 Euro, Metal Guss und Keramik 105 Euro) einen Button Buchen mit Terminkalender; Feiern und JGA ab 8 Personen nur per Mail.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://www.werkstattnull.de/",
+      "https://www.werkstattnull.de/book-online",
+      "https://www.werkstattnull.de/booking-calendar/handbuilding-basics",
+      "https://www.werkstattnull.de/booking-calendar/create-your-own-leather-journal",
+      "https://www.werkstattnull.de/booking-calendar/metal-guss-und-keramik-workshop"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-16",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.werkstattnull.de/",
+      "https://www.werkstattnull.de/book-online",
+      "https://www.werkstattnull.de/booking-calendar/handbuilding-basics",
+      "https://www.werkstattnull.de/booking-calendar/create-your-own-leather-journal",
+      "https://www.werkstattnull.de/booking-calendar/metal-guss-und-keramik-workshop"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Vorlauf nannte Wix Events, die Seiten /booking-calendar/ und der Hinweis Service buchen sprechen für Wix Bookings. Ob beim Buchen online bezahlt wird, steht nicht im Text (Rückerstattungsrichtlinie ist verlinkt). Termine werden nachgeladen und waren nicht sichtbar, daher kein naechstes_heimspiel. Angeboten werden auch Tisch reservieren und freies Kommen ohne Termin.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.werkstattnull.de/",
+      "https://www.werkstattnull.de/book-online",
+      "https://www.werkstattnull.de/booking-calendar/handbuilding-basics",
+      "https://www.werkstattnull.de/booking-calendar/create-your-own-leather-journal",
+      "https://www.werkstattnull.de/booking-calendar/metal-guss-und-keramik-workshop"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-16",
+      "fakten": {
+        "anbieter": [
+          "https://www.werkstattnull.de/",
+          "https://www.werkstattnull.de/book-online",
+          "https://www.werkstattnull.de/booking-calendar/handbuilding-basics",
+          "https://www.werkstattnull.de/booking-calendar/create-your-own-leather-journal",
+          "https://www.werkstattnull.de/booking-calendar/metal-guss-und-keramik-workshop"
+        ],
+        "ansprechperson": [
+          "https://www.werkstattnull.de/",
+          "https://www.werkstattnull.de/book-online",
+          "https://www.werkstattnull.de/booking-calendar/handbuilding-basics",
+          "https://www.werkstattnull.de/booking-calendar/create-your-own-leather-journal",
+          "https://www.werkstattnull.de/booking-calendar/metal-guss-und-keramik-workshop"
+        ],
+        "ticketpreis_eur": [
+          "https://www.werkstattnull.de/book-online"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Werkstatt Null\nSchellingstraße 46\n80799 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Werkstatt Null,\n\nIhr vergebt eure Workshop-Plätze schon online über Wix Bookings. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.werkstattnull.de/general-clean. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

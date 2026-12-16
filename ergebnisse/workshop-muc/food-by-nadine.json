@@ -1,0 +1,72 @@
+{
+  "verein": {
+    "name": "Food by Nadine",
+    "ort": "Planegg",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.foodbynadine.com",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Wix)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 100,
+    "halle": "Miam, Ohlmüllerstraße 28, München (Au-Haidhausen); Online-Kurse per Video",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Nadine Stahl",
+      "rolle": null,
+      "kontakt": "info@foodbynadine.com, +49 163 3703768"
+    },
+    "naechstes_heimspiel": "Richtig kochen mit Tofu und Tempeh am 04.03.2027 (Präsenz)",
+    "beobachtung": "Auf der Terminseite führt „Anmelden“ zu Produktseiten mit „In den Warenkorb“ und „Sofort kaufen“, die Kaufbestätigung gilt als Ticket (Präsenzkurse 100 €, Online-Kurse 49 €); einzelne Kurse tragen nur „Interesse melden“.",
+    "quellen": [
+      "https://www.foodbynadine.com/",
+      "https://www.foodbynadine.com/termine",
+      "https://www.foodbynadine.com/product-page/asiatische-k%C3%BCche-zu-besuch-in-laos-japan-thailand-und-co-1"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.foodbynadine.com/",
+      "https://www.foodbynadine.com/termine",
+      "https://www.foodbynadine.com/product-page/asiatische-k%C3%BCche-zu-besuch-in-laos-japan-thailand-und-co-1"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Teil der Termine ohne Datum („Interesse melden“). Preis 0,00 € auf der Startseite bei Präsenzkursen ist ein Platzhalter, die Terminseite nennt 100 €. Ein Google-Formular für Anmeldungen ist auf der Terminseite zusätzlich verlinkt, Rolle unklar.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.foodbynadine.com/",
+      "https://www.foodbynadine.com/termine",
+      "https://www.foodbynadine.com/product-page/asiatische-k%C3%BCche-zu-besuch-in-laos-japan-thailand-und-co-1"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.foodbynadine.com/",
+          "https://www.foodbynadine.com/termine",
+          "https://www.foodbynadine.com/product-page/asiatische-k%C3%BCche-zu-besuch-in-laos-japan-thailand-und-co-1"
+        ],
+        "ticketpreis_eur": [
+          "https://www.foodbynadine.com/termine",
+          "https://www.foodbynadine.com/product-page/asiatische-k%C3%BCche-zu-besuch-in-laos-japan-thailand-und-co-1"
+        ],
+        "anbieter": []
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Food by Nadine\nRegerstr. 13\n81541 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Food by Nadine,\n\nIhr vergebt eure Workshop-Plätze schon online über euren eigenen Shop. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.foodbynadine.com/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

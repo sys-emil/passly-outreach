@@ -1,0 +1,71 @@
+{
+  "verein": {
+    "name": "Unartig - erfrischend anders",
+    "ort": "Bad Tölz",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.unartig-erfrischend-anders.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 149,
+    "halle": "Dietramszell (Nordhofstraße 5a)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "info@unartig-floristik.com, 0176 5235 7954"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Der einzige gelistete Workshop (08.01.26, 14 bis 18 Uhr, 149 €) hat einen Buchen-Button zum Wix-Buchungskalender; der Termin ist vorbei.",
+    "quellen": [
+      "https://www.unartig-erfrischend-anders.de/",
+      "https://www.unartig-erfrischend-anders.de/workshops",
+      "https://www.unartig-erfrischend-anders.de/booking-calendar/08-01-26"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.unartig-erfrischend-anders.de/",
+      "https://www.unartig-erfrischend-anders.de/workshops",
+      "https://www.unartig-erfrischend-anders.de/booking-calendar/08-01-26"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kein Termin nach heute gefunden. Zahlung im Wix-Bookings-Ablauf nicht abgerufen, daher mittel. Workshop ist ein Coaching-Format (Zielklarheit, Board), Ort Dietramszell außerhalb Münchens.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.unartig-erfrischend-anders.de/",
+      "https://www.unartig-erfrischend-anders.de/workshops",
+      "https://www.unartig-erfrischend-anders.de/booking-calendar/08-01-26"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "anbieter": [
+          "https://www.unartig-erfrischend-anders.de/",
+          "https://www.unartig-erfrischend-anders.de/workshops",
+          "https://www.unartig-erfrischend-anders.de/booking-calendar/08-01-26"
+        ],
+        "ansprechperson": [
+          "https://www.unartig-erfrischend-anders.de/",
+          "https://www.unartig-erfrischend-anders.de/workshops",
+          "https://www.unartig-erfrischend-anders.de/booking-calendar/08-01-26"
+        ],
+        "ticketpreis_eur": [
+          "https://www.unartig-erfrischend-anders.de/workshops"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "Suuapinga",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://suuapinga.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Shopify)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 139,
+    "halle": "Rösterei Müllerstraße, München (Glockenbach)",
+    "kapazitaet": 8,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Vier Barista-Kurse (Espresso, Latte Art, Filter Coffee, Sensory Skills, je 139 €, höchstens 8 Teilnehmende) liegen im Shopify-Shop mit Button Add to cart, Termine sind auf den Kursseiten nicht angegeben.",
+    "quellen": [
+      "https://suuapinga.com/collections/courses",
+      "https://suuapinga.com/pages/barista-courses",
+      "https://suuapinga.com/products/espresso-course"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://suuapinga.com/collections/courses",
+      "https://suuapinga.com/products/espresso-course"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://suuapinga.com/pages/barista-courses"
+    ],
+    "notiz": "Auf den Kursseiten stehen keine Termine, nur Sprachauswahl (Deutsch oder Englisch) und Menge; wie das Datum festgelegt wird, ist nicht lesbar. Sechs Filialen laut Vorlauf, die Kurse laufen in der Rösterei Müllerstraße.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://suuapinga.com/collections/courses",
+      "https://suuapinga.com/pages/barista-courses",
+      "https://suuapinga.com/products/espresso-course"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://suuapinga.com/collections/courses",
+          "https://suuapinga.com/products/espresso-course"
+        ],
+        "kapazitaet": [
+          "https://suuapinga.com/products/espresso-course"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

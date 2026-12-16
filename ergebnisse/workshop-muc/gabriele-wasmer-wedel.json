@@ -1,0 +1,55 @@
+{
+  "verein": {
+    "name": "Gabriele Wasmer-Wedel",
+    "ort": "Region München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "http://www.galerie-wasmer-wedel.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Malstudio, Willibaldplatz 3, München (Neuhausen)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Gabriele Wasmer-Wedel",
+      "rolle": "Inhaberin",
+      "kontakt": "info@atelier-wasmer-wedel.de, 089 54650230"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Startseite steht, dass derzeit keine Kurse an der Volkshochschule München angeboten werden; zu eigenen Kursterminen, Preisen oder einer Anmeldung steht nichts, nur Ausstellungsstücke und Ansicht im Atelier nach Terminvereinbarung.",
+    "quellen": [
+      "http://www.galerie-wasmer-wedel.de/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "http://www.galerie-wasmer-wedel.de/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "kein Zielkunde: Die Seite nennt keine aktuellen Kurse, nur den Satz, dass keine Kurse mehr an der Volkshochschule München angeboten werden; die Unterseiten zeigen Kursarbeiten aus früheren Kursen, Preise, Termine und Anmeldeweg fehlen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "http://www.galerie-wasmer-wedel.de/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "http://www.galerie-wasmer-wedel.de/"
+        ]
+      }
+    }
+  }
+}

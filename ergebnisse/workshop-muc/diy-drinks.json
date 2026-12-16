@@ -1,0 +1,102 @@
+{
+  "verein": {
+    "name": "DIY & Drinks",
+    "ort": "München (Schwabing, Clemensstr. 15)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.diyanddrinks.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 59,
+    "halle": "DIY & Drinks Atelier, Schwabing, München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "DIY & Drinks UG",
+      "rolle": null,
+      "kontakt": "crew@diyanddrinks.de"
+    },
+    "naechstes_heimspiel": "Di 12.01.2027 19:00, Raysin Terrazzo & Marble Design",
+    "beobachtung": "Offene Workshops haben je Termin einen Buchen-Button mit Preis (z. B. 59 €) und Verfügbarkeitsanzeige über Wix Bookings; die FAQ nennt die Plätze „wie Kino- und Theatertickets“, nicht stornierbar, aber übertragbar. Private Events werden per Anfrageformular gebucht.",
+    "quellen": [
+      "https://www.diyanddrinks.de/",
+      "https://www.diyanddrinks.de/raysin-workshop",
+      "https://www.diyanddrinks.de/perlenworkshop-muenchen",
+      "https://www.diyanddrinks.de/polymerclay-workshop",
+      "https://www.diyanddrinks.de/makramee-kurs-muenchen",
+      "https://www.diyanddrinks.de/sticken-workshop-muenchen",
+      "https://www.diyanddrinks.de/service-page/raysin-terrazzo-marble-design-68",
+      "https://www.diyanddrinks.de/faq"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.diyanddrinks.de/",
+      "https://www.diyanddrinks.de/raysin-workshop",
+      "https://www.diyanddrinks.de/perlenworkshop-muenchen",
+      "https://www.diyanddrinks.de/polymerclay-workshop",
+      "https://www.diyanddrinks.de/makramee-kurs-muenchen",
+      "https://www.diyanddrinks.de/sticken-workshop-muenchen",
+      "https://www.diyanddrinks.de/service-page/raysin-terrazzo-marble-design-68",
+      "https://www.diyanddrinks.de/faq"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Bezahlvorgang selbst nicht abgerufen; Wix Bookings aus Buchen-Link, Preisfeld und Servicepage-URL erschlossen. Preise variieren je Workshop (ab 30 bis 59 €).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.diyanddrinks.de/",
+      "https://www.diyanddrinks.de/raysin-workshop",
+      "https://www.diyanddrinks.de/perlenworkshop-muenchen",
+      "https://www.diyanddrinks.de/polymerclay-workshop",
+      "https://www.diyanddrinks.de/makramee-kurs-muenchen",
+      "https://www.diyanddrinks.de/sticken-workshop-muenchen",
+      "https://www.diyanddrinks.de/service-page/raysin-terrazzo-marble-design-68",
+      "https://www.diyanddrinks.de/faq"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "anbieter": [
+          "https://www.diyanddrinks.de/",
+          "https://www.diyanddrinks.de/raysin-workshop",
+          "https://www.diyanddrinks.de/perlenworkshop-muenchen",
+          "https://www.diyanddrinks.de/polymerclay-workshop",
+          "https://www.diyanddrinks.de/makramee-kurs-muenchen",
+          "https://www.diyanddrinks.de/sticken-workshop-muenchen",
+          "https://www.diyanddrinks.de/service-page/raysin-terrazzo-marble-design-68",
+          "https://www.diyanddrinks.de/faq"
+        ],
+        "ansprechperson": [
+          "https://www.diyanddrinks.de/",
+          "https://www.diyanddrinks.de/raysin-workshop",
+          "https://www.diyanddrinks.de/perlenworkshop-muenchen",
+          "https://www.diyanddrinks.de/polymerclay-workshop",
+          "https://www.diyanddrinks.de/makramee-kurs-muenchen",
+          "https://www.diyanddrinks.de/sticken-workshop-muenchen",
+          "https://www.diyanddrinks.de/faq"
+        ],
+        "ticketpreis_eur": [
+          "https://www.diyanddrinks.de/raysin-workshop",
+          "https://www.diyanddrinks.de/perlenworkshop-muenchen",
+          "https://www.diyanddrinks.de/polymerclay-workshop",
+          "https://www.diyanddrinks.de/service-page/raysin-terrazzo-marble-design-68"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "DIY & Drinks\nClemensstr. 15\n80803 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von DIY & Drinks,\n\nIhr vergebt eure Workshop-Plätze schon online über Wix Bookings. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.diyanddrinks.de/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

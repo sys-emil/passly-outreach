@@ -1,0 +1,79 @@
+{
+  "verein": {
+    "name": "Haderner Bräu",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.haderner.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "Regiondo",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 135,
+    "halle": "Haderner Bräu, Großhaderner Straße 56a, München (Großhadern)",
+    "kapazitaet": 16,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Max Kirmair",
+      "rolle": "Ansprechpartner Brauseminare",
+      "kontakt": "brauseminar@haderner.de, 089 92 58 19 88"
+    },
+    "naechstes_heimspiel": "Haderner Winterzauber am 16.01.2027 (Braukurs-Termine nicht gelesen)",
+    "beobachtung": "Der Braukurs (5,5 Stunden, 8 bis 16 Personen, ab 135 € pro Person) hat auf der Seite „Jetzt buchen“, eingebunden ist das Regiondo-Katalog-Widget; Feiern und Gruppen nur auf Anfrage per Mail.",
+    "quellen": [
+      "https://www.haderner.de/",
+      "https://www.haderner.de/braukurs-in-muenchen/",
+      "https://www.haderner.de/brauereifuehrung-muenchen-mit-bierverkostung-haderner-braeu/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.haderner.de/",
+      "https://www.haderner.de/braukurs-in-muenchen/",
+      "https://www.haderner.de/brauereifuehrung-muenchen-mit-bierverkostung-haderner-braeu/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Regiondo aus dem Skript-Einbau der Braukurs-Seite geschlossen; Termine des Braukurses stehen im Widget und wurden nicht gelesen. Winterzauber ist ein Brauerei-Event, kein Braukurs. Brauerei mit Gastronomie, Workshops sind ein Teil des Angebots.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.haderner.de/",
+      "https://www.haderner.de/braukurs-in-muenchen/",
+      "https://www.haderner.de/brauereifuehrung-muenchen-mit-bierverkostung-haderner-braeu/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "kapazitaet": [
+          "https://www.haderner.de/",
+          "https://www.haderner.de/braukurs-in-muenchen/",
+          "https://www.haderner.de/brauereifuehrung-muenchen-mit-bierverkostung-haderner-braeu/"
+        ],
+        "ansprechperson": [
+          "https://www.haderner.de/",
+          "https://www.haderner.de/braukurs-in-muenchen/",
+          "https://www.haderner.de/brauereifuehrung-muenchen-mit-bierverkostung-haderner-braeu/"
+        ],
+        "ticketpreis_eur": [
+          "https://www.haderner.de/braukurs-in-muenchen/"
+        ],
+        "anbieter": [
+          "https://www.haderner.de/braukurs-in-muenchen/",
+          "https://www.haderner.de/brauereifuehrung-muenchen-mit-bierverkostung-haderner-braeu/"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Haderner Bräu\nGroßhaderner Straße 56a\n81375 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Haderner Bräu,\n\nIhr vergebt eure Workshop-Plätze schon online über Regiondo. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.haderner.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

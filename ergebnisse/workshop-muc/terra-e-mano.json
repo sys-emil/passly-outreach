@@ -1,0 +1,92 @@
+{
+  "verein": {
+    "name": "Terra e Mano",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.terra-e-mano.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 64,
+    "halle": "Terra e Mano, Lothringer Straße 17, 81667 München (Haidhausen)",
+    "kapazitaet": null,
+    "instagram": "terra.e.mano",
+    "ansprechperson": {
+      "name": "Katharina Bittel und Laura Dietze",
+      "rolle": "Gesellschafterinnen der Terra e Mano GbR laut Impressum",
+      "kontakt": "hallo@terra-e-mano.de, 0176 84902930"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Töpferkurse (Modellierkurs 2,5 Stunden 64 €) werden laut Website „online in zwei Minuten“ über Wix-Buchungskalender mit Datum und Uhrzeit gebucht, Kurse finden ab 3 Anmeldungen statt, daneben gibt es Gutscheine und private Events auf Anfrage.",
+    "quellen": [
+      "https://www.terra-e-mano.de/",
+      "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+      "https://www.terra-e-mano.de/private-events",
+      "https://www.terra-e-mano.de/booking-calendar/modellierkurs",
+      "https://www.terra-e-mano.de/impressum"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.terra-e-mano.de/",
+      "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+      "https://www.terra-e-mano.de/private-events",
+      "https://www.terra-e-mano.de/booking-calendar/modellierkurs",
+      "https://www.terra-e-mano.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die Terminliste lädt per JavaScript, daher kein konkreter nächster Termin. Dass online auch bezahlt wird, ist nicht wörtlich belegt (Preise „inklusive Material und Brand“, Gutschein „sofort per Mail“, Wix Bookings mit Buchungskalender); Zahlung deshalb nur erschlossen. Private Events (6 bis 16 Personen) nur auf Anfrage.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.terra-e-mano.de/",
+      "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+      "https://www.terra-e-mano.de/private-events",
+      "https://www.terra-e-mano.de/booking-calendar/modellierkurs",
+      "https://www.terra-e-mano.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "anbieter": [
+          "https://www.terra-e-mano.de/",
+          "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+          "https://www.terra-e-mano.de/private-events",
+          "https://www.terra-e-mano.de/booking-calendar/modellierkurs",
+          "https://www.terra-e-mano.de/impressum"
+        ],
+        "instagram": [
+          "https://www.terra-e-mano.de/",
+          "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+          "https://www.terra-e-mano.de/private-events",
+          "https://www.terra-e-mano.de/booking-calendar/modellierkurs",
+          "https://www.terra-e-mano.de/impressum"
+        ],
+        "ansprechperson": [
+          "https://www.terra-e-mano.de/",
+          "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+          "https://www.terra-e-mano.de/private-events",
+          "https://www.terra-e-mano.de/booking-calendar/modellierkurs",
+          "https://www.terra-e-mano.de/impressum"
+        ],
+        "ticketpreis_eur": [
+          "https://www.terra-e-mano.de/t%C3%B6pferkurse"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Terra e Mano\nLothringer Straße 17\n81667 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Terra e Mano,\n\nIhr vergebt eure Workshop-Plätze schon online über Wix Bookings. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.terra-e-mano.de/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

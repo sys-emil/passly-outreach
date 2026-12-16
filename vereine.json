@@ -1064,6 +1064,17 @@
         "url": "katalog/hochschulen.json"
       },
       "vereine": []
+    },
+    "workshop-muc": {
+      "name": "Workshops München",
+      "sport": "Workshop",
+      "quelle": {
+        "typ": "datei",
+        "name": "Fundlauf",
+        "datei": "katalog/workshops-muenchen.json",
+        "url": "katalog/workshops-muenchen.json"
+      },
+      "vereine": []
     }
   }
 }

@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "tinissima",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.tinissima.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 440,
+    "halle": "Laden-Atelier tinissima, Pariser Straße 31, München (Haidhausen)",
+    "kapazitaet": 2,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Christine Berger",
+      "rolle": "Inhaberin laut AGB",
+      "kontakt": "mail@tinissima.de, 089 44109592"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Der Goldschmiede-Workshop (2 Tage, 440 EUR pro Person, 2 Teilnehmende) wird mit flexiblem Termin vereinbart: \"Fragen Sie mich gerne wegen eines Termins an\"; Kontakt per Mail oder Telefon.",
+    "quellen": [
+      "https://www.tinissima.de/",
+      "https://www.tinissima.de/kopie-von-impressum"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.tinissima.de/",
+      "https://www.tinissima.de/kopie-von-impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "nur auf Anfrage: keine offenen Termine, Workshop individuell nach Terminabsprache. Der Shop auf der Seite verkauft Schmuck (Ware).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.tinissima.de/",
+      "https://www.tinissima.de/kopie-von-impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.tinissima.de/"
+        ],
+        "kapazitaet": [
+          "https://www.tinissima.de/",
+          "https://www.tinissima.de/kopie-von-impressum"
+        ],
+        "ansprechperson": [
+          "https://www.tinissima.de/"
+        ],
+        "vorverkauf": [
+          "https://www.tinissima.de/kopie-von-impressum"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, euren Goldschmiede-Workshop vereinbart ihr laut Website einzeln, per Mail oder Telefon. Mit Passly könnt ihr zusätzlich offene Termine mit festen Plätzen anbieten, die Gäste selbst buchen und bezahlen. Wäre das für euch interessant, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Christine Berger (Inhaberin laut AGB)\n- Einstieg: Euren Goldschmiede-Workshop vereinbart ihr laut Website einzeln, per Mail oder Telefon.\n- Frage: „Habt ihr schon überlegt, neben den Einzelterminen auch offene Termine anzubieten?“ Wenn nein: kein Kandidat, freundlich beenden.\n- Angebot: Einen offenen Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "tinissima\nPariser Strasse 31\n81667 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von tinissima,\n\nEuren Goldschmiede-Workshop vereinbart ihr laut Website einzeln, per Mail oder Telefon.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.tinissima.de/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

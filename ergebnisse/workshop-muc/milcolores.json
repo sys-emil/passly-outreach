@@ -1,0 +1,71 @@
+{
+  "verein": {
+    "name": "Milcolores",
+    "ort": "Dachau",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.milcolores-online.de/workshops/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 79,
+    "halle": "Milcolores, Schleißheimerstr. 2, Dachau",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "0157 342 948 91, 08131 330 956 3"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Nähkurs-Seiten nennen Preis (Loopschal 79 €, ca. 5 Stunden) und ein Kontaktformular für Fragen, aber weder Termine noch einen Anmelde- oder Buchungsweg.",
+    "quellen": [
+      "https://www.milcolores-online.de/workshops/",
+      "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/",
+      "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/loopschal/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.milcolores-online.de/workshops/",
+      "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/",
+      "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/loopschal/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "E-Mail-Adresse auf der Seite verschleiert. Kein Termin und keine Anmeldung auf den gelesenen Kursseiten; Kursseiten einzeln nicht alle geprüft. Ort ist Dachau, nicht München.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.milcolores-online.de/workshops/",
+      "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/",
+      "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/loopschal/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.milcolores-online.de/workshops/",
+          "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/",
+          "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/loopschal/"
+        ],
+        "ticketpreis_eur": [
+          "https://www.milcolores-online.de/workshops/n%C3%A4hkurse/loopschal/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Website stehen Nähkurse mit Preisen, Termine und einen Buchungsweg habe ich dort nicht gefunden. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: die Person, die die Workshops betreut (Name nicht belegt)\n- Einstieg: Auf eurer Website stehen Nähkurse mit Preisen, Termine und einen Buchungsweg habe ich dort nicht gefunden.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Milcolores\nSchleißheimerstraße 2\n85221 Dachau",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Milcolores,\n\nAuf eurer Website stehen Nähkurse mit Preisen, Termine und einen Buchungsweg habe ich dort nicht gefunden.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.milcolores-online.de/about/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

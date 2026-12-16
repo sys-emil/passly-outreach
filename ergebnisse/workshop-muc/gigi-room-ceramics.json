@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Gigi Room Ceramics",
+    "ort": "München (wechselnde Orte)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.gigiroom.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Luma",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 59,
+    "halle": "Wechselnde Orte in München (Cafés, Bars, Hotels), z. B. ORA Tagesbar, Friedrichstraße 30",
+    "kapazitaet": null,
+    "instagram": "gigiroomceramics",
+    "ansprechperson": {
+      "name": "Gizem Sirmali",
+      "rolle": "Luma-Gastgeberin",
+      "kontakt": "gigiroomceramics@gmail.com"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Seite zeigt je Clay-Event einen Button \"Tickets\", der auf eine Luma-Seite führt; dort steht ein Ticketpreis von 59 EUR pro Ticket (clay & aperitivo).",
+    "quellen": [
+      "https://www.gigiroom.com/book-an-event",
+      "https://www.gigiroom.com/contact",
+      "https://luma.com/0d51ymkl"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.gigiroom.com/book-an-event",
+      "https://www.gigiroom.com/contact",
+      "https://luma.com/0d51ymkl"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die jüngsten Termine (25.11., 2.12., 6.12., 9.12.2026) sind alle vorbei, der Luma-Termin ist als \"Past Event\" markiert; kein künftiger Termin gefunden. Retreats teils ausverkauft und im Ausland. Zahlung auf Luma abgeleitet aus der Preisangabe pro Ticket.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.gigiroom.com/book-an-event",
+      "https://www.gigiroom.com/contact",
+      "https://luma.com/0d51ymkl"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "anbieter": [
+          "https://www.gigiroom.com/book-an-event",
+          "https://luma.com/0d51ymkl"
+        ],
+        "instagram": [
+          "https://www.gigiroom.com/book-an-event",
+          "https://www.gigiroom.com/contact",
+          "https://luma.com/0d51ymkl"
+        ],
+        "ansprechperson": [
+          "https://www.gigiroom.com/contact"
+        ],
+        "ticketpreis_eur": [
+          "https://luma.com/0d51ymkl"
+        ]
+      }
+    }
+  }
+}

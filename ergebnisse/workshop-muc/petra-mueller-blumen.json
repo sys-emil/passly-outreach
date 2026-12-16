@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "Petra Müller Blumen",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://petramuellerblumen.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Petra Waloßek",
+      "rolle": "Geschäftsführerin laut Impressum",
+      "kontakt": "post@petramuellerblumen.de, 089 51089260"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "In der Navigation steht der Punkt \"Workshops\", die Seite /pages/workshops antwortet mit 404; Startseite, Impressum und Brand-Experience-Seite nennen weder Termine noch Anmeldung.",
+    "quellen": [
+      "https://petramuellerblumen.de/",
+      "https://petramuellerblumen.de/pages/impressum",
+      "https://petramuellerblumen.de/pages/brand-experience"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://petramuellerblumen.de/",
+      "https://petramuellerblumen.de/pages/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://petramuellerblumen.de/pages/brand-experience"
+    ],
+    "notiz": "Die Workshop-Seite war nicht lesbar (404), daher Aussage zur Anmeldung nur eingeschränkt; Shop verkauft Blumensträuße (Ware). Möglicherweise sind Workshops derzeit nicht im Angebot.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://petramuellerblumen.de/",
+      "https://petramuellerblumen.de/pages/impressum",
+      "https://petramuellerblumen.de/pages/brand-experience"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://petramuellerblumen.de/",
+          "https://petramuellerblumen.de/pages/impressum"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "verein": {
+    "name": "Kamishovka Ceramics Studio",
+    "ort": "München (Maxvorstadt)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://kamishovka.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 120,
+    "halle": "Kamishovka Ceramics Studio, Birkerstraße 9, München (Maxvorstadt)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Kamishovka Ceramics Studio",
+      "rolle": null,
+      "kontakt": "info@kamishovka.com"
+    },
+    "naechstes_heimspiel": "Winter Clay Camp ab 22.12.2026 (460 EUR); nächster Einzelkurs Pottery Wheel Class am 2.1.2027",
+    "beobachtung": "Klassen und Kurse lassen sich laut Website über einen Kalender mit Datumsauswahl und \"Continue to booking\" auf checkout.kamishovka.com buchen (Pottery Wheel Class 120 EUR, Family Clay Class ab 25 EUR); Rückerstattung bei Stornierung ist geregelt.",
+    "quellen": [
+      "https://kamishovka.com/",
+      "https://kamishovka.com/privatevents",
+      "https://kamishovka.com/classes/glazing-class-after-workshop-1",
+      "https://kamishovka.com/classes/family-clay-class"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://kamishovka.com/",
+      "https://kamishovka.com/privatevents",
+      "https://kamishovka.com/classes/glazing-class-after-workshop-1",
+      "https://kamishovka.com/classes/family-clay-class"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die Bezahlung selbst nicht durchgespielt; sie ist aus Checkout-Adresse und Erstattungsregeln erschlossen. Wix als Technik aus dem Seitencode (wixstatic, Bookings). Private Events (ab 70 EUR p. P.) separat per Auswahl \"Choose this workshop\".",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://kamishovka.com/",
+      "https://kamishovka.com/privatevents",
+      "https://kamishovka.com/classes/glazing-class-after-workshop-1",
+      "https://kamishovka.com/classes/family-clay-class"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://kamishovka.com/"
+        ],
+        "ansprechperson": [
+          "https://kamishovka.com/",
+          "https://kamishovka.com/privatevents",
+          "https://kamishovka.com/classes/glazing-class-after-workshop-1",
+          "https://kamishovka.com/classes/family-clay-class"
+        ],
+        "anbieter": [
+          "https://kamishovka.com/classes/glazing-class-after-workshop-1",
+          "https://kamishovka.com/classes/family-clay-class"
+        ]
+      }
+    }
+  }
+}

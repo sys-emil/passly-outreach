@@ -81,8 +81,25 @@ const ANBIETER = [
   [/(?:^|\/\/)lu\.ma\//, 'Luma'],
   [/buytickets\.at|tickettailor\.com/, 'Ticket Tailor'],
   [/(?:^|\/\/)ti\.to\//, 'Tito'],
+  // Workshop-Anbieter (seit 2026-12-15): Marktplätze und Buchungstools.
+  [/gokonfetti\.com/, 'konfetti (gokonfetti)'],
+  [/concepthub\.(?:de|com)/, 'ConceptHub'],
+  [/miomente\.de/, 'Miomente'],
+  [/eversports\.(?:de|com|io)/, 'Eversports'],
+  [/bookingkit\.(?:de|net|com)/, 'bookingkit'],
+  [/regiondo\.(?:de|com|net)/, 'Regiondo'],
+  [/bookeo\.com/, 'Bookeo'],
+  [/simplybook\.(?:it|me)/, 'SimplyBook'],
+  [/yolawo\.de/, 'Yolawo'],
   [/getpassly\.de/, 'Passly'],
 ];
+// Shop-Baukästen: nur ein Hinweis für das Modell, kein Befund. Ein Laden kann Ware online verkaufen
+// und Workshops trotzdem nur per Mail vergeben; genau das ist hier die Lücke.
+const TECHNIK = [
+  [/woocommerce/i, 'WooCommerce'], [/cdn\.shopify\.com|myshopify/i, 'Shopify'], [/wix-bookings|bookings\.wix|\/book-online|\/service-page\//i, 'Wix Bookings'],
+  [/squarespace/i, 'Squarespace'], [/calendly\.com/i, 'Calendly'], [/acuityscheduling/i, 'Acuity'], [/ecwid/i, 'Ecwid'], [/jimdo/i, 'Jimdo'],
+];
+const STICHWORT = /anmeld|buchen|buchung|termin|teilnehm|überweis|bezahl|kursgebühr|€|euro|warenkorb|ausgebucht|gutschein|telefonisch/g;
 
 const SIGNALE = {
   nur_abendkasse: /(nur|ausschlie(?:ß|ss)lich)[^.!?]{0,50}(abendkasse|tageskasse)/,
@@ -103,6 +120,11 @@ const vereineJson = JSON.parse(await fs.readFile(path.join(HERE, 'vereine.json')
 const liga = vereineJson.ligen[ligaId];
 // Hochschul-Veranstalter nennen ihre Ticketseiten anders als Vereine (Events, Termine, Anmeldung).
 const HOCHSCHULE = liga?.sport === 'Hochschule';
+// Workshop-Anbieter (seit 2026-12-15): Ateliers, Werkstätten, Läden mit Kursen.
+const WORKSHOP = liga?.sport === 'Workshop';
+const SEITEN = WORKSHOP ? /workshop|kurs|seminar|termin|anmeld|buch(?:en|ung)|tasting|verkostung|event|veranstaltung/i
+  : HOCHSCHULE ? /ticket|karten|eintritt|event|veranstaltung|termine|programm|anmeld|party|ball\b/i
+  : /ticket|karten|eintritt|heimspiel|zuschauer|spieltag|preise/i;
 // Quelle der Teamliste: in vereine.json je Liga („quelle"), sonst VBL über VBL_PFAD.
 const QUELLE = liga?.quelle ?? (VBL_PFAD[ligaId] ? { typ: 'vbl', pfad: VBL_PFAD[ligaId] } : null);
 if (!liga || !QUELLE) {
@@ -517,6 +539,8 @@ for (const t of teams) {
   t.typ = /\bII\b|\bIII\b|\b[23]\b/.test(n) ? 'zweitteam'
     : /\bBSP\b|\bVCO\b|\bBBA\b|stützpunkt|akademie|academy|internat|youngstars|junior/i.test(n) ? 'nachwuchs'
     : 'verein';
+  // „Barista Academy“ und „Kunstlabor 2“ sind Anbieter, keine Zweitteams.
+  if (WORKSHOP) t.typ = 'verein';
   if (t.pilot) t.typ = 'pilot';
 }
 
@@ -537,6 +561,10 @@ for (const t of teams) {
   if (vblAnb) t.anbieter = { name: vblAnb, beleg: t.ticketlink, wie: `${QUELLE.name}-Ticketlink` };
 
   const seiten = [t.homepage];
+  // Die Workshop-Seite aus dem Fundlauf zuerst lesen, sie ist der beste Startpunkt.
+  if (WORKSHOP && t.homepage && t.verband_team_url !== t.homepage) {
+    try { if (new URL(t.verband_team_url).host.replace(/^www\./, '') === new URL(t.homepage).host.replace(/^www\./, '')) seiten.push(t.verband_team_url); } catch {}
+  }
   if (t.ticketlink && !vblAnb) seiten.push(t.ticketlink);
   const gesehen = new Set();
   for (let i = 0; i < seiten.length && t.gelesen.length < 6; i++) {
@@ -553,7 +581,7 @@ for (const t of teams) {
       for (const [href, txt] of links(s.roh, s.url)) {
         if (seiten.length >= 7) break;
         const h = new URL(href).host.replace(/^www\./, '');
-        if (h === host && (HOCHSCHULE ? /ticket|karten|eintritt|event|veranstaltung|termine|programm|anmeld|party|ball\b/i : /ticket|karten|eintritt|heimspiel|zuschauer|spieltag|preise/i).test(`${href} ${txt}`) && !/\.(pdf|jpe?g|png)$/i.test(href) && !(HOCHSCHULE && /sitzung|beschl|ordnung|wahl|gremi|protokoll/i.test(`${href} ${txt}`))) seiten.push(href);
+        if (h === host && SEITEN.test(`${href} ${txt}`) && !/\.(pdf|jpe?g|png)$/i.test(href) && !(HOCHSCHULE && /sitzung|beschl|ordnung|wahl|gremi|protokoll/i.test(`${href} ${txt}`))) seiten.push(href);
       }
     }
   }
@@ -569,7 +597,8 @@ for (const t of teams) {
   t.vorschlag = vorschlag(t);
   // „Eintritt frei“ geht immer ans Modell: Der Satz stand in der Handball-3.-Liga zweimal woanders
   // (Leistung der Dauerkarte bei Rodgau, Vereinsfest bei Erlangen-Bruck; 2026-11-15).
-  t.braucht_modell = t.typ === 'verein' && ['keiner', 'manuell', 'keine_angabe', 'unbekannt', 'eintritt_frei'].includes(t.vorschlag);
+  // Workshops immer: ein Marktplatz-Link beweist nicht, dass auch die eigenen Termine online buchbar sind.
+  t.braucht_modell = WORKSHOP || t.typ === 'verein' && ['keiner', 'manuell', 'keine_angabe', 'unbekannt', 'eintritt_frei'].includes(t.vorschlag);
 }
 
 await fs.mkdir(path.join(HERE, 'vorlauf'), { recursive: true });
@@ -617,8 +646,24 @@ function anbieterAus(url) {
   return null;
 }
 
+// Textfenster um Anmeldung, Preis und Termin: das Modell muss die Seite dann oft nicht mehr abrufen.
+function auszug(s) {
+  const fenster = [];
+  for (const m of s.klein.matchAll(STICHWORT)) {
+    const a = Math.max(0, m.index - 130), b = Math.min(s.text.length, m.index + 170);
+    const letztes = fenster.at(-1);
+    if (letztes && a <= letztes[1]) letztes[1] = b; else fenster.push([a, b]);
+  }
+  return fenster.map(([a, b]) => s.text.slice(a, b)).join(' […] ').slice(0, 2600);
+}
+
 function auswerten(t, s) {
   const roh = s.roh;
+  if (WORKSHOP) {
+    const x = auszug(s);
+    if (x) (t.auszuege ??= []).push({ url: s.url, text: x });
+    t.technik = [...new Set([...(t.technik ?? []), ...TECHNIK.filter(([re]) => re.test(roh)).map(([, n]) => n)])];
+  }
   // Wix Events: Ticketverkauf im Baukasten der Vereinsseite, ohne fremde Adresse (TSV Grafing, 2026-11-13).
   if (!t.anbieter && /wix-?events|events\.wix/i.test(roh) && /event-details/i.test(roh) && /ticket/i.test(roh)) {
     t.anbieter = { name: 'Wix Events', beleg: s.url, wie: `Wix-Events-Shop auf ${s.url}` };
@@ -730,9 +775,10 @@ korrigieren; „TODO" ersetzen. vorverkauf ist der Vorschlag des Vorlaufs, prüf
 - Instagram auf der Vereinsseite: ${t.instagram.join(', ') || 'keins'}
 - Preise gefunden: ${t.preise.map((p) => `${p.eur} € („${p.stelle}“)`).join('; ') || 'keine'}
 
+${t.technik?.length ? `- Shop-Technik auf der Seite (nur Hinweis, verkauft vielleicht nur Ware): ${t.technik.join(', ')}\n` : ''}
 ## Funde (Fundstelle, Seite)
 ${funde}
-
+${t.auszuege?.length ? `\n## Auszüge der schon gelesenen Seiten (zählen als gelesen)\n${t.auszuege.map((x) => `### ${x.url}\n${x.text}`).join('\n\n')}\n` : ''}
 ## Ergebnis (vorausgefüllt)
 \`\`\`json
 ${JSON.stringify(vor, null, 2)}

@@ -1,0 +1,71 @@
+{
+  "verein": {
+    "name": "Miam München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.miam-muenchen.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "Amelia Booking (WordPress-Buchungstool, Stripe)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "München (Ort laut Seite im Kalender je Kurs)",
+    "kapazitaet": 12,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Romain Marteau",
+      "rolle": "Inhaber",
+      "kontakt": "info@miam-muenchen.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Backkurse (Sauerteig, Croissants, 8 bis 12 Teilnehmende, 4 Stunden) werden über den Button Jetzt buchen mit einem Buchungskalender gebucht; ein Termin war im Abruf nicht lesbar, daneben nennt die Seite Gutscheine.",
+    "quellen": [
+      "https://www.miam-muenchen.de/de/kurse/oh-mein-brot-sauerteig-fur-einsteiger/",
+      "https://www.miam-muenchen.de/de/termine/",
+      "https://www.miam-muenchen.de/de/uber-mich-kontakt/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.miam-muenchen.de/de/kurse/oh-mein-brot-sauerteig-fur-einsteiger/",
+      "https://www.miam-muenchen.de/de/termine/",
+      "https://www.miam-muenchen.de/de/uber-mich-kontakt/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Das Buchungstool (Amelia, Stripe als Standardzahlart im Seitencode) lädt per JavaScript, Termine und Preise waren im Abruf nicht lesbar; ob online gezahlt wird, ist aus dem Seitencode erschlossen, nicht am Bildschirm gesehen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.miam-muenchen.de/de/kurse/oh-mein-brot-sauerteig-fur-einsteiger/",
+      "https://www.miam-muenchen.de/de/termine/",
+      "https://www.miam-muenchen.de/de/uber-mich-kontakt/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "kapazitaet": [
+          "https://www.miam-muenchen.de/de/kurse/oh-mein-brot-sauerteig-fur-einsteiger/"
+        ],
+        "anbieter": [
+          "https://www.miam-muenchen.de/de/kurse/oh-mein-brot-sauerteig-fur-einsteiger/",
+          "https://www.miam-muenchen.de/de/termine/",
+          "https://www.miam-muenchen.de/de/uber-mich-kontakt/"
+        ],
+        "ansprechperson": [
+          "https://www.miam-muenchen.de/de/kurse/oh-mein-brot-sauerteig-fur-einsteiger/",
+          "https://www.miam-muenchen.de/de/termine/",
+          "https://www.miam-muenchen.de/de/uber-mich-kontakt/"
+        ]
+      }
+    }
+  }
+}

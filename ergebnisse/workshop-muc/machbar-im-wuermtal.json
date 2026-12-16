@@ -1,0 +1,63 @@
+{
+  "verein": {
+    "name": "machBar im Würmtal",
+    "ort": "Gräfelfing",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://machbar-im-wuermtal.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "machBar im Würmtal, Offene Werkstatt (derzeit wegen Umzug geschlossen)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "info@machbar-im-wuermtal.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Kurs- und Workshoptermine entfallen laut Website wegen Umzug und Umbau, ein neues Kursprogramm ist für Frühling 2027 erhofft, Gruppen sollen das Kontaktformular nutzen.",
+    "quellen": [
+      "https://machbar-im-wuermtal.de/",
+      "https://machbar-im-wuermtal.de/kurse-workshops/",
+      "https://machbar-im-wuermtal.de/termine/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://machbar-im-wuermtal.de/",
+      "https://machbar-im-wuermtal.de/kurse-workshops/",
+      "https://machbar-im-wuermtal.de/termine/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "kein Zielkunde: derzeit geschlossen wegen Umzug und Umbau, bis mindestens Januar keine Termine, Neustart erst Frühling 2027. Zum Anmeldeweg der früheren Kurse steht nichts auf den gelesenen Seiten.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://machbar-im-wuermtal.de/",
+      "https://machbar-im-wuermtal.de/kurse-workshops/",
+      "https://machbar-im-wuermtal.de/termine/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://machbar-im-wuermtal.de/",
+          "https://machbar-im-wuermtal.de/kurse-workshops/",
+          "https://machbar-im-wuermtal.de/termine/"
+        ]
+      }
+    }
+  }
+}

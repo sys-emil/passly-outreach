@@ -1,0 +1,72 @@
+{
+  "verein": {
+    "name": "ART-LI",
+    "ort": "München (Glockenbachviertel)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.art-li.com/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Squarespace)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 60,
+    "halle": "LIA Galerie, Hans-Sachs-Str. 9, München (Glockenbachviertel)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Laura Hommel",
+      "rolle": "Inhaberin laut Impressum",
+      "kontakt": "support@art-li.com"
+    },
+    "naechstes_heimspiel": "Malparty (Sip & Paint) am 18.12.2026",
+    "beobachtung": "Malparty-Termine freitags 18:30 bis 20:30 lassen sich auf der Seite per Datumsauswahl und Button \"Jetzt kaufen\" buchen (ab 60 EUR zzgl. MwSt., Anzeige \"Nur 5 verfügbar\" je Termin); Teamevents und private Gruppen nur per Anfrage.",
+    "quellen": [
+      "https://www.art-li.com/",
+      "https://www.art-li.com/schnupperkurs-landingpage",
+      "https://www.art-li.com/teamevent-landingpage",
+      "https://www.art-li.com/impressum"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.art-li.com/",
+      "https://www.art-li.com/schnupperkurs-landingpage",
+      "https://www.art-li.com/teamevent-landingpage",
+      "https://www.art-li.com/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kauf mit Squarespace-Warenkorb nicht selbst durchgespielt; die Termine mit Verfügbarkeitsanzeige und \"Jetzt kaufen\" stehen auf der Startseite. Teamevents laufen über Anfrage und Angebot (manuell).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.art-li.com/",
+      "https://www.art-li.com/schnupperkurs-landingpage",
+      "https://www.art-li.com/teamevent-landingpage",
+      "https://www.art-li.com/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.art-li.com/",
+          "https://www.art-li.com/schnupperkurs-landingpage"
+        ],
+        "ansprechperson": [
+          "https://www.art-li.com/",
+          "https://www.art-li.com/schnupperkurs-landingpage",
+          "https://www.art-li.com/teamevent-landingpage",
+          "https://www.art-li.com/impressum"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

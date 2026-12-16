@@ -1,0 +1,72 @@
+{
+  "verein": {
+    "name": "Haus der Eigenarbeit (HEi)",
+    "ort": "München (Berg am Laim)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.hei-muenchen.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (WooCommerce)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 175,
+    "halle": "HEi, Wörthstraße 42 (Rückgebäude), 81667 München (Haidhausen)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Haus der Eigenarbeit e.V., Funktionsadresse",
+      "kontakt": "welcome@hei-muenchen.de, 089 4480623"
+    },
+    "naechstes_heimspiel": "Grundkurs 2 Holzverarbeitung am 17.12.2026 (Warteliste); danach Buchbinden ohne Leim 3 am 19.12.2026",
+    "beobachtung": "Die Kursbuchungsseite listet 82 Kurse mit Preis, Termin und Status (Ausverkauft, Begrenzter Vorrat, Warteliste), und die Kursseite hat Anmeldung mit Restkarten, Gesamtpreis, Teilnehmerdaten und Button Kurs in den Warenkorb legen (z. B. Mundharmonika 55 €), die Seite läuft mit WooCommerce und Kasse.",
+    "quellen": [
+      "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/kursbuchungen/",
+      "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/holzwerkstatt/",
+      "https://www.hei-muenchen.de/mundharmonika-spielen-lernen-26wkr13",
+      "https://www.hei-muenchen.de/events/buchbinden-ohne-leim-3-belgische-bindung-26wpa23/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-16",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/kursbuchungen/",
+      "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/holzwerkstatt/",
+      "https://www.hei-muenchen.de/mundharmonika-spielen-lernen-26wkr13",
+      "https://www.hei-muenchen.de/events/buchbinden-ohne-leim-3-belgische-bindung-26wpa23/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Preise je Kurs 35 € bis 345 €, 175 € ist der Grundkurs Holzverarbeitung. Ein Teil der Kurse ausverkauft, Telefonanmeldung nur für die offenen Werkstattzeiten. Eingetragener Verein mit Kursen für Kinder und Erwachsene.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/kursbuchungen/",
+      "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/holzwerkstatt/",
+      "https://www.hei-muenchen.de/mundharmonika-spielen-lernen-26wkr13",
+      "https://www.hei-muenchen.de/events/buchbinden-ohne-leim-3-belgische-bindung-26wpa23/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-16",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/kursbuchungen/",
+          "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/holzwerkstatt/"
+        ],
+        "ansprechperson": [
+          "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/kursbuchungen/",
+          "https://www.hei-muenchen.de/werkstaetten-und-selber-machen/holzwerkstatt/",
+          "https://www.hei-muenchen.de/mundharmonika-spielen-lernen-26wkr13",
+          "https://www.hei-muenchen.de/events/buchbinden-ohne-leim-3-belgische-bindung-26wpa23/"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

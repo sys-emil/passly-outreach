@@ -1,0 +1,76 @@
+{
+  "verein": {
+    "name": "People-Pictures",
+    "ort": "Freising",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.people-pictures.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 189.9,
+    "halle": "People-Pictures Fotostudio, Fischergasse 25, 85354 Freising",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "freising@people-pictures.de, info@people-pictures.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Workshop-Seite stehen Lightroom-, Photoshop- und Bildgestaltungskurse (189,90 € Lightroom) mit Terminen von April und Mai 2024 und „weitere Termine auf Anfrage“, die „Jetzt Buchen“-Buttons haben keinen Zielverweis.",
+    "quellen": [
+      "https://www.people-pictures.de/",
+      "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/",
+      "https://www.people-pictures.de/fotoprodukte-service/online-buchen/"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.people-pictures.de/",
+      "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/",
+      "https://www.people-pictures.de/fotoprodukte-service/online-buchen/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Jüngster Workshop-Termin ist der 06.05.2024, also über 2,5 Jahre alt; ob noch Workshops laufen, ist unklar. Die Buttons „Jetzt Buchen“ haben im HTML href=\"#\" (vermutlich Popup), der Weg dahinter ist nicht gesehen. Das Online-Buchungssystem der Seite gilt nur für Fotoshootings. Impressum nicht abrufbar, daher keine Person. Freising liegt außerhalb Münchens.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.people-pictures.de/",
+      "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/",
+      "https://www.people-pictures.de/fotoprodukte-service/online-buchen/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.people-pictures.de/",
+          "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/",
+          "https://www.people-pictures.de/fotoprodukte-service/online-buchen/"
+        ],
+        "vorverkauf": [
+          "https://www.people-pictures.de/",
+          "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/",
+          "https://www.people-pictures.de/fotoprodukte-service/online-buchen/"
+        ],
+        "ticketpreis_eur": [
+          "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Workshop-Seite führen die Buttons „Jetzt Buchen“ bei mir nirgendwohin, und die Termine dort sind von 2024. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: die Person, die die Workshops betreut (Name nicht belegt)\n- Einstieg: Auf eurer Workshop-Seite führen die Buttons „Jetzt Buchen“ bei mir nirgendwohin, und die Termine dort sind von 2024.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "People-Pictures\nFischergasse 25\n85356 Freising",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von People-Pictures,\n\nAuf eurer Workshop-Seite führen die Buttons „Jetzt Buchen“ bei mir nirgendwohin, und die Termine dort sind von 2024. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.people-pictures.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

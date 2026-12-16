@@ -1,0 +1,86 @@
+{
+  "verein": {
+    "name": "Fausto Kaffeerösterei (Baristaschule)",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.fausto-kaffee.de/kaffeeschule.html",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Shopware)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 119,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Fausto Kaffeerösterei GmbH",
+      "rolle": null,
+      "kontakt": "info@fausto-kaffee.de, 089 62231113"
+    },
+    "naechstes_heimspiel": "Barista Grundkurs am 9.1.2027 (10:00 bis 13:00)",
+    "beobachtung": "Barista-Grundkurs (119 EUR) lässt sich im Shop mit Terminauswahl und Button \"In den Warenkorb\" buchen; beim Latte-Art-Kurs mit Gutschein ohne Datum wird der Termin laut Seite nachträglich per Mail oder Telefon vereinbart (Teil-Lücke).",
+    "quellen": [
+      "https://www.fausto-kaffee.de/Baristaschule/",
+      "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG.oT",
+      "https://www.fausto-kaffee.de/Barista-Intensivkurs/IBAR.1",
+      "https://www.fausto-kaffee.de/Latte-Art-Kurs/LAAK.oT",
+      "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG",
+      "https://www.fausto-kaffee.de/account/login"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.fausto-kaffee.de/Baristaschule/",
+      "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG.oT",
+      "https://www.fausto-kaffee.de/Barista-Intensivkurs/IBAR.1",
+      "https://www.fausto-kaffee.de/Latte-Art-Kurs/LAAK.oT",
+      "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG",
+      "https://www.fausto-kaffee.de/account/login"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Warenkorb enthält Kurse mit Datum und Preis; den Bezahlvorgang bis zum Ende nicht durchgespielt. Kursort steht auf den gelesenen Seiten nicht.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.fausto-kaffee.de/Baristaschule/",
+      "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG.oT",
+      "https://www.fausto-kaffee.de/Barista-Intensivkurs/IBAR.1",
+      "https://www.fausto-kaffee.de/Latte-Art-Kurs/LAAK.oT",
+      "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG",
+      "https://www.fausto-kaffee.de/account/login"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.fausto-kaffee.de/Baristaschule/",
+          "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG.oT",
+          "https://www.fausto-kaffee.de/Latte-Art-Kurs/LAAK.oT",
+          "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG"
+        ],
+        "ansprechperson": [
+          "https://www.fausto-kaffee.de/Baristaschule/",
+          "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG.oT",
+          "https://www.fausto-kaffee.de/Barista-Intensivkurs/IBAR.1",
+          "https://www.fausto-kaffee.de/Latte-Art-Kurs/LAAK.oT",
+          "https://www.fausto-kaffee.de/Barista-Grundkurs/BARG",
+          "https://www.fausto-kaffee.de/account/login"
+        ],
+        "anbieter": []
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Fausto Kaffeerösterei (Baristaschule)\nBirkenleiten 43\n81543 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Fausto Kaffeerösterei (Baristaschule),\n\nIhr vergebt eure Workshop-Plätze schon online über euren eigenen Shop. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.fausto-kaffee.de/Navigation/Informationen/Impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

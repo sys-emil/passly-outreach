@@ -1,0 +1,89 @@
+{
+  "verein": {
+    "name": "FERI Schokoladenstudio",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://feri-chocolates.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigene Buchungs-App (booking.feri-chocolates.de) auf Shopify-Seite",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 69,
+    "halle": "Marktstraße 15, München-Schwabing",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "FERI Chocolate Studio",
+      "rolle": null,
+      "kontakt": "info@feri-chocolates.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Seite zum Pralinenworkshop (ab 69 € pro Person, einzelne Plätze buchbar) öffnet „Termin auswählen“ einen eingebetteten Buchungskalender mit Stornoregeln samt Rückerstattung des Kursbetrags.",
+    "quellen": [
+      "https://feri-chocolates.de/",
+      "https://feri-chocolates.de/pages/pralinenworkshops",
+      "https://feri-chocolates.de/pages/kinderworkshops",
+      "https://feri-chocolates.de/pages/events",
+      "https://feri-chocolates.de/pages/private-events",
+      "https://booking.feri-chocolates.de/book?lang=de&courseIds=cmr65tbj1000001oqbv1w0c9o,cmrzh72nq000001oof2jguvak&policy=0"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://feri-chocolates.de/",
+      "https://feri-chocolates.de/pages/pralinenworkshops",
+      "https://feri-chocolates.de/pages/kinderworkshops",
+      "https://feri-chocolates.de/pages/events",
+      "https://feri-chocolates.de/pages/private-events",
+      "https://booking.feri-chocolates.de/book?lang=de&courseIds=cmr65tbj1000001oqbv1w0c9o,cmrzh72nq000001oof2jguvak&policy=0"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Bezahlung im Kalender nicht direkt gesehen (Rückerstattung und „Draft Order“ im Seitencode deuten auf Online-Zahlung); freie Termine laden per JavaScript, daher kein nächster Termin. Private Events und Teamevents laufen zusätzlich per Anfrage.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://feri-chocolates.de/",
+      "https://feri-chocolates.de/pages/pralinenworkshops",
+      "https://feri-chocolates.de/pages/kinderworkshops",
+      "https://feri-chocolates.de/pages/events",
+      "https://feri-chocolates.de/pages/private-events",
+      "https://booking.feri-chocolates.de/book?lang=de&courseIds=cmr65tbj1000001oqbv1w0c9o,cmrzh72nq000001oof2jguvak&policy=0"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://feri-chocolates.de/",
+          "https://feri-chocolates.de/pages/pralinenworkshops",
+          "https://feri-chocolates.de/pages/kinderworkshops",
+          "https://feri-chocolates.de/pages/events",
+          "https://feri-chocolates.de/pages/private-events"
+        ],
+        "anbieter": [
+          "https://feri-chocolates.de/",
+          "https://feri-chocolates.de/pages/pralinenworkshops",
+          "https://feri-chocolates.de/pages/kinderworkshops",
+          "https://feri-chocolates.de/pages/events",
+          "https://feri-chocolates.de/pages/private-events",
+          "https://booking.feri-chocolates.de/book?lang=de&courseIds=cmr65tbj1000001oqbv1w0c9o,cmrzh72nq000001oof2jguvak&policy=0"
+        ],
+        "ansprechperson": [
+          "https://feri-chocolates.de/",
+          "https://feri-chocolates.de/pages/pralinenworkshops",
+          "https://feri-chocolates.de/pages/kinderworkshops",
+          "https://feri-chocolates.de/pages/events",
+          "https://feri-chocolates.de/pages/private-events"
+        ]
+      }
+    }
+  }
+}

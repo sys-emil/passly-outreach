@@ -1,0 +1,41 @@
+{
+  "verein": {
+    "name": "Lost in Perfection",
+    "ort": "München (Parkstraße 4)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://lostinperfection.de",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Website lostinperfection.de war nicht abrufbar (TLS-Fehler, die http-Adresse leitet auf eine fremde Seite weiter), ein Anmeldeweg ließ sich daher nicht belegen.",
+    "quellen": [],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Hinweis aus dem Vorlauf (Termine über rausgegangen und Gokonfetti) stammt nur aus Suchtreffern und ist nicht belegt. Anmeldeweg offen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {}
+    }
+  }
+}

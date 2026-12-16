@@ -1,0 +1,60 @@
+{
+  "verein": {
+    "name": "laifufu",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.laifufu.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Shopify)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 39,
+    "halle": "Laifufu Tea House, München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": null,
+    "naechstes_heimspiel": "19.12.2026: communiTEA table, 15 bis 17 Uhr, 10 € ohne Anmeldung (Workshop-Termine nicht genannt)",
+    "beobachtung": "Der Workshop (39 € pro Person, 1 bis 6 Personen) liegt als Shopify-Produkt im Warenkorb, Teeverkostungen lassen sich laut Seite online buchen, die Teezeremonie nur per E-Mail-Anfrage; Stand Abruf war der Workshop ausverkauft.",
+    "quellen": [
+      "https://laifufu.de/pages/events",
+      "https://laifufu.de/pages/tea-tasting-ceremony",
+      "https://laifufu.de/products/workshop-at-laifufu"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://laifufu.de/pages/events",
+      "https://laifufu.de/pages/tea-tasting-ceremony",
+      "https://laifufu.de/products/workshop-at-laifufu"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Workshop (samstags 13 Uhr, etwa eine Stunde) war im Abruf für alle Mengenvarianten ausverkauft oder nicht verfügbar, ein Workshop-Datum nennt die Seite nicht. Als nächster Termin steht der communiTEA table am 19.12.2026 (10 € ohne Anmeldung).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://laifufu.de/pages/events",
+      "https://laifufu.de/pages/tea-tasting-ceremony",
+      "https://laifufu.de/products/workshop-at-laifufu"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://laifufu.de/pages/events",
+          "https://laifufu.de/pages/tea-tasting-ceremony",
+          "https://laifufu.de/products/workshop-at-laifufu"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

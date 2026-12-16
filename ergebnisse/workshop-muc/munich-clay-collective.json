@@ -1,0 +1,83 @@
+{
+  "verein": {
+    "name": "Munich Clay Collective",
+    "ort": "München (Lehel)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.munichclaycollective.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 85,
+    "halle": "Munich Clay Collective, Thierschstraße 20 (Rückgebäude), München (Lehel)",
+    "kapazitaet": null,
+    "instagram": "munichclaycollective",
+    "ansprechperson": null,
+    "naechstes_heimspiel": "Anfänger Drehscheibe (Do 18:30) ab 7.1.2027, 399 EUR",
+    "beobachtung": "Kurse (Schnupperkurs Drehscheibe 85 EUR, Anfängerkurs 4 Wochen 399 EUR) haben auf der Seite einen Kurskalender mit Verfügbarkeit und Button \"Jetzt buchen!\" über Wix Bookings.",
+    "quellen": [
+      "https://www.munichclaycollective.de/",
+      "https://www.munichclaycollective.de/kurse",
+      "https://www.munichclaycollective.de/team-events",
+      "https://www.munichclaycollective.de/service-page/glasurkurs-nach-2-tageskurs",
+      "https://www.munichclaycollective.de/service-page/schnupperkurs-drehscheibe",
+      "https://www.munichclaycollective.de/impressum"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.munichclaycollective.de/",
+      "https://www.munichclaycollective.de/kurse",
+      "https://www.munichclaycollective.de/team-events",
+      "https://www.munichclaycollective.de/service-page/glasurkurs-nach-2-tageskurs",
+      "https://www.munichclaycollective.de/service-page/schnupperkurs-drehscheibe",
+      "https://www.munichclaycollective.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Das Buchungs-Widget lud beim Abruf nicht, der Bezahlvorgang ist nicht gesehen; \"Wix Bookings\" aus dem Hinweis des Vorlaufs und dem Seitencode (Bookings, PayPal). Im Impressum steht keine Person, keine Mailadresse auf den gelesenen Seiten. Teamevents separat nicht geprüft.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.munichclaycollective.de/",
+      "https://www.munichclaycollective.de/kurse",
+      "https://www.munichclaycollective.de/team-events",
+      "https://www.munichclaycollective.de/service-page/glasurkurs-nach-2-tageskurs",
+      "https://www.munichclaycollective.de/service-page/schnupperkurs-drehscheibe",
+      "https://www.munichclaycollective.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.munichclaycollective.de/",
+          "https://www.munichclaycollective.de/service-page/schnupperkurs-drehscheibe"
+        ],
+        "anbieter": [
+          "https://www.munichclaycollective.de/",
+          "https://www.munichclaycollective.de/kurse",
+          "https://www.munichclaycollective.de/team-events",
+          "https://www.munichclaycollective.de/service-page/glasurkurs-nach-2-tageskurs",
+          "https://www.munichclaycollective.de/service-page/schnupperkurs-drehscheibe",
+          "https://www.munichclaycollective.de/impressum"
+        ],
+        "instagram": [
+          "https://www.munichclaycollective.de/",
+          "https://www.munichclaycollective.de/kurse",
+          "https://www.munichclaycollective.de/team-events",
+          "https://www.munichclaycollective.de/service-page/glasurkurs-nach-2-tageskurs",
+          "https://www.munichclaycollective.de/service-page/schnupperkurs-drehscheibe",
+          "https://www.munichclaycollective.de/impressum"
+        ]
+      }
+    }
+  }
+}

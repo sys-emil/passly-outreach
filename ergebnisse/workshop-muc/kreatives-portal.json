@@ -1,0 +1,102 @@
+{
+  "verein": {
+    "name": "Kreatives Portal",
+    "ort": "Erding",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.kreatives-portal.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Ecwid)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 40,
+    "halle": "wechselnde Orte im Raum Erding, zuletzt Hallbergmoos und Erding",
+    "kapazitaet": 10,
+    "instagram": "kreativesportal",
+    "ansprechperson": {
+      "name": "Judith Wiesbeck",
+      "rolle": "Inhaberin laut Impressum",
+      "kontakt": "service@kreatives-portal.de, 08122 9960353"
+    },
+    "naechstes_heimspiel": "Sa 16.01.2027 13:00 bis 16:00, Workshop Winterzauber (Erding)",
+    "beobachtung": "Workshops (je 40 €) liegen als Produkte im Onlineshop mit Teilnehmernamen-Feld und „In den Warenkorb“, laut Workshop-Seite ist die Anmeldung im Shop oder per Mail möglich, zusätzlich gibt es eine WhatsApp-Gruppe für neue Termine.",
+    "quellen": [
+      "https://www.kreatives-portal.de/",
+      "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+      "https://www.kreatives-portal.de/page-2",
+      "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+      "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057",
+      "https://www.kreatives-portal.de/impressum"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.kreatives-portal.de/",
+      "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+      "https://www.kreatives-portal.de/page-2",
+      "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+      "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057",
+      "https://www.kreatives-portal.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Zahlung im Checkout nicht durchgespielt (nur Warenkorb gesehen). Kapazität aus „Auf Lager: 10 St.“ beim Winterzauber, 9 beim Last-Minute-Termin. Workshop vom 13.12.2026 ist vorbei. Sitz Erding, Orte wechseln je Termin.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.kreatives-portal.de/",
+      "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+      "https://www.kreatives-portal.de/page-2",
+      "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+      "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057",
+      "https://www.kreatives-portal.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "kapazitaet": [
+          "https://www.kreatives-portal.de/",
+          "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+          "https://www.kreatives-portal.de/page-2",
+          "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+          "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057",
+          "https://www.kreatives-portal.de/impressum"
+        ],
+        "instagram": [
+          "https://www.kreatives-portal.de/",
+          "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+          "https://www.kreatives-portal.de/page-2",
+          "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+          "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057",
+          "https://www.kreatives-portal.de/impressum"
+        ],
+        "ansprechperson": [
+          "https://www.kreatives-portal.de/",
+          "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+          "https://www.kreatives-portal.de/page-2",
+          "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+          "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057",
+          "https://www.kreatives-portal.de/impressum"
+        ],
+        "ticketpreis_eur": [
+          "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+          "https://www.kreatives-portal.de/page-2",
+          "https://www.kreatives-portal.de/shop/Workshop-Winterzauber-16-1-27-p882005282",
+          "https://www.kreatives-portal.de/shop/Workshop-Last-Minute-Weihnachten-13-12-26-p563650057"
+        ],
+        "anbieter": []
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Kreatives Portal\nBajuwarenstr. 1 b\n85435 Erding",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Kreatives Portal,\n\nIhr vergebt eure Workshop-Plätze schon online über euren eigenen Shop. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.kreatives-portal.de/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

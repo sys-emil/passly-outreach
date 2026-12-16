@@ -1,0 +1,51 @@
+{
+  "verein": {
+    "name": "Kunst-Handwerk",
+    "ort": "Dorfen",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.kunsthandwerk-dorfen.de",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Machmit!, Bäckergasse 1, Dorfen",
+    "kapazitaet": null,
+    "instagram": "kunsthandwerk.dorfen",
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Startseite verweist für Kurse und Workshops auf die eigene Seite machmit-dorfen.de, die nicht abrufbar war; der Laden selbst verkauft Handarbeiten von Ausstellern.",
+    "quellen": [
+      "https://www.kunsthandwerk-dorfen.de/"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://www.kunsthandwerk-dorfen.de/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Dorfen liegt im Landkreis Erding, nicht in München. Kursseite machmit-dorfen.de und /Workshops nicht lesbar (Fehler beim Abruf, 404), daher Anmeldeweg unbekannt. Kein Termin gefunden.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.kunsthandwerk-dorfen.de/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "instagram": [
+          "https://www.kunsthandwerk-dorfen.de/"
+        ]
+      }
+    }
+  }
+}

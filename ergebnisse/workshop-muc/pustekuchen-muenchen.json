@@ -1,0 +1,62 @@
+{
+  "verein": {
+    "name": "Pustekuchen München",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://pustekuchen-muenchen.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "Amelia (WordPress-Buchungsplugin)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": 8,
+    "instagram": "pustekuchen.muenchen",
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Seite zum Macaronkurs (3 Stunden, höchstens 8 Teilnehmer) steht, zur Kursanmeldung solle man einen der Termine auswählen; die Terminauswahl wird per Amelia-Buchungsplugin geladen.",
+    "sicherheit": "mittel",
+    "quellen": [
+      "https://pustekuchen-muenchen.de/kurse/",
+      "https://pustekuchen-muenchen.de/macaronkurs/"
+    ]
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-16",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://pustekuchen-muenchen.de/kurse/",
+      "https://pustekuchen-muenchen.de/macaronkurs/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Termine und Preise erscheinen erst nach dem Laden des Plugins und waren im abgerufenen Text nicht sichtbar. Im Seitencode sind Stripe- und PayPal-Skripte eingebunden, ob Bezahlung bei der Buchung aktiv ist, ist nicht belegt. Kein Ansprechpartner und keine Mailadresse gelesen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://pustekuchen-muenchen.de/kurse/",
+      "https://pustekuchen-muenchen.de/macaronkurs/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-16",
+      "fakten": {
+        "anbieter": [
+          "https://pustekuchen-muenchen.de/kurse/",
+          "https://pustekuchen-muenchen.de/macaronkurs/"
+        ],
+        "instagram": [
+          "https://pustekuchen-muenchen.de/kurse/",
+          "https://pustekuchen-muenchen.de/macaronkurs/"
+        ],
+        "kapazitaet": [
+          "https://pustekuchen-muenchen.de/macaronkurs/"
+        ]
+      }
+    }
+  }
+}

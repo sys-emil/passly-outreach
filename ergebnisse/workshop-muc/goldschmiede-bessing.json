@@ -1,0 +1,85 @@
+{
+  "verein": {
+    "name": "Goldschmiede Bessing",
+    "ort": "Erding",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.goldschmiede-bessing.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "VHS Erding (Kursbuchung)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 190,
+    "halle": "Erding (Goldschmiede Bessing, Kornblumenweg 2); Kurse laufen über die VHS Erding",
+    "kapazitaet": 5,
+    "instagram": "goldschmiede_bessing",
+    "ansprechperson": {
+      "name": "Anja Soukup",
+      "rolle": "Inhaberin",
+      "kontakt": "schmuck@goldschmiede-bessing.de, 08122 13679"
+    },
+    "naechstes_heimspiel": "Basiskurs Goldschmieden, Sa 30.01.2027 (Schnupperkurs 20.02.2027)",
+    "beobachtung": "Schnupper- und Basiskurse sind laut Website nur über Buchungslinks zur VHS Erding buchbar (135 und 190 €, je 5 Teilnehmer); nur drei Termine sind verlinkt, die übrigen stehen ohne Link, Goldkurse werden per E-Mail abgestimmt.",
+    "quellen": [
+      "https://www.goldschmiede-bessing.de/",
+      "https://www.goldschmiede-bessing.de/kurse",
+      "https://www.goldschmiede-bessing.de/impressum",
+      "https://www.vhs-erding.de/kurs/wochenende/goldschmieden-schmuckworkshop-basiskurs/271-2607"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.goldschmiede-bessing.de/",
+      "https://www.goldschmiede-bessing.de/kurse",
+      "https://www.goldschmiede-bessing.de/impressum",
+      "https://www.vhs-erding.de/kurs/wochenende/goldschmieden-schmuckworkshop-basiskurs/271-2607"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Veranstaltungsort ist Erding, nicht München; die Buchung läuft über die Volkshochschule, nicht über eine eigene Seite der Goldschmiede, daher als Anbieter VHS Erding. Ob die VHS-Anmeldung online bezahlt wird, wurde nicht geprüft (Gebühr und Warenkorb sichtbar). Eventim-Hinweis aus dem Vorlauf auf keiner gelesenen Seite bestätigt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.goldschmiede-bessing.de/",
+      "https://www.goldschmiede-bessing.de/kurse",
+      "https://www.goldschmiede-bessing.de/impressum",
+      "https://www.vhs-erding.de/kurs/wochenende/goldschmieden-schmuckworkshop-basiskurs/271-2607"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "anbieter": [
+          "https://www.goldschmiede-bessing.de/",
+          "https://www.goldschmiede-bessing.de/kurse",
+          "https://www.goldschmiede-bessing.de/impressum",
+          "https://www.vhs-erding.de/kurs/wochenende/goldschmieden-schmuckworkshop-basiskurs/271-2607"
+        ],
+        "instagram": [
+          "https://www.goldschmiede-bessing.de/",
+          "https://www.goldschmiede-bessing.de/kurse",
+          "https://www.goldschmiede-bessing.de/impressum"
+        ],
+        "ansprechperson": [
+          "https://www.goldschmiede-bessing.de/",
+          "https://www.goldschmiede-bessing.de/kurse",
+          "https://www.goldschmiede-bessing.de/impressum"
+        ],
+        "kapazitaet": [
+          "https://www.goldschmiede-bessing.de/kurse",
+          "https://www.goldschmiede-bessing.de/impressum",
+          "https://www.vhs-erding.de/kurs/wochenende/goldschmieden-schmuckworkshop-basiskurs/271-2607"
+        ],
+        "ticketpreis_eur": [
+          "https://www.vhs-erding.de/kurs/wochenende/goldschmieden-schmuckworkshop-basiskurs/271-2607"
+        ]
+      }
+    }
+  }
+}

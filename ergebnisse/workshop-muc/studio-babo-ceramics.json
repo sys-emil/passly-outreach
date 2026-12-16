@@ -1,0 +1,84 @@
+{
+  "verein": {
+    "name": "Studio Babo Ceramics",
+    "ort": "München (Neuhausen)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.studiobabo.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 99,
+    "halle": "Frundsberstraße 9, München-Neuhausen",
+    "kapazitaet": 4,
+    "instagram": "studio.babo",
+    "ansprechperson": {
+      "name": "Sabine Moll",
+      "rolle": null,
+      "kontakt": "hello@studiobabo.de, 0160 7123978"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Laut Workshop-Seite (99 € pro Person, 2,5 Stunden) erfolgt die Anmeldung per Mail oder Telefon, Termine montags bis mittwochs nach Vereinbarung.",
+    "quellen": [
+      "https://www.studiobabo.de/",
+      "https://www.studiobabo.de/workshops",
+      "https://www.studiobabo.de/popups-events-news",
+      "https://www.studiobabo.de/impressum"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.studiobabo.de/",
+      "https://www.studiobabo.de/workshops",
+      "https://www.studiobabo.de/popups-events-news",
+      "https://www.studiobabo.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kapazität 3 bis 4 Personen laut Vorlauf-Hinweis zur Workshop-Seite; feste Termine gibt es nicht, nur Absprache. Zahlungsweg nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.studiobabo.de/",
+      "https://www.studiobabo.de/workshops",
+      "https://www.studiobabo.de/popups-events-news",
+      "https://www.studiobabo.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "instagram": [
+          "https://www.studiobabo.de/",
+          "https://www.studiobabo.de/workshops",
+          "https://www.studiobabo.de/popups-events-news",
+          "https://www.studiobabo.de/impressum"
+        ],
+        "kapazitaet": [
+          "https://www.studiobabo.de/workshops",
+          "https://www.studiobabo.de/impressum"
+        ],
+        "ansprechperson": [
+          "https://www.studiobabo.de/workshops",
+          "https://www.studiobabo.de/impressum"
+        ],
+        "vorverkauf": [
+          "https://www.studiobabo.de/workshops"
+        ],
+        "ticketpreis_eur": []
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, zu euren Keramik-Workshops melden sich Gäste per Mail oder Telefon an. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Sabine Moll\n- Einstieg: Zu euren Keramik-Workshops melden sich Gäste per Mail oder Telefon an.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Studio Babo Ceramics\nYsenburgstraße 4\n80634 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Studio Babo Ceramics,\n\nZu euren Keramik-Workshops melden sich Gäste per Mail oder Telefon an.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.studiobabo.de/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

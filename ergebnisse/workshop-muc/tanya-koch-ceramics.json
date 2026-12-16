@@ -1,0 +1,79 @@
+{
+  "verein": {
+    "name": "Tanya Koch Ceramics",
+    "ort": "München (Sendling)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://tanyakochceramics.com/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 120,
+    "halle": "Atelier Oberländerstraße 24a, München",
+    "kapazitaet": 8,
+    "instagram": "tanya_koch_ceramics",
+    "ansprechperson": {
+      "name": "Tanya Koch",
+      "rolle": null,
+      "kontakt": "mail@tanyakochceramics.com"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Der Button „book your spot“ öffnet eine Mail an mail@tanyakochceramics.com mit Betreff „Keramik Workshop buchen“; Handbuilding class samstags 10 bis 14 Uhr, 120 € pro Person, max. 8 Personen.",
+    "quellen": [
+      "https://tanyakochceramics.com/",
+      "https://tanyakochceramics.com/workshops",
+      "https://tanyakochceramics.com/contact"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://tanyakochceramics.com/",
+      "https://tanyakochceramics.com/workshops"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Die Termine 31 Jan, 28 Feb, 28 Mar nennen kein Jahr; die Wochentage (Samstag) passen auf 2026, also vorbei, deshalb naechstes_heimspiel null. Zusätzlich private Gruppenworkshops nach Wunsch.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://tanyakochceramics.com/",
+      "https://tanyakochceramics.com/workshops",
+      "https://tanyakochceramics.com/contact"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://tanyakochceramics.com/contact"
+    ],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "instagram": [
+          "https://tanyakochceramics.com/",
+          "https://tanyakochceramics.com/workshops"
+        ],
+        "ansprechperson": [
+          "https://tanyakochceramics.com/",
+          "https://tanyakochceramics.com/workshops"
+        ],
+        "ticketpreis_eur": [
+          "https://tanyakochceramics.com/workshops"
+        ],
+        "kapazitaet": [
+          "https://tanyakochceramics.com/workshops"
+        ],
+        "vorverkauf": []
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Workshop-Seite öffnet der Button „book your spot“ eine E-Mail. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Tanya Koch\n- Einstieg: Auf eurer Workshop-Seite öffnet der Button „book your spot“ eine E-Mail.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Tanya Koch Ceramics\nOberländerstr 24a\n81371 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Tanya Koch Ceramics,\n\nAuf eurer Workshop-Seite öffnet der Button „book your spot“ eine E-Mail.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://tanyakochceramics.com/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

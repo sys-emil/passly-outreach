@@ -1,0 +1,371 @@
+{
+  "eintraege": [
+    {
+      "name": "Studio Babo Ceramics",
+      "web": "https://www.studiobabo.de/",
+      "ort": "München (Neuhausen)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Plattentechnik-Workshop",
+        "Töpfer-Workshop"
+      ],
+      "hinweis": "Workshopseite gelesen: kleine Gruppe (3-4 Personen), 2,5 Std., 99 Euro pro Person inkl. Material, Glasur und Brennen (ab Juli 2026), Termine unter der Woche; Gutscheine laut Magazin.",
+      "quelle": "https://www.studiobabo.de/workshops"
+    },
+    {
+      "name": "Munich Clay Collective",
+      "web": "https://www.munichclaycollective.de/",
+      "ort": "München (Lehel)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Töpferkurs Drehscheibe",
+        "Handaufbau",
+        "Kurinuki/Nerikomi",
+        "Offenes Atelier",
+        "Teamevents"
+      ],
+      "hinweis": "Seite gelesen: Kurse an der Drehscheibe und japanische Techniken, Hinterhof-Atelier Thierschstraße 20, Kursliste mit Buchungswidget (Widget lud beim Abruf nicht), Offenes Atelier und Gutscheine.",
+      "quelle": "https://www.munichclaycollective.de/kurse"
+    },
+    {
+      "name": "Kamishovka Ceramics Studio",
+      "web": "https://kamishovka.com/",
+      "ort": "München (Maxvorstadt)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Einzelkurs Drehscheibe",
+        "Mehrwochenkurs",
+        "Handaufbau",
+        "Glasurkurs"
+      ],
+      "hinweis": "Seite gelesen: Kurskalender, Einzelkurse und mehrwöchige Kurse, Mitgliedschaft, private Events, Gutscheine; Kundenkonto auf der Seite (Online-Buchung).",
+      "quelle": "https://kamishovka.com/"
+    },
+    {
+      "name": "Gigi Room Ceramics",
+      "web": "https://www.gigiroom.com/",
+      "ort": "München (wechselnde Orte)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Pop-up Clay & Wine",
+        "Clay & Pilates",
+        "Retreat",
+        "Firmenevents"
+      ],
+      "hinweis": "Seite gelesen: Menüpunkte Book Events, Upcoming Clay Experiences, Retreats (mehrere ausverkauft), Gift Card; Pop-ups in Cafés und Hotels. Retreats teils im Ausland, Münchner Pop-ups sind der Kern.",
+      "quelle": "https://www.gigiroom.com/"
+    },
+    {
+      "name": "Tanya Koch Ceramics",
+      "web": "https://tanyakochceramics.com/",
+      "ort": "München (Sendling)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Handaufbau-Kurs Samstag",
+        "Drehscheiben-Workshop"
+      ],
+      "hinweis": "Workshopseite gelesen: Samstag 10-14 Uhr, 120 Euro inkl. Ton, Glasur, Brand, max. 8 Personen, freie Termine 31. Jan, 28. Feb, 28. Mär; Anmeldung über die Seite/Kontakt.",
+      "quelle": "https://tanyakochceramics.com/workshops"
+    },
+    {
+      "name": "Yarko Kunstwerkstatt",
+      "web": "https://www.yarko.space/",
+      "ort": "München (Laim / Berg am Laim laut Quellen uneinheitlich)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Töpfern ohne Drehscheibe",
+        "Töpfern zu zweit",
+        "Prägeabend",
+        "Kinderkurse"
+      ],
+      "hinweis": "Startseite gelesen: Kalender mit Terminen und Festpreisen (75, 159, 180 Euro, Verfügbarkeit im Kalender), Gutscheine, Kindergeburtstage, Vermietung. Auch Malkurse.",
+      "quelle": "https://www.yarko.space/"
+    },
+    {
+      "name": "Töpferwelt Handkraft GmbH",
+      "web": "https://www.toepferwelt-handkraft.de/",
+      "ort": "Fürholzen bei Neufahrn (Lkr. Freising)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Drehkurs",
+        "Modellierkurs",
+        "Keramik bemalen",
+        "Offene Werkstatt",
+        "Kinder- und Familienkurse"
+      ],
+      "hinweis": "Seite gelesen: Hetzenhauser Str. 9a, Kursbuchung mit Terminübersicht, Drehkurse, Gutscheine, Newsletter; Buchung laut Suchtreffer auch über Gokonfetti. In Ferien nur sporadisch da.",
+      "quelle": "https://www.toepferwelt-handkraft.de/drehkurse"
+    },
+    {
+      "name": "MachWerk e.V. AtelierWerkstatt",
+      "web": "https://machwerk-muenchen.de/keramik-werkstatt/",
+      "ort": "München (Laim)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Dreh- und Töpferkurs",
+        "Schnupperkurs",
+        "Offener Keramikabend",
+        "Kinderkurse"
+      ],
+      "hinweis": "Seite gelesen: Dreh- und Töpferkurse, Kalender, Atelierplatz, Kindergeburtstage, Firmenevents. Verein, Landsberger Str. 212; Buchung über Kurskalender.",
+      "quelle": "https://machwerk-muenchen.de/keramik-werkstatt/"
+    },
+    {
+      "name": "Purkeramik (Suzanne Bühler)",
+      "web": "https://www.purkeramik.de/",
+      "ort": "München (Isarvorstadt)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Abendkurs Töpfern (4 Abende)"
+      ],
+      "hinweis": "Eigene Website lud nur Vercel-Prüfseite; Angaben aus Verzeichnis-Eintrag gelesen: Rumfordstr. 36, Abendkurs 4 Abende, 135 bis 220 Euro je nach Quelle (widersprüchlich), Brennkosten extra. Kontakt per Telefon/Mail.",
+      "quelle": "https://www.in-muenchen.de/mhp/1382760.html"
+    },
+    {
+      "name": "Andrea Wolbring (offene Töpferwerkstatt)",
+      "web": null,
+      "ort": "Anzing (Lkr. Ebersberg)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Offene Töpferwerkstatt Donnerstag",
+        "Einsteigerkurs 4 Termine",
+        "Drehscheiben-Schnupperkurs"
+      ],
+      "hinweis": "Verzeichnis-Eintrag gelesen: Gutenbergstr. 9, Anzing, Anleitung durch Keramikerin Yen Nguyen, kleine Gruppen 3-5, Anmeldung per Telefon/Mail. Web-Adresse nicht bestätigt (Domain geraten, lud nicht), daher null.",
+      "quelle": "https://www.in-muenchen.de/mhp/1380151.html"
+    },
+    {
+      "name": "Tarr Keramik Studio",
+      "web": null,
+      "ort": "München (Altstadt/Isarvorstadt, Adresse uneinheitlich)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Drehscheibenkurs Anfänger 2 Std.",
+        "Modellierkurs",
+        "Schnupperworkshop"
+      ],
+      "hinweis": "Nur Plattform-Seite (Gokonfetti) gelesen: Drehscheibenkurs ab 85 Euro, 4,9 Sterne bei 16 Bewertungen. Eigene Website nicht gefunden; Buchung wohl über Plattform.",
+      "quelle": "https://gokonfetti.com/en-us/p/tarr-keramik-studio-wdly4z"
+    },
+    {
+      "name": "Handvoll Ton Töpferstudio",
+      "web": null,
+      "ort": "Landsberg am Lech",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Drehkurs Einsteiger 2-teilig",
+        "Intensivkurs Aufbauen 3-teilig",
+        "Kinderkurse"
+      ],
+      "hinweis": "Nur Suchtreffer: Eventbrite-Organisation, Sandauer Str. 244. Eventbrite-Seite lud ohne Inhalt, Angaben unbestätigt, eigene Website nicht gefunden. Unsicher.",
+      "quelle": "https://www.eventbrite.com/o/120845851677"
+    },
+    {
+      "name": "Tiny Potter Studio",
+      "web": null,
+      "ort": "München (Kellerstr. 25c)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Anfängerkurs Töpfern",
+        "Open Studio",
+        "Drink & Draw"
+      ],
+      "hinweis": "Magazinliste gelesen: Kellerstr. 25c, 81667 München; nur Instagram @the.tiny.potter, keine eigene Website gefunden.",
+      "quelle": "https://muenchen.mitvergnuegen.com/2025/kreative-workshops-diy-kurse-muenchen"
+    },
+    {
+      "name": "Julie Eventfloristik",
+      "web": "https://www.julie-eventfloristik.de/workshops",
+      "ort": "München (Gärtnerplatz)",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Statement Bouquet",
+        "Wiesn-Kopfkranz",
+        "Wiesenblumen Bouquet",
+        "Frühlingsfest-Edition"
+      ],
+      "hinweis": "Workshopseite gelesen: mehrere Workshopformate, Atelier mark+mieze am Gärtnerplatz laut Magazin; Termine/Preise standen im gelesenen Text nicht, Buchung über die Seite.",
+      "quelle": "https://www.julie-eventfloristik.de/workshops"
+    },
+    {
+      "name": "Münchner Blumenmadl'n",
+      "web": "https://muenchnerblumenmadln.de",
+      "ort": "München (Giesing), Pliening (Lkr. Ebersberg), Freising",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Flower Loop / Haarkranz Trockenblumen",
+        "Adventskranz",
+        "XXL-Trockenblumenstrauß",
+        "Tischdeko",
+        "Blütenbild"
+      ],
+      "hinweis": "Startseite gelesen: Münchens erster Trockenblumenladen mit Workshops und Kursen; Plattformseite gelesen: Haarkranz-Workshop 1-2 Std., Material und Prosecco inkl., Gruppen auch privat/Firmen; Buchung über Gokonfetti, Orte Laden, Pliening, Freising.",
+      "quelle": "https://muenchnerblumenmadln.de"
+    },
+    {
+      "name": "Moos & Morgen Blumenstudio",
+      "web": null,
+      "ort": "München (Lehel, wechselnde Cafés)",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Blumenworkshop Sträuße 2-3 Std.",
+        "Bloom-Workshops"
+      ],
+      "hinweis": "Nur Suchtreffer (rausgegangen, Seite lud ohne Inhalt): Workshops in Cafés/Bars, Leitung Mai, inkl. Getränk, Tickets mit Stornofrist. Eigene Website nicht gefunden. Unsicher.",
+      "quelle": "https://rausgegangen.de/en/events/blumenworkshop-summer-bloom-0/"
+    },
+    {
+      "name": "Kreativstudio München",
+      "web": null,
+      "ort": "München (Arabellastraße 5, Bahnbogen 21)",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Adventskranz binden",
+        "Blumenring binden"
+      ],
+      "hinweis": "Nur Suchtreffer (rausgegangen; Seite lud ohne Inhalt): Adventskranz 78 Euro, bis 20 Personen, Material, Welcome Drink; Mobil-Angebot gegen Aufpreis. Eigene Website nicht gefunden. Unsicher.",
+      "quelle": "https://rausgegangen.de/en/events/adventskranz-binden-92/"
+    },
+    {
+      "name": "bisweilen fulminant (Veronica Schucan)",
+      "web": null,
+      "ort": "München (Gärtnerplatz)",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Adventskranz",
+        "Trachtenschmuck aus Blumen",
+        "Midsommar-Blumenkranz"
+      ],
+      "hinweis": "Nur Suchtreffer (rausgegangen; Seite lud ohne Inhalt): Adventskranz am 19.11.2026 18:30-21:00, Material inkl., Mindestteilnehmerzahl, keine Erstattung unter 72 Std. Eigene Website nicht gefunden. Unsicher.",
+      "quelle": "https://rausgegangen.de/en/events/adventskranz-workshop-60/"
+    },
+    {
+      "name": "Blumelei",
+      "web": null,
+      "ort": "Planegg (Lkr. München)",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Adventskranz mit Glühwein",
+        "Blumenworkshops"
+      ],
+      "hinweis": "Plattformseite gelesen (Gokonfetti): Adventskranz in Planegg, ab 85 Euro, 2 Std., Glühwein und Süßes inkl. Eigene Website nicht gefunden.",
+      "quelle": "https://gokonfetti.com/en-us/e/adventskranz-binden-z6d8kw/"
+    },
+    {
+      "name": "Tufting Workshops München (Power Punch Girls)",
+      "web": "https://www.tufting-workshop.de/",
+      "ort": "München (Konradinstr. 7)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Tufting-Kurs ca. 4 Std.",
+        "Teamevent"
+      ],
+      "hinweis": "Startseite und Magazinliste gelesen: Kurse München und Köln, Teamevents, Newsletter für neue Termine; Buchung auf der Seite (Kursunterseite unter geratener URL gab 404).",
+      "quelle": "https://muenchen.mitvergnuegen.com/2025/kreative-workshops-diy-kurse-muenchen"
+    },
+    {
+      "name": "Lost in Perfection",
+      "web": "https://lostinperfection.de",
+      "ort": "München (Parkstraße 4)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurs Anfänger",
+        "Stricken lernen",
+        "Häkeln",
+        "Taschen nähen"
+      ],
+      "hinweis": "Startseite gelesen: DIY-Workshops München, Nähkurse, Häkeln und Stricken, Webshop mit Warenkorb; Termine laufen laut Suchtreffern über rausgegangen und Gokonfetti.",
+      "quelle": "https://lostinperfection.de"
+    },
+    {
+      "name": "Wolle & Schönes",
+      "web": "https://wolle-und-schoenes.de",
+      "ort": "München (Waldtrudering)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Strickkurs",
+        "Häkelkurs",
+        "Workshops und Events"
+      ],
+      "hinweis": "Verzeichnis-Eintrag und Startseite gelesen: Wollladen seit 2004, Menüpunkt Workshops/Events, Stricktisch, Wasserburger Landstraße; Termine auf Unterseite nicht geprüft.",
+      "quelle": "https://www.in-muenchen.de/?p=735849"
+    },
+    {
+      "name": "Milcolores",
+      "web": null,
+      "ort": "Dachau",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurs Loopschal",
+        "Nähkurs Tasche",
+        "Babykleidung nähen",
+        "Kissenbezüge"
+      ],
+      "hinweis": "Plattformseite gelesen (Gokonfetti): Loopschal 69 Euro, Strandtasche 99 Euro, 3-6 Std., Nähmaschine leihbar für 8 Euro, viele Kurse nur 'New dates coming soon'. Laden Schleißheimer Str. 2, Dachau; eigene Website nicht gefunden.",
+      "quelle": "https://gokonfetti.com/en-us/e/naehkurs-loopschal-selber-naehen-we88mw/"
+    },
+    {
+      "name": "DIY & Drinks",
+      "web": "https://www.diyanddrinks.de",
+      "ort": "München (Schwabing, Clemensstr. 15)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Sticken",
+        "Makramee",
+        "Flower-Workshop",
+        "Adventskranz",
+        "Raysin/Schmuck"
+      ],
+      "hinweis": "Startseite gelesen: offene Workshops mit Terminen je Thema (Sticken, Makramee, Flowers), Private Events, Gutscheine. Mischanbieter, Textil und Floristik nur Teile.",
+      "quelle": "https://www.diyanddrinks.de"
+    },
+    {
+      "name": "näh dir was",
+      "web": null,
+      "ort": "München (Moosach)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurse"
+      ],
+      "hinweis": "Nur Branchenbuch-Eintrag gelesen: Franz-Marc-Str. 8, Nähkurse auch außerhalb der Öffnungszeiten, Tel. 089 33019446. Keine Termine oder Preise gefunden, eigene Website nicht geprüft. Unsicher.",
+      "quelle": "https://orte.muenchen.de/1301022.html"
+    },
+    {
+      "name": "Sylvia Wiechmann Damasthandweberei",
+      "web": null,
+      "ort": "München (Gewerbehof Westend, Gollierstraße 70)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Webkurs am Übungswebstuhl"
+      ],
+      "hinweis": "Nur Suchtreffer (Handwerks-Zeitung, Veranstaltungsmeldung, nicht selbst geladen): Webkurse in der Werkstatt, keine Termine/Preise. Eigene Website nicht gefunden. Unsicher, ob regelmäßig buchbar.",
+      "quelle": "https://www.in-muenchen.de/?p=1085994"
+    }
+  ]
+}

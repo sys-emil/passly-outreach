@@ -1,0 +1,95 @@
+{
+  "verein": {
+    "name": "Art Hibler (Andrea Hibler)",
+    "ort": "Vaterstetten",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.art-hibler.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 99,
+    "halle": "Atelier Andrea Hibler, Wendelsteinstr. 4, Vaterstetten",
+    "kapazitaet": 10,
+    "instagram": "ikonenschmiede",
+    "ansprechperson": {
+      "name": "Andrea Hibler",
+      "rolle": null,
+      "kontakt": "ah@art-hibler.de"
+    },
+    "naechstes_heimspiel": "Fr 15.01.2027 18:00, Sip & Paint",
+    "beobachtung": "Auf der Sip-&-Paint-Seite führen die Buttons „jetzt buchen“ zur Kontaktseite (Formular, E-Mail ah@art-hibler.de, Telefon), Bestätigung per E-Mail; 99 € pro Person, max. 10 Teilnehmende.",
+    "quellen": [
+      "https://www.art-hibler.de/",
+      "https://www.art-hibler.de/workshops",
+      "https://www.art-hibler.de/resin-basiskurs",
+      "https://www.art-hibler.de/individual-kurs",
+      "https://www.art-hibler.de/sip-paint",
+      "https://www.art-hibler.de/kontakt"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.art-hibler.de/",
+      "https://www.art-hibler.de/workshops",
+      "https://www.art-hibler.de/resin-basiskurs",
+      "https://www.art-hibler.de/individual-kurs",
+      "https://www.art-hibler.de/sip-paint",
+      "https://www.art-hibler.de/kontakt"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Hinweis „Wix Bookings“ aus dem Vorlauf trifft nicht zu: alle Buchen-Links der Sip-&-Paint-Seite führen auf /kontakt. Resin-Kurse (369 €) nur noch als Individualworkshop. Vaterstetten liegt außerhalb Münchens.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.art-hibler.de/",
+      "https://www.art-hibler.de/workshops",
+      "https://www.art-hibler.de/resin-basiskurs",
+      "https://www.art-hibler.de/individual-kurs",
+      "https://www.art-hibler.de/sip-paint",
+      "https://www.art-hibler.de/kontakt"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "kapazitaet": [
+          "https://www.art-hibler.de/",
+          "https://www.art-hibler.de/resin-basiskurs",
+          "https://www.art-hibler.de/individual-kurs",
+          "https://www.art-hibler.de/sip-paint"
+        ],
+        "instagram": [
+          "https://www.art-hibler.de/"
+        ],
+        "vorverkauf": [
+          "https://www.art-hibler.de/",
+          "https://www.art-hibler.de/workshops",
+          "https://www.art-hibler.de/resin-basiskurs",
+          "https://www.art-hibler.de/individual-kurs",
+          "https://www.art-hibler.de/sip-paint",
+          "https://www.art-hibler.de/kontakt"
+        ],
+        "ticketpreis_eur": [
+          "https://www.art-hibler.de/sip-paint"
+        ],
+        "ansprechperson": [
+          "https://www.art-hibler.de/kontakt"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Seite zu Sip & Paint führen die Buchen-Buttons auf das Kontaktformular, und die Bestätigung kommt danach per E-Mail. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Andrea Hibler\n- Einstieg: Auf eurer Seite zu Sip & Paint führen die Buchen-Buttons auf das Kontaktformular, und die Bestätigung kommt danach per E-Mail.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Art Hibler (Andrea Hibler)\nWendelsteinstr. 4\n85591 Vaterstetten",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Art Hibler (Andrea Hibler),\n\nAuf eurer Seite zu Sip & Paint führen die Buchen-Buttons auf das Kontaktformular, und die Bestätigung kommt danach per E-Mail.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.art-hibler.de/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

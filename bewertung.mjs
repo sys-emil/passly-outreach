@@ -4,6 +4,7 @@
 // Zweit-/Nachwuchsteam -25. Alle Staffeln danach neu bewertet; die Formel gilt für alle gleich.
 
 export function bewerte(r) {
+  if (r.verein.sport === 'Workshop') return bewerteWorkshop(r);
   const e = r.ergebnis;
   const gruende = [];
   let p = 0;
@@ -44,6 +45,38 @@ export function bewerte(r) {
   return { punkte: Math.max(0, Math.min(100, p)), gruende };
 }
 
+// Workshop-Anbieter (seit 2026-12-15): eigene Formel, gleiche Skala. Bei Vereinen ist „nur Abendkasse“ die
+// Lücke, hier die Anmeldung per Mail, Telefon oder im Laden. Hallengröße sagt nichts (acht Plätze sind normal);
+// dafür zählt, ob belegt Termine anstehen und der Preis die Servicegebühr trägt.
+const AUF_ANFRAGE = /nur auf anfrage|nur (?:private|geschlossene) gruppen/i;
+function bewerteWorkshop(r) {
+  const e = r.ergebnis;
+  const gruende = [];
+  let p = 0;
+  const add = (n, grund) => { p += n; gruende.push(`${n > 0 ? '+' : ''}${n} ${grund}`); };
+  const notiz = `${e.beobachtung ?? ''} ${r.meta?.notiz ?? ''}`;
+  switch (e.vorverkauf) {
+    case 'manuell': add(40, 'Anmeldung von Hand (Mail, Telefon, Formular oder Laden)'); break;
+    case 'keiner': add(20, 'offenes Kommen ohne Anmeldung'); break;
+    case 'keine_angabe': add(20, 'Workshops genannt, aber kein Anmeldeweg'); break;
+    case 'unbekannt': add(10, 'Anmeldeweg nicht feststellbar'); break;
+    case 'anbieter': add(-15, `schon online buchbar (${e.anbieter ?? 'Anbieter unbekannt'})`); break;
+    case 'eintritt_frei': add(-20, 'kostenlos'); break;
+  }
+  if (e.naechstes_heimspiel) add(15, 'nächster Termin belegt');
+  if (e.ticketpreis_eur >= 25 && e.ticketpreis_eur <= 250) add(10, `Preis ${e.ticketpreis_eur} €`);
+  else if (e.ticketpreis_eur != null) add(3, `Preis ${e.ticketpreis_eur} €`);
+  if (e.instagram) add(5, 'Instagram vorhanden');
+  if (e.ansprechperson?.name || e.ansprechperson?.kontakt) add(8, 'Ansprechperson bekannt');
+  if (r.verein.land === 'BY') add(10, 'Bayern, Besuch möglich');
+  if (e.sicherheit === 'hoch') add(7, 'Einordnung sicher');
+  else if (e.sicherheit === 'niedrig') add(-10, 'Einordnung unsicher');
+  if (r.meta.quellen_belegt.length === 0) add(-10, 'keine belegte Quelle');
+  if (AUF_ANFRAGE.test(notiz)) add(-20, 'nur auf Anfrage, keine offenen Termine');
+  if (/kein zielkunde/i.test(notiz)) add(-60, 'kein Zielkunde');
+  return { punkte: Math.max(0, Math.min(100, p)), gruende };
+}
+
 // Wechselwert (seit 2026-11-19, Emils „Wechsel-Spur“): nur für Vereine, die schon online
 // verkaufen. Misst nicht die Lücke, sondern wie lohnend und erreichbar ein Wechsel ist:
 // Größe (Liga, Halle), Anlass (Anbieter, Teil-Lücken), Kontakt. Ansatz im Gespräch:
@@ -53,10 +86,10 @@ const LIGA_GROESSE = [
   // Österreich (seit 2026-11-20): Land etwa ein Zehntel so groß, die erste und zweite Liga dort zählen als groß.
   [/^(rl-|eh-oberliga|gfl$|prob$|at-hla|at-bb-superliga|at-2liga)/, 20, 'große Liga'],
   [/^(oberliga|bayernliga|hessenliga|mittelrheinliga|bremen-liga|nofv-|hb3-|vbl-pro|gfl2|eh-|hbf2|fbl2|ringen|at-rl-)/, 12, 'mittlere Liga'],
-  [/^(vbl-|bb-rl1|kultur-muc-privattheater|kultur-muc-kleinkunst|hs-)/, 8, 'kleinere Liga, Bühne oder Hochschulgruppe'],
+  [/^(vbl-|bb-rl1|kultur-muc-privattheater|kultur-muc-kleinkunst|hs-|workshop-)/, 8, 'kleinere Liga, Bühne, Hochschulgruppe oder Werkstatt'],
 ];
 const ANBIETER_ANLASS = [
-  [/reservix|eventim|ticketmaster|ticket-onlineshop|etix|adticket|rodrigue|regiondo|eventbrite/i, 20, 'Marktplatz- oder Großanbieter (Gebühren, Kontrolle)'],
+  [/reservix|eventim|ticketmaster|ticket-onlineshop|etix|adticket|rodrigue|regiondo|eventbrite|konfetti|concepthub|miomente/i, 20, 'Marktplatz- oder Großanbieter (Gebühren, Kontrolle)'],
   [/eigen|wix|jotform|formular|clubity|app/i, 15, 'Eigenbau-Shop (Pflegeaufwand)'],
   [/vbo|ditix|leoticket|ticketleo|ticket\.io|eventix|snapticket|okticket|ticket-regional|tickethome|regy|kulturkurier|yesticket|ticketino|nordsee|münchen ticket|rausgegangen/i, 10, 'Ticketdienst'],
   [/vereinsticket|pretix|vivenu/i, 5, 'Ticketdienst mit ähnlichem Umfang'],
@@ -85,6 +118,6 @@ export function wechselwert(r) {
   if (r.verein.land === 'BY') add(10, 'Bayern, Besuch möglich');
   if (e.sicherheit === 'niedrig') add(-10, 'Einordnung unsicher');
   if (KEIN_ZIEL.test(text)) add(-40, 'kein Zielkunde (Profiklub, Kette, Ausland oder Dublette)');
-  if (r.verein.sport !== 'Hochschule' && /\bII\b|\bIII\b|\bBSP\b|YoungStars|Junior|Academy|Akademie|Talents|Amateure|Young Violets|Liefering|Junge Wikinger/i.test(r.verein.name)) add(-30, 'Zweit- oder Nachwuchsteam');
+  if (!['Hochschule', 'Workshop'].includes(r.verein.sport) && /\bII\b|\bIII\b|\bBSP\b|YoungStars|Junior|Academy|Akademie|Talents|Amateure|Young Violets|Liefering|Junge Wikinger/i.test(r.verein.name)) add(-30, 'Zweit- oder Nachwuchsteam');
   return { punkte: Math.max(0, Math.min(100, p)), gruende };
 }

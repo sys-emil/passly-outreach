@@ -1,0 +1,78 @@
+{
+  "verein": {
+    "name": "Die Mercerie",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://diemercerie.com",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Shopware)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 49,
+    "halle": "Die Mercerie Atelier, Elvirastraße 3 (Rückgebäude), 80636 München (Neuhausen-Nymphenburg)",
+    "kapazitaet": 11,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Sabine Niebler-Reumann",
+      "rolle": "Inhaberin laut Produktseite (Herstellerinformation)",
+      "kontakt": "info@diemercerie.com, +49 89 1200 3316"
+    },
+    "naechstes_heimspiel": "Konfektionieren mit Dagmar Bergk am 15.01.2027 (Strickkurs Fair-Isle am 08./09.01.2027 ausgebucht)",
+    "beobachtung": "Auf der Kursseite des Shops steht jeder Termin mit Preis und freien Plätzen (z. B. Stricken für Anfänger 49 €, 10 Plätze frei), und die Seite des einzelnen Kurses hat Preis je Platz, den Button In den Warenkorb und den Hinweis, dass das Ticket nach der Buchung als PDF im Kundenkonto steht.",
+    "quellen": [
+      "https://diemercerie.com/Kurse/Strickkurse/",
+      "https://diemercerie.com/Kurse/Events-Spezialkurse/",
+      "https://diemercerie.com/Fair-Isle-Stricken-Teil-1-2-12.-und-13.02.2027/SW11366-2027-02-12-13",
+      "https://diemercerie.com/Kurse/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-16",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 4,
+    "quellen_belegt": [
+      "https://diemercerie.com/Kurse/Strickkurse/",
+      "https://diemercerie.com/Kurse/Events-Spezialkurse/",
+      "https://diemercerie.com/Fair-Isle-Stricken-Teil-1-2-12.-und-13.02.2027/SW11366-2027-02-12-13",
+      "https://diemercerie.com/Kurse/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Shopware nur aus dem Seitenquelltext (shopware.js) erschlossen. Preise der Kurse 49 € bis 129 €; typischer Einzelkurs 49 €. Tatsächliche Bezahlung im Warenkorb nicht durchgespielt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://diemercerie.com/Kurse/Strickkurse/",
+      "https://diemercerie.com/Kurse/Events-Spezialkurse/",
+      "https://diemercerie.com/Fair-Isle-Stricken-Teil-1-2-12.-und-13.02.2027/SW11366-2027-02-12-13",
+      "https://diemercerie.com/Kurse/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-16",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://diemercerie.com/Kurse/Strickkurse/",
+          "https://diemercerie.com/Kurse/"
+        ],
+        "kapazitaet": [
+          "https://diemercerie.com/Kurse/Strickkurse/",
+          "https://diemercerie.com/Kurse/Events-Spezialkurse/",
+          "https://diemercerie.com/Fair-Isle-Stricken-Teil-1-2-12.-und-13.02.2027/SW11366-2027-02-12-13",
+          "https://diemercerie.com/Kurse/"
+        ],
+        "ansprechperson": [
+          "https://diemercerie.com/Kurse/Strickkurse/",
+          "https://diemercerie.com/Kurse/Events-Spezialkurse/",
+          "https://diemercerie.com/Fair-Isle-Stricken-Teil-1-2-12.-und-13.02.2027/SW11366-2027-02-12-13",
+          "https://diemercerie.com/Kurse/"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

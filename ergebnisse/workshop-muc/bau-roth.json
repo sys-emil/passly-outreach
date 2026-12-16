@@ -1,0 +1,66 @@
+{
+  "verein": {
+    "name": "Bau & Roth",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.bau-und-roth.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 550,
+    "halle": "Matador Lodges, Grabenstätt am Chiemsee (Schmuckatelier Bau & Roth, Glockenbachviertel München)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Elke Bau",
+      "rolle": "Goldschmiedemeisterin",
+      "kontakt": "elke.bau@bau-und-roth.de, 0178 6353680"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Der Goldschmiede-Workshop am Chiemsee (550 € zzgl. Material und Unterkunft) nennt laut Flyer als Anmeldeweg Telefon und E-Mail von Elke Bau, die Unterkunft wird separat beim Hotel gebucht, ein Buchungsformular gibt es nicht.",
+    "quellen": [
+      "https://www.bau-und-roth.de/",
+      "https://cdn.prod.website-files.com/5e29aa59b7c9a8790c728018/6ac3bb3b77b75a83690114dd_Workshops%2026_27.pdf"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.bau-und-roth.de/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://cdn.prod.website-files.com/5e29aa59b7c9a8790c728018/6ac3bb3b77b75a83690114dd_Workshops%2026_27.pdf"
+    ],
+    "notiz": "Der Workshop ist ein mehrtägiger Goldschmiedekurs (24 Arbeitsstunden) im Rahmen eines Aufenthalts am Chiemsee, kein Münchner Termin-Workshop im Atelier; konkrete Termine stehen weder auf der Seite noch im Flyer-Text. Zielkunde nur eingeschränkt. Unterseite /workshop gab 404, der Workshop steht auf der Startseite.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.bau-und-roth.de/",
+      "https://cdn.prod.website-files.com/5e29aa59b7c9a8790c728018/6ac3bb3b77b75a83690114dd_Workshops%2026_27.pdf"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "vorverkauf": [
+          "https://www.bau-und-roth.de/"
+        ],
+        "ticketpreis_eur": [],
+        "ansprechperson": []
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, zu eurem Goldschmiede-Workshop am Chiemsee melden sich Gäste per Telefon oder E-Mail an. Mit Passly könnt ihr zusätzlich offene Termine mit festen Plätzen anbieten, die Gäste selbst buchen und bezahlen. Wäre das für euch interessant, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: die Person, die die Workshops betreut (Name nicht belegt)\n- Einstieg: Zu eurem Goldschmiede-Workshop am Chiemsee melden sich Gäste per Telefon oder E-Mail an.\n- Frage: „Habt ihr schon überlegt, neben den Einzelterminen auch offene Termine anzubieten?“ Wenn nein: kein Kandidat, freundlich beenden.\n- Angebot: Einen offenen Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Bau & Roth\nPestalozzistraße 5\n80469 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Bau & Roth,\n\nZu eurem Goldschmiede-Workshop am Chiemsee melden sich Gäste per Telefon oder E-Mail an.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.bau-und-roth.de/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

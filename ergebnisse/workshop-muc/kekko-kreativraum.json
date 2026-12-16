@@ -1,0 +1,68 @@
+{
+  "verein": {
+    "name": "Kekko Kreativraum",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "http://kekko-kreativ.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 35,
+    "halle": "KEKKO Kreativraum, München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "KEKKO Kreativraum",
+      "rolle": null,
+      "kontakt": "sensei@kekko-kreativ.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Schoko-Kurs mit vier bis sieben Teilnehmenden für 35 € pro Person, Termine „auf Anfrage“ per Mail an sensei@kekko-kreativ.de; für ein Messeangebot wurden Tickets für 15 € per Mail verkauft.",
+    "quellen": [
+      "http://kekko-kreativ.de/",
+      "http://kekko-kreativ.de/programm.html"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 0,
+    "quellen_belegt": [
+      "http://kekko-kreativ.de/programm.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "http://kekko-kreativ.de/"
+    ],
+    "notiz": "nur auf Anfrage. Keine festen Termine, Emaillier-Workshop nur auf einer Messe im November 2026 (vorbei). Ort des Ateliers nur als KEKKO genannt, Stadtteil nicht gelesen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "http://kekko-kreativ.de/",
+      "http://kekko-kreativ.de/programm.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "http://kekko-kreativ.de/programm.html"
+        ],
+        "vorverkauf": [
+          "http://kekko-kreativ.de/programm.html"
+        ],
+        "ticketpreis_eur": []
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, die Termine für euren Schoko-Kurs gibt es laut Website auf Anfrage per Mail. Mit Passly könnt ihr zusätzlich offene Termine mit festen Plätzen anbieten, die Gäste selbst buchen und bezahlen. Wäre das für euch interessant, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: die Person, die die Workshops betreut (Name nicht belegt)\n- Einstieg: Die Termine für euren Schoko-Kurs gibt es laut Website auf Anfrage per Mail.\n- Frage: „Habt ihr schon überlegt, neben den Einzelterminen auch offene Termine anzubieten?“ Wenn nein: kein Kandidat, freundlich beenden.\n- Angebot: Einen offenen Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Kekko Kreativraum\nTegernseer Landstraße 75A\n81539 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Kekko Kreativraum,\n\nDie Termine für euren Schoko-Kurs gibt es laut Website auf Anfrage per Mail.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website http://kekko-kreativ.de/impressum.html. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

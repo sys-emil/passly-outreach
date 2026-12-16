@@ -1,0 +1,80 @@
+{
+  "verein": {
+    "name": "Yarko Kunstwerkstatt",
+    "ort": "München (Laim / Berg am Laim laut Quellen uneinheitlich)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.yarko.space/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Wix Bookings",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 159,
+    "halle": "Yarko Kunstwerkstatt, Landsberger Straße 299, München-Laim",
+    "kapazitaet": 10,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Yarko Kunstwerkstatt",
+      "rolle": null,
+      "kontakt": "yarko.werkstatt@gmail.com"
+    },
+    "naechstes_heimspiel": "Weihnachtszauber: Prägeabend auf Goldfolie am 18.12.2026 (75 EUR)",
+    "beobachtung": "Workshops (Prägeabend 75 EUR, Töpfern ohne Drehscheibe 159 EUR, ab 27.01.2027) zeigen Termine, freie Plätze und einen Button \"Anmelden\" im Wix-Kalender; Stornierung mit Rückerstattung ist bis zwei Wochen vor Kursstart möglich.",
+    "quellen": [
+      "https://www.yarko.space/",
+      "https://www.yarko.space/kinderkurse",
+      "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe",
+      "https://www.yarko.space/service-page/t%C3%B6pfern-zu-zweit-keramik-workshop-f%C3%BCr-erwachsene-in-m%C3%BCnchen"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.yarko.space/",
+      "https://www.yarko.space/kinderkurse",
+      "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe",
+      "https://www.yarko.space/service-page/t%C3%B6pfern-zu-zweit-keramik-workshop-f%C3%BCr-erwachsene-in-m%C3%BCnchen"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Online-Bezahlung beim Anmelden nicht selbst gesehen; erschlossen aus festen Preisen, Wix-Bookings-Kalender und Rückerstattungsregel. Preis 159 EUR gilt für zwei Abende. Auch Kinderkurse und Kindergeburtstage im Angebot. Kapazität 10 aus der Töpfern-Seite.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.yarko.space/",
+      "https://www.yarko.space/kinderkurse",
+      "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe",
+      "https://www.yarko.space/service-page/t%C3%B6pfern-zu-zweit-keramik-workshop-f%C3%BCr-erwachsene-in-m%C3%BCnchen"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.yarko.space/",
+          "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe"
+        ],
+        "anbieter": [
+          "https://www.yarko.space/",
+          "https://www.yarko.space/kinderkurse",
+          "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe",
+          "https://www.yarko.space/service-page/t%C3%B6pfern-zu-zweit-keramik-workshop-f%C3%BCr-erwachsene-in-m%C3%BCnchen"
+        ],
+        "ansprechperson": [
+          "https://www.yarko.space/",
+          "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe",
+          "https://www.yarko.space/service-page/t%C3%B6pfern-zu-zweit-keramik-workshop-f%C3%BCr-erwachsene-in-m%C3%BCnchen"
+        ],
+        "kapazitaet": [
+          "https://www.yarko.space/service-page/t%C3%B6pfern-in-m%C3%BCnchen-keramik-workshop-ohne-drehscheibe",
+          "https://www.yarko.space/service-page/t%C3%B6pfern-zu-zweit-keramik-workshop-f%C3%BCr-erwachsene-in-m%C3%BCnchen"
+        ]
+      }
+    }
+  }
+}

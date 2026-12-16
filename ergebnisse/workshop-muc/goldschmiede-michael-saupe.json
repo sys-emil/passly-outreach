@@ -1,0 +1,85 @@
+{
+  "verein": {
+    "name": "Goldschmiede Michael Saupe",
+    "ort": "Dießen am Ammersee",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://goldschmiede-ammersee.de",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 180,
+    "halle": "Werkstatt Prinz-Ludwig-Straße 16, Dießen am Ammersee",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Michael Saupe",
+      "rolle": "Inhaber",
+      "kontakt": "michaelsaupe@gmx.net, 0151 54704400"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Goldschmiedekurs (180 EUR pro Person, ein Tag) und Trauringkurs (360 EUR pro Paar) werden laut Website per Anfrage vereinbart (Telefon, WhatsApp, Mail), Material kommt nach Vorgespräch dazu und wird bei Buchung als Anzahlung fällig; feste offene Termine stehen nicht.",
+    "quellen": [
+      "https://goldschmiede-ammersee.de/",
+      "https://goldschmiede-ammersee.de/kurse/",
+      "https://goldschmiede-ammersee.de/goldschmiedekurse/",
+      "https://goldschmiede-ammersee.de/trauringkurse/",
+      "https://goldschmiede-ammersee.de/impressum/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://goldschmiede-ammersee.de/",
+      "https://goldschmiede-ammersee.de/kurse/",
+      "https://goldschmiede-ammersee.de/goldschmiedekurse/",
+      "https://goldschmiede-ammersee.de/trauringkurse/",
+      "https://goldschmiede-ammersee.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "nur auf Anfrage: Termine nach Vereinbarung, Einzelperson oder Paar je Termin, keine offenen Gruppentermine. Standort liegt in Dießen am Ammersee, nicht in München.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://goldschmiede-ammersee.de/",
+      "https://goldschmiede-ammersee.de/kurse/",
+      "https://goldschmiede-ammersee.de/goldschmiedekurse/",
+      "https://goldschmiede-ammersee.de/trauringkurse/",
+      "https://goldschmiede-ammersee.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "vorverkauf": [
+          "https://goldschmiede-ammersee.de/",
+          "https://goldschmiede-ammersee.de/kurse/",
+          "https://goldschmiede-ammersee.de/goldschmiedekurse/"
+        ],
+        "ticketpreis_eur": [
+          "https://goldschmiede-ammersee.de/kurse/",
+          "https://goldschmiede-ammersee.de/goldschmiedekurse/",
+          "https://goldschmiede-ammersee.de/trauringkurse/"
+        ],
+        "ansprechperson": [
+          "https://goldschmiede-ammersee.de/kurse/",
+          "https://goldschmiede-ammersee.de/goldschmiedekurse/",
+          "https://goldschmiede-ammersee.de/trauringkurse/",
+          "https://goldschmiede-ammersee.de/impressum/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, eure Goldschmiedekurse vereinbart ihr laut Website einzeln, per Telefon, WhatsApp oder Mail. Mit Passly könnt ihr zusätzlich offene Termine mit festen Plätzen anbieten, die Gäste selbst buchen und bezahlen. Wäre das für euch interessant, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Michael Saupe (Inhaber)\n- Einstieg: Eure Goldschmiedekurse vereinbart ihr laut Website einzeln, per Telefon, WhatsApp oder Mail.\n- Frage: „Habt ihr schon überlegt, neben den Einzelterminen auch offene Termine anzubieten?“ Wenn nein: kein Kandidat, freundlich beenden.\n- Angebot: Einen offenen Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Goldschmiede Michael Saupe\nPrinz-Ludwig-Str. 16\n86911 Diessen",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Goldschmiede Michael Saupe,\n\nEure Goldschmiedekurse vereinbart ihr laut Website einzeln, per Telefon, WhatsApp oder Mail.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://goldschmiede-ammersee.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

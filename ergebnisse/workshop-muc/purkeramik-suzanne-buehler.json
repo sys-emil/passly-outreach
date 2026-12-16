@@ -1,0 +1,66 @@
+{
+  "verein": {
+    "name": "Purkeramik (Suzanne Bühler)",
+    "ort": "München (Isarvorstadt)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.purkeramik.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 135,
+    "halle": "Purkeramik, Rumfordstraße 36, München (Isarvorstadt)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Suzanne Bühler",
+      "rolle": null,
+      "kontakt": "089 345681"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Das Branchenbuch nennt Töpferkurse (Drehscheibe 135 € mit Material und Brennen, Abendkurs 4 Abende 220 € zuzüglich Brennkosten) und als Kontakt nur Telefon und Mail; „bei der Anmeldung beachten“ ohne Link zu einer Buchung.",
+    "quellen": [
+      "https://www.in-muenchen.de/mhp/1382760.html"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.in-muenchen.de/mhp/1382760.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Eigene Website purkeramik.de lieferte nur eine Sicherheitsprüfseite, Angaben nur aus dem Branchenbuch. Anmeldeweg erschlossen, nicht wörtlich belegt. Abendkurs-Termine Ende April und Mai (2026) sind vorbei, kein künftiger Termin gefunden. Auch Gruppen und Events auf Anfrage.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.in-muenchen.de/mhp/1382760.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.in-muenchen.de/mhp/1382760.html"
+        ],
+        "ansprechperson": [
+          "https://www.in-muenchen.de/mhp/1382760.html"
+        ],
+        "vorverkauf": [
+          "https://www.in-muenchen.de/mhp/1382760.html"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, im Branchenbuch stehen eure Töpferkurse mit Telefon und Mail als Kontakt, einen Link zur Buchung habe ich nicht gefunden. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Suzanne Bühler\n- Einstieg: Im Branchenbuch stehen eure Töpferkurse mit Telefon und Mail als Kontakt, einen Link zur Buchung habe ich nicht gefunden.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Purkeramik (Suzanne Bühler)\nRumfordstraße 36\n80469 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Purkeramik (Suzanne Bühler),\n\nIm Branchenbuch stehen eure Töpferkurse mit Telefon und Mail als Kontakt, einen Link zur Buchung habe ich nicht gefunden.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt aus dem Branchenbuch von muenchen.de. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

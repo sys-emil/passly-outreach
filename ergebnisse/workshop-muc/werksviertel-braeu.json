@@ -1,0 +1,68 @@
+{
+  "verein": {
+    "name": "Werksviertel Bräu",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://werksviertelbräu.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Booknetic (WordPress-Buchungstool)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 139.5,
+    "halle": "Atelier der Brauerei, Werksviertel München (Büro Atelierstraße 1)",
+    "kapazitaet": 12,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "info@werksviertel-braeu.de, 089 628344300"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Braukurse (5 Stunden 139,50 € oder 7 Stunden 159,50 € pro Person, 8 bis 12 Teilnehmende) werden über den Button HIER BUCHEN mit einem eingebundenen Buchungstool gebucht; Termine und Bezahlschritt waren im Abruf nicht sichtbar.",
+    "quellen": [
+      "https://xn--werksviertelbru-elb.de/braukurse/",
+      "https://xn--werksviertelbru-elb.de/kontakt/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://xn--werksviertelbru-elb.de/braukurse/",
+      "https://xn--werksviertelbru-elb.de/kontakt/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Das Buchungstool (Booknetic, WordPress-Plugin) öffnet per Button als Popup mit Schritten für Datum, Angaben und Bestätigung; ob dort online bezahlt wird und welche Termine offen sind, war im Seitencode nicht lesbar.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://xn--werksviertelbru-elb.de/braukurse/",
+      "https://xn--werksviertelbru-elb.de/kontakt/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://xn--werksviertelbru-elb.de/braukurse/"
+        ],
+        "kapazitaet": [
+          "https://xn--werksviertelbru-elb.de/braukurse/"
+        ],
+        "anbieter": [
+          "https://xn--werksviertelbru-elb.de/braukurse/",
+          "https://xn--werksviertelbru-elb.de/kontakt/"
+        ],
+        "ansprechperson": [
+          "https://xn--werksviertelbru-elb.de/kontakt/"
+        ]
+      }
+    }
+  }
+}

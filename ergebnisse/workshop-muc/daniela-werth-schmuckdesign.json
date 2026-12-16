@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "Daniela Werth Schmuckdesign",
+    "ort": "Grafing (Lkr. Ebersberg)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://danielawerth.de",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 230,
+    "halle": "Goldschmiede in Grafing (Lkr. Ebersberg)",
+    "kapazitaet": 5,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Daniela Werth",
+      "rolle": null,
+      "kontakt": "schmuckdesign@danielawerth.de, 08092 851521"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Workshop-Buttons „Allgemeinen Workshop buchen“ und „2-Personen Workshop buchen“ öffnen ein Anfrageformular („Danke für Ihre Anfrage“), Termine nach Vereinbarung, Kursbeitrag 230 € zuzüglich Material für bis zu fünf Teilnehmende.",
+    "quellen": [
+      "https://danielawerth.de/",
+      "https://danielawerth.de/workshops/",
+      "https://danielawerth.de/impressum/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://danielawerth.de/",
+      "https://danielawerth.de/workshops/",
+      "https://danielawerth.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Keine konkreten Termine genannt (Frühjahr und Herbst nach Vereinbarung); Zahlungsweg nicht genannt. Der 2-Personen-Ringworkshop kostet 660 €.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://danielawerth.de/",
+      "https://danielawerth.de/workshops/",
+      "https://danielawerth.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://danielawerth.de/",
+          "https://danielawerth.de/workshops/",
+          "https://danielawerth.de/impressum/"
+        ],
+        "vorverkauf": [
+          "https://danielawerth.de/workshops/"
+        ],
+        "kapazitaet": [
+          "https://danielawerth.de/impressum/"
+        ],
+        "ticketpreis_eur": []
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Workshop-Seite öffnen die Buchen-Buttons ein Anfrageformular. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Daniela Werth\n- Einstieg: Auf eurer Workshop-Seite öffnen die Buchen-Buttons ein Anfrageformular.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Daniela Werth Schmuckdesign\nPienzenauer Strasse 12\n85567 Grafing",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Daniela Werth Schmuckdesign,\n\nAuf eurer Workshop-Seite öffnen die Buchen-Buttons ein Anfrageformular.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://danielawerth.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "Atelier WollLiebe",
+    "ort": "Wolfratshausen",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.atelier-wollliebe.de/workshops",
+    "vorverkauf": "unbekannt",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Wolfratshausen (Berggasse 2)",
+    "kapazitaet": null,
+    "instagram": "wollliebe",
+    "ansprechperson": {
+      "name": "Ilse Krestel",
+      "rolle": null,
+      "kontakt": "info@atelier-Wollliebe.de, 08171 258102"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Workshop-Seite von Atelier WollLiebe zeigt im abgerufenen Quelltext nur Menü und Fußzeile, ohne Angebotstext, Termine oder Anmeldeweg; die Kontaktseite verweist auf ein Kontaktformular.",
+    "quellen": [
+      "https://www.atelier-wollliebe.de/workshops",
+      "https://www.atelier-wollliebe.de/",
+      "https://www.atelier-wollliebe.de/kontakt-wollliebe",
+      "https://www.atelier-wollliebe.de/impressum",
+      "https://www.atelier-wollliebe.de/neuigkeiten"
+    ],
+    "sicherheit": "niedrig"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.atelier-wollliebe.de/",
+      "https://www.atelier-wollliebe.de/kontakt-wollliebe",
+      "https://www.atelier-wollliebe.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Workshop-Seite lädt per JavaScript und war ohne Inhalt lesbar; ob und wie Workshops angeboten werden, ist unbelegt. Auf der Startseite steht nur der Wollladen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.atelier-wollliebe.de/workshops",
+      "https://www.atelier-wollliebe.de/",
+      "https://www.atelier-wollliebe.de/kontakt-wollliebe",
+      "https://www.atelier-wollliebe.de/impressum",
+      "https://www.atelier-wollliebe.de/neuigkeiten"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://www.atelier-wollliebe.de/workshops",
+      "https://www.atelier-wollliebe.de/neuigkeiten"
+    ],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "instagram": [
+          "https://www.atelier-wollliebe.de/",
+          "https://www.atelier-wollliebe.de/kontakt-wollliebe",
+          "https://www.atelier-wollliebe.de/impressum"
+        ],
+        "ansprechperson": [
+          "https://www.atelier-wollliebe.de/",
+          "https://www.atelier-wollliebe.de/kontakt-wollliebe",
+          "https://www.atelier-wollliebe.de/impressum"
+        ]
+      }
+    }
+  }
+}

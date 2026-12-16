@@ -1,0 +1,68 @@
+{
+  "verein": {
+    "name": "Atelier Cepissakova",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.atelier-maria-cepissakova.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Jimdo)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 330,
+    "halle": "Atelier im Münchner Westend (Gollierstr. 33)",
+    "kapazitaet": 10,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Maria Cepissakova",
+      "rolle": null,
+      "kontakt": null
+    },
+    "naechstes_heimspiel": "Töpferkurs Keramik-Workshop, Sa 30.01.2027, 11 bis 17 Uhr (Glasurtermin ca. 10 Tage später)",
+    "beobachtung": "Der Töpferkurs ist laut Website im eigenen Shop mit „In den Warenkorb“ je Termin buchbar (330 € zuzüglich Material- und Brennkosten, höchstens 10 Personen, Termine von 30.01.2027 bis 09.10.2027).",
+    "quellen": [
+      "https://www.atelier-maria-cepissakova.de/",
+      "https://www.atelier-maria-cepissakova.de/toepferkurs-in-muenchen-westend/",
+      "https://shop.maria-cepissakova.de/workshop"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.atelier-maria-cepissakova.de/toepferkurs-in-muenchen-westend/",
+      "https://shop.maria-cepissakova.de/workshop"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.atelier-maria-cepissakova.de/"
+    ],
+    "notiz": "Warenkorb mit Terminen und Preis auf dem Jimdo-Shop gelesen, der Bezahlschritt selbst wurde nicht geöffnet. Impressum-Seite war 404, daher keine Kontaktadresse. Ein zweiter Preis (370 € inklusive 40 € Materialpauschale) steht auf demselben Shop.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.atelier-maria-cepissakova.de/",
+      "https://www.atelier-maria-cepissakova.de/toepferkurs-in-muenchen-westend/",
+      "https://shop.maria-cepissakova.de/workshop"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.atelier-maria-cepissakova.de/toepferkurs-in-muenchen-westend/",
+          "https://shop.maria-cepissakova.de/workshop"
+        ],
+        "kapazitaet": [
+          "https://www.atelier-maria-cepissakova.de/toepferkurs-in-muenchen-westend/",
+          "https://shop.maria-cepissakova.de/workshop"
+        ],
+        "anbieter": []
+      }
+    }
+  }
+}

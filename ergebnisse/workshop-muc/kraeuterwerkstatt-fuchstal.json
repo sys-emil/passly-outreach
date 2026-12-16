@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "Kräuterwerkstatt Fuchstal",
+    "ort": "Fuchstal",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.kraeuterwerkstatt-fuchstal.de/",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 30,
+    "halle": "Kräuterwerkstatt, Sägmühlweg 7, Fuchstal (Landkreis Landsberg)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Roswitha Storhas",
+      "rolle": "Inhaberin laut Impressum",
+      "kontakt": "info@kraeuterwerkstatt-fuchstal.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Seite nennt Kurse (Kräuterführungen 30 EUR, Salben und Tinkturen 40 EUR) und Termine 2026, aber keinen Anmeldeweg; nur für individuelle Kurse für Gruppen steht \"per E-Mail oder Telefon\".",
+    "quellen": [
+      "https://www.kraeuterwerkstatt-fuchstal.de/unsere-kurse",
+      "https://www.kraeuterwerkstatt-fuchstal.de/aktuelles-/-termine",
+      "https://www.kraeuterwerkstatt-fuchstal.de/kontakt",
+      "https://www.kraeuterwerkstatt-fuchstal.de/impressum"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://www.kraeuterwerkstatt-fuchstal.de/unsere-kurse",
+      "https://www.kraeuterwerkstatt-fuchstal.de/aktuelles-/-termine",
+      "https://www.kraeuterwerkstatt-fuchstal.de/kontakt",
+      "https://www.kraeuterwerkstatt-fuchstal.de/impressum"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Jüngster Kurstermin 21.11.2026 liegt vor dem heutigen Tag, kein Termin danach; 2026 nur wenige Termine. Ort liegt nicht in München. Die Seite zeigt Platzhalter-Kontaktdaten (555-555-5555).",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.kraeuterwerkstatt-fuchstal.de/unsere-kurse",
+      "https://www.kraeuterwerkstatt-fuchstal.de/aktuelles-/-termine",
+      "https://www.kraeuterwerkstatt-fuchstal.de/kontakt",
+      "https://www.kraeuterwerkstatt-fuchstal.de/impressum"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.kraeuterwerkstatt-fuchstal.de/unsere-kurse"
+        ],
+        "ansprechperson": [
+          "https://www.kraeuterwerkstatt-fuchstal.de/unsere-kurse",
+          "https://www.kraeuterwerkstatt-fuchstal.de/aktuelles-/-termine",
+          "https://www.kraeuterwerkstatt-fuchstal.de/kontakt",
+          "https://www.kraeuterwerkstatt-fuchstal.de/impressum"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Website stehen Kräuterkurse mit Preisen, einen Anmeldeweg habe ich dort nicht gefunden. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Roswitha Storhas (Inhaberin laut Impressum)\n- Einstieg: Auf eurer Website stehen Kräuterkurse mit Preisen, einen Anmeldeweg habe ich dort nicht gefunden.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Kräuterwerkstatt Fuchstal\nSägmühlweg 7\n86925 Fuchstal",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Kräuterwerkstatt Fuchstal,\n\nAuf eurer Website stehen Kräuterkurse mit Preisen, einen Anmeldeweg habe ich dort nicht gefunden.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.kraeuterwerkstatt-fuchstal.de/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

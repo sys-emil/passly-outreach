@@ -1,0 +1,99 @@
+{
+  "verein": {
+    "name": "Koch dich glücklich",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.kochdichgluecklich.de",
+    "vorverkauf": "anbieter",
+    "anbieter": "Regiondo",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Kochschule Koch Dich glücklich, Ickstattstraße 11a, München",
+    "kapazitaet": null,
+    "instagram": "koch_dich_gluecklich_",
+    "ansprechperson": {
+      "name": null,
+      "rolle": null,
+      "kontakt": "info@kochdichgluecklich.de, 089 20900237"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Kochkurs-Seite heißt es „Einfach Kurs und Termin aussuchen und direkt online buchen“; die Kursseiten binden das Regiondo-Buchungswidget ein, Gutscheine laufen über Copecart-Checkout-Links.",
+    "quellen": [
+      "https://www.kochdichgluecklich.de/",
+      "https://www.kochdichgluecklich.de/kochkurse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/asiatische-kochkurse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-vegetarische-genuesse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/japanische-kochkurse/japanisch.html",
+      "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-spezialitaeten.html",
+      "https://www.kochdichgluecklich.de/naechste-termine.html"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.kochdichgluecklich.de/",
+      "https://www.kochdichgluecklich.de/kochkurse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/asiatische-kochkurse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-vegetarische-genuesse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/japanische-kochkurse/japanisch.html",
+      "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-spezialitaeten.html",
+      "https://www.kochdichgluecklich.de/naechste-termine.html"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Terminliste und Preise laden per JavaScript und waren nicht lesbar, daher kein nächster Termin und kein Preis. Regiondo aus dem eingebundenen Widget-Script (widgets.regiondo.net) erschlossen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.kochdichgluecklich.de/",
+      "https://www.kochdichgluecklich.de/kochkurse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/asiatische-kochkurse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-vegetarische-genuesse.html",
+      "https://www.kochdichgluecklich.de/kochkurse/japanische-kochkurse/japanisch.html",
+      "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-spezialitaeten.html",
+      "https://www.kochdichgluecklich.de/naechste-termine.html"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "instagram": [
+          "https://www.kochdichgluecklich.de/",
+          "https://www.kochdichgluecklich.de/kochkurse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/asiatische-kochkurse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-vegetarische-genuesse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/japanische-kochkurse/japanisch.html",
+          "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-spezialitaeten.html",
+          "https://www.kochdichgluecklich.de/naechste-termine.html"
+        ],
+        "ansprechperson": [
+          "https://www.kochdichgluecklich.de/",
+          "https://www.kochdichgluecklich.de/kochkurse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/asiatische-kochkurse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-vegetarische-genuesse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/japanische-kochkurse/japanisch.html",
+          "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-spezialitaeten.html",
+          "https://www.kochdichgluecklich.de/naechste-termine.html"
+        ],
+        "anbieter": [
+          "https://www.kochdichgluecklich.de/kochkurse/asiatische-kochkurse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-vegetarische-genuesse.html",
+          "https://www.kochdichgluecklich.de/kochkurse/japanische-kochkurse/japanisch.html",
+          "https://www.kochdichgluecklich.de/kochkurse/indische-kochkurse/indiens-spezialitaeten.html",
+          "https://www.kochdichgluecklich.de/naechste-termine.html"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Koch dich glücklich\nIckstattstraße 11a\n80469 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Koch dich glücklich,\n\nIhr vergebt eure Workshop-Plätze schon online über Regiondo. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.kochdichgluecklich.de. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

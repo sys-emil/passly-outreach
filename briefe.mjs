@@ -60,6 +60,8 @@ async function anschrift(name, website) {
   for (const s of seiten.filter(Boolean)) {
     const z = zeilen(s.html);
     for (let i = 1; i < z.length; i++) {
+      // Versicherer, Agentur oder Fotonachweis im Impressum ist nicht die Anschrift des Anbieters (2026-12-16: AIG Frankfurt, Einrichter München).
+      if (z.slice(Math.max(0, i - 4), i).some((x) => /versicher|webdesign|programmierung|fotos?\b|bildnachweis|hosting/i.test(x))) continue;
       // Straße und PLZ in einer Zeile („Hauptstr. 5, 12345 Ort“) oder in zwei Zeilen.
       const eins = z[i].match(/^(.{3,60}?\d{1,4}\s?[a-z]?),\s*(?:(?:D|A|AT)-?\s?)?(\d{4,5})\s+(.{2,50})$/);
       if (eins && STRASSE.test(eins[1])) return { text: `${name}\n${eins[1]}\n${eins[2]} ${eins[3]}`, quelle: s.url };
@@ -92,27 +94,32 @@ function brieftext(r, w, anschriftQuelle) {
   const club = r.verein.sport === 'Club';
   // Hochschul-Veranstalter (seit 2026-12-13): Fachschaft, AStA, Hochschulgruppe; oft auch kostenlose Events mit Anmeldung.
   const hs = r.verein.sport === 'Hochschule';
+  // Workshop-Anbieter (seit 2026-12-15): Ateliers, Werkstätten, Läden; freie Plätze statt Eintritt.
+  const ws = r.verein.sport === 'Workshop';
   const quelle = anschriftQuelle ?? e.website ?? 'eurer Website';
-  const termin = kultur ? 'eure nächste Vorstellung' : club ? 'eure nächste Clubnacht' : hs ? 'euer nächstes Event' : 'euer nächstes Heimspiel';
-  const seite = kultur || hs ? 'getpassly.de' : club ? 'getpassly.de/clubs' : 'getpassly.de/sportvereine';
+  const termin = kultur ? 'eure nächste Vorstellung' : club ? 'eure nächste Clubnacht' : hs ? 'euer nächstes Event' : ws ? 'euren nächsten Workshop' : 'euer nächstes Heimspiel';
+  const seite = kultur || hs || ws ? 'getpassly.de' : club ? 'getpassly.de/clubs' : 'getpassly.de/sportvereine';
   const kasse = r.verein.land === 'AT' ? 'Abendkassa' : 'Abendkasse';
-  const passly = `Passly ist eine Ticketplattform für Vereine und Veranstalter. Gäste kaufen vorab per Karte oder Apple Pay, an der Tür scannt euer Team einen wechselnden QR-Code mit dem Handy, und ${kultur || hs ? `die ${kasse} läuft` : `${kasse} und Dauerkarten laufen`} im selben System.`;
+  const passly = ws ? 'Passly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste.' + (w ? '' : ' Überweisungen müsst ihr dafür nicht mehr abgleichen.')
+    : `Passly ist eine Ticketplattform für Vereine und Veranstalter. Gäste kaufen vorab per Karte oder Apple Pay, an der Tür scannt euer Team einen wechselnden QR-Code mit dem Handy, und ${kultur || hs ? `die ${kasse} läuft` : `${kasse} und Dauerkarten laufen`} im selben System.`;
   let betreff, absatz1, angebot;
   if (w) {
-    const an = (e.anbieter ?? 'einen Ticketanbieter').replace(/\s*\(.*$/, '').replace(/^eigener? /i, 'euren eigenen ');
-    betreff = `Ticketing für ${kultur ? 'eure Vorstellungen' : hs ? 'eure Events' : 'eure Heimspiele'}: ein Vorschlag`;
-    absatz1 = `ihr verkauft eure Tickets schon online über ${an}. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?`;
-    angebot = `Mein Vorschlag: Ihr probiert Passly bei ${hs ? 'einem einzelnen Event aus, etwa eurer nächsten Party' : 'einem einzelnen Spiel aus, etwa einem Derby oder einem Sonderspiel'}, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt.`;
+    const an = (e.anbieter ?? 'einen Ticketanbieter').replace(/\s*\(.*$/, '').replace(/^eigener? /i, 'euren eigenen ').replace(/^eigenes /i, 'euer eigenes ');
+    betreff = `Ticketing für ${kultur ? 'eure Vorstellungen' : hs ? 'eure Events' : ws ? 'eure Workshops' : 'eure Heimspiele'}: ein Vorschlag`;
+    absatz1 = `ihr ${ws ? 'vergebt eure Workshop-Plätze' : 'verkauft eure Tickets'} schon online über ${an}. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?`;
+    angebot = `Mein Vorschlag: Ihr probiert Passly bei ${hs ? 'einem einzelnen Event aus, etwa eurer nächsten Party' : ws ? 'einem einzelnen Termin aus' : 'einem einzelnen Spiel aus, etwa einem Derby oder einem Sonderspiel'}, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt.`;
   } else {
     // Ohne Entwurf: ein belegtes Zitat aus der Beobachtung, wenn der Verkaufsweg belegt ist.
     const zitat = (e.beobachtung ?? '').match(/„([^“]{20,200})“/)?.[1];
     const belegt = !(r.meta?.pruefung?.fakten?.vorverkauf?.length === 0);
     const a = aufhaenger(r.entwurf) ?? (zitat && belegt ? `Auf eurer Website steht: „${zitat.replace(/\s+/g, ' ').trim()}“.` : null);
-    betreff = kultur ? 'Kartenverkauf für eure Vorstellungen' : club ? 'Tickets für eure Clubnächte' : hs ? 'Tickets und Anmeldungen für eure Events' : 'Ticketverkauf für eure Heimspiele';
-    absatz1 = a ?? 'Auf eurer Website habe ich keinen Online-Kartenverkauf gefunden.';
+    betreff = kultur ? 'Kartenverkauf für eure Vorstellungen' : club ? 'Tickets für eure Clubnächte' : hs ? 'Tickets und Anmeldungen für eure Events' : ws ? 'Anmeldung und Bezahlung für eure Workshops' : 'Ticketverkauf für eure Heimspiele';
+    absatz1 = a ?? (ws ? 'auf eurer Website habe ich gesehen, dass ihr Workshops gebt, aber keine Online-Buchung gefunden.' : 'Auf eurer Website habe ich keinen Online-Kartenverkauf gefunden.');
     angebot = `Mein Vorschlag: Wir richten ${termin} gemeinsam ein, als Testlauf ohne Verpflichtung.`;
   }
-  const kosten = 'Für euch ist das kostenlos: Die Servicegebühr zahlt der Gast mit dem Ticket, der Ticketpreis kommt vollständig bei euch an.';
+  // Korrigiert 2026-12-15: Seit den Direct Charges (2026-12-02) zieht Stripe dem Veranstalter seine Zahlungsgebühr
+  // ab; „kostenlos, der Ticketpreis kommt vollständig an“ stimmt seitdem nicht mehr (fakten.md).
+  const kosten = 'Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.';
   const platz = kultur ? ' Passly eignet sich für Vorstellungen mit freier Platzwahl.' : hs ? ' Kostenlose Anmeldungen, etwa für Workshops oder Networking-Abende, sind bei Passly gebührenfrei.' : '';
   return [
     ABS,

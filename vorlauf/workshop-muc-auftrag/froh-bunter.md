@@ -1,0 +1,78 @@
+# Auftrag: Froh & Bunter (Workshops München)
+
+Regeln: anleitung/recherche.md. Datei schreiben nach ergebnisse/workshop-muc/froh-bunter.json.
+Höchstens vier WebFetch-Abrufe, keine Websuche nach der Website (außer die Homepage fehlt unten). Nur mit WebFetch gelesene
+Seiten in ergebnis.quellen und meta.quellen_belegt (gleiche Liste); meta.schritte = deine Abrufe.
+Vorausgefüllte Felder stammen aus dem Vorlauf: behalten, wenn du sie bestätigst, sonst
+korrigieren; „TODO" ersetzen. vorverkauf ist der Vorschlag des Vorlaufs, prüfe ihn.
+
+## Startpunkte
+- Homepage: https://froh-und-bunter.de
+- Hinweis: Afterwork-Workshops mit festen Terminen, z. B. 16.12.2026 (ausverkauft), 7.1.2027, 14.1.2027; je 60 € inkl. MwSt., Reservierung über die Seite.
+- Ticketlink (Fundlauf): keiner
+- Schon gelesen: https://froh-und-bunter.de/, https://froh-und-bunter.de/afterwork-painting-workshop-muenchen/, https://froh-und-bunter.de/strukturpaste-workshop-in-muenchen/, https://froh-und-bunter.de/produkt/19-03-2027-private-event-passwortgeschuetzt/, https://froh-und-bunter.de/produkt/gutschein-afterwork-workshop/
+- Fundlauf-Seite des Teams: https://froh-und-bunter.de/afterwork-painting-workshop-muenchen/
+- Kontakte laut Fundlauf: keine
+- E-Mails auf der Vereinsseite: info@froh-und-bunter.de
+- Instagram auf der Vereinsseite: frohundbunter
+- Preise gefunden: keine
+
+- Shop-Technik auf der Seite (nur Hinweis, verkauft vielleicht nur Ware): WooCommerce
+
+## Funde (Fundstelle, Seite)
+- von_hand: „WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 0 Reservieren &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP“ (https://froh-und-bunter.de/)
+
+## Auszüge der schon gelesenen Seiten (zählen als gelesen)
+### https://froh-und-bunter.de/
+Keramik bemalen in München | froh und bunter - seit 20 Jahren tagsüber Keramik bemalen abends an kreativen Workshops teilnehmen &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Termin 0 KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 0 Reservieren &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram ✕ &#10005; Login Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? 0 0 0,00 € Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 01 02 03 Deine kreative Auszeit 01 02 03 Entdecke neue Techniken 01 02 03 Deine Ideen. Deine Kunst Gestalte einzi […] bitte zuhause lassen. Preise & Mindestumsatz Farben, Glasur und Brennen sind im Preis eurer Keramik enthalten. Mindestumsatz: 20,-€ pro Person (auch für Begleitpersonen). Ab 7 Personen: 25,-€ pro Person. Getränke & Essen Speisen und mitgebrachte Getränke sind nicht erlaubt. Getränke gibt’s vor Ort. Pflege & Gebrauch Deine Keramik ist spülmaschinenfest, aber  […] ls du weiter weg wohnst und deine Keramik nicht abholen kannst, schicken wir sie dir gerne nach Hause. Versand: Deutschland 10,00 € · EU 25,00 €. Sammelversand: Je nach Größe verpacken wir mehrere Stücke in einem Paket. Bitte habe Verständnis, dass wir keine Haftung für Schäden auf dem Postweg übernehmen können. […] , Pinseln und allem, was du zum Bemalen brauchst. Zum Aussuchen und Abholen kannst du während unserer Öffnungszeiten einfach ohne Termin vorbeikommen, am besten vormittags. Die Kaution für die Malbox bekommst du bei der Rückgabe zurück. Du bezahlst nur die ausgewählte Keramik. Anlass oder Auszeit hier bist du richtig! Abschalten Gönn dir eine kreative Pause. In ruhiger Atmosphäre kannst du eintauchen und ei […] einer Idee ein echtes Glanzstück. Deine Keramik ist in der Regel nach ein bis zwei Wochen abholbereit. Den voraussichtlichen Abholtermin nennen wir dir bei deinem Besuch im Studio. Afterwork Painting Workshop München - Malen auf Leinwand - Wine & Paint entdecken Strukturpaste entdecken AUSVERKAUFT 16.12.2026 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 17.12.2026 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 7.1.2027 Wine &#038; Paint (auf Leinwand) 6
+
+### https://froh-und-bunter.de/afterwork-painting-workshop-muenchen/
+Afterwork Painting Workshop München - froh und bunter tagsüber Keramik bemalen abends an kreativen Workshops teilnehmen &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Termin 0 KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 0 Reservieren &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram ✕ &#10005; Login Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? 0 0 0,00 € Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Afterwork Painting Workshop München Home Afterwork Painting Workshop München AUSVERKAUFT 16.12.2026 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 17.12.2026 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 7.1.2027 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 14.1.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 21.1.2027 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 28.1.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 4.2.2027 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 11.2.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 18.2.2027 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 25.2.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 4.3.2027 Wine &#038; Paint (auf Leinwand) 60,00 € inkl. 19 % MwSt. 19.03.2027 Private Event (Passwortgeschützt) Bitte dieses Feld leer lassen Newsletter Wir senden keinen Spam! Datenschutzerklärung . Prüfe deinen Poste […] Geschäftsbedingungen | Widerrufsbelehrung | Cookie Einstellungen FAQ Kontakt +49 (0) 89 38989256 info@froh-und-bunter.de &#10005; Anmelden Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? &#10005; Warenkorb Weiter zur Kasse Warenkorb anzeigen &#10005; Keramik Bemalen oder Afterwork Workshop Einwilligung verwalten Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies […] r der Zugang ist unbedingt erforderlich für den rechtmäßigen Zweck, die Nutzung eines bestimmten Dienstes zu ermöglichen, der vom Teilnehmer oder Nutzer ausdrücklich gewünscht wird, oder für den alleinigen Zweck, die Übe
+
+### https://froh-und-bunter.de/strukturpaste-workshop-in-muenchen/
+Strukturpaste-Workshop in München - froh und bunter tagsüber Keramik bemalen abends an kreativen Workshops teilnehmen &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Termin 0 KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 0 Reservieren &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram ✕ &#10005; Login Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? 0 0 0,00 € Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Strukturpaste-Workshop in München Home Strukturpaste-Workshop in München AFTERWORK AM VIKTUALIENMARKT Mit Spachte […] andertreffen. Der Künstler zeigt dir die Technik und begleitet dich bei deinem eigenen Motiv. Du brauchst keine Vorkenntnisse. 60 € pro Person · 2 Stunden · ab 16 Jahren Ein alkoholfreies Getränk ist inklusive. Termine ansehen Termine & Tickets 17.12.2026 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 14.1.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 28.1.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 11.2.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. 25.2.2027 Strukturpaste (auf Leinwand / inkl. Getränk) 60,00 € inkl. 19 % MwSt. Die aktuelle Verfügbarkeit siehst du auf der jeweiligen Ticketseite. Nach der Buchung bekommst du eine Bestätigung per E-Mail. Wo wir malen froh + bunter · Sebastiansplatz 11 · 80331 München Alle Afterwork-Workshops ansehen Bitte dieses Feld leer l […] Geschäftsbedingungen | Widerrufsbelehrung | Cookie Einstellungen FAQ Kontakt +49 (0) 89 38989256 info@froh-und-bunter.de &#10005; Anmelden Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? &#10005; Warenkorb Weiter zur Kasse Warenkorb anzeigen &#10005; Keramik Bemalen oder Afterwork Workshop Einwilligung verwalten Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies […] r der Zugang ist unbedingt erforderlich für den rechtmäßigen Zweck, die Nutzung eines bestimmten Dienstes zu ermöglichen, der vom Teilnehmer oder Nutzer ausdrücklich gewünscht wird, oder für den alleinigen Zweck, die Übertragung einer Nachricht über ein ele
+
+### https://froh-und-bunter.de/produkt/19-03-2027-private-event-passwortgeschuetzt/
+19.03.2027 Private Event (Passwortgeschützt) - froh und bunter tagsüber Keramik bemalen abends an kreativen Workshops teilnehmen &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Termin 0 KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 0 Reservieren &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram ✕ &#10005; Login Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? 0 0 0,00 € Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Kunst-Shop Home AFTERWORK WORKSHOPS 19.03.2027 Private Event (Passwortgeschützt) 19.03.2027 Private Event (Passwortgeschützt) Zur passwortgeschützten Buchung Malevent unter Leitung eines Künstlers. Die Buchung für diesen Termin ist passwortgeschützt. Zur passwortgeschützten Buchung Bitte dieses Feld leer lassen Newsletter Wir senden keinen Spam! Datenschutzerklärung . Prüfe deinen Posteingang oder Spam-Ordner, um dein Abonnement zu bestätige […] Geschäftsbedingungen | Widerrufsbelehrung | Cookie Einstellungen FAQ Kontakt +49 (0) 89 38989256 info@froh-und-bunter.de &#10005; Anmelden Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? &#10005; Warenkorb Weiter zur Kasse Warenkorb anzeigen &#10005; Keramik Bemalen oder Afterwork Workshop Einwilligung verwalten Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies […] r der Zugang ist unbedingt erforderlich für den rechtmäßigen Zweck, die Nutzung eines bestimmten Dienstes zu ermöglichen, der vom Teilnehmer oder Nutzer ausdrücklich gewünscht wird, oder für den alleinigen Zweck, die Übertragung einer Nachricht über ein elektronisches Kommunikationsnetz durchzuführe […] lungen speichern Einstellungen ansehen {title} {title} {title} Einwilligung verwalten Keramik bemalen oder Afterwork Workshop × × Termin wählen Keramik bemalen Afterwork Workshop
+
+### https://froh-und-bunter.de/produkt/gutschein-afterwork-workshop/
+Gutschein für Afterwork Workshop (Einzweck) - froh und bunter tagsüber Keramik bemalen abends an kreativen Workshops teilnehmen &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Termin 0 KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram 0 Reservieren &#10005; KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram ✕ &#10005; Login Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? 0 0 0,00 € Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Up to 20% off patio Shop now Up to 60% off summer footwear See more KERAMIK BEMALEN AFTERWORK WORKSHOPS GUTSCHEINE KUNST-SHOP ÜBER UNS GALERIE KONTAKT Instagram Kunst-Shop Home Gutscheine Gutschein für Afterwork Workshop (Einzweck) Gutschein für Afterwork Workshop (Einzweck) froh und bunter Herzlichen Glückwunsch! Du hast eine Geschenkkarte erhalten Hallo, Herzlichen Glückwunsch! Du hast eine Geschenkkarte erhalten von Gutschein Code: XXXX-XXXX-XXXX-XXXX Betrag: 0,00 € Um diesen Geschenkgutschein einzulösen, kannst du den Geschenkgutscheincode während des Bestellvorgangs in das dafür vorgesehene Feld eingeben . froh-und-bunter.de Template wählen Allgemeines Geburtstag Weihnachten Wie willst du es senden? E-Mail an den Empfänger Lassen Sie mich drucken Menge Minimum: 20,00 € Empfänger E-Mail Name des Empfängers Nachricht Menge für Gutschein für Afterwork Workshop (Einzweck) In den Warenkorb Gutschein für Afterwork Workshop (Einzweck) Gutschein für Afterwork Workshop (Online einlösbar) Verschenke kreative Zeit nach Feierabend! Dieser Einzweck-Gutschein ist ausschließlich für unsere Afterwork Workshops gültig und kann nur online auf unserer Website eingelöst werden. Ideal für alle, die abends entspannen und kre […] Geschäftsbedingungen | Widerrufsbelehrung | Cookie Einstellungen FAQ Kontakt +49 (0) 89 38989256 info@froh-und-bunter.de &#10005; Anmelden Benutzername oder E-Mail-Adresse * Passwort * Angemeldet bleiben Anmelden Passwort vergessen? &#10005; Warenkorb Weiter zur Kasse Warenkorb anzeigen &#10005; Keramik Bemalen oder Afterwork Workshop Einwilligung verwalten Um dir ein optimales Erlebnis zu bieten, verwenden wir Technologien wie Cookies […] r der Zugang ist unbedingt erforderlich für den rechtmäßigen Zweck, die Nutzung eines bestimmten Dienstes zu ermöglichen, der vom Teilnehmer oder Nutzer ausdrücklich gewünscht wird, oder für de
+
+## Ergebnis (vorausgefüllt)
+```json
+{
+  "verein": {
+    "name": "Froh & Bunter",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://froh-und-bunter.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": null,
+    "kapazitaet": null,
+    "instagram": "frohundbunter",
+    "ansprechperson": null,
+    "naechstes_heimspiel": null,
+    "beobachtung": "TODO",
+    "quellen": [],
+    "sicherheit": "TODO"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-opus-5-5 (Claude Code Sitzung, mit Vorlauf)",
+    "schritte": 0,
+    "quellen_belegt": [],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "TODO",
+    "kosten_usd": 0
+  }
+}
+```

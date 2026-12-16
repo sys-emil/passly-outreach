@@ -1,0 +1,69 @@
+{
+  "verein": {
+    "name": "Perlerie",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://perlerie.net/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 15,
+    "halle": "Perlerie, Volkartstraße 17, 80634 München",
+    "kapazitaet": null,
+    "instagram": "perlerie",
+    "ansprechperson": {
+      "name": "Ulrike von Stein",
+      "rolle": "Inhaberin",
+      "kontakt": "post@perlerie.net, 089 168 91 55"
+    },
+    "naechstes_heimspiel": "Bastelabend, Do 17.12.2026, 19 Uhr",
+    "beobachtung": "Anmeldung zu den Bastelabenden (15 € pro Person plus Material) laut Website per E-Mail oder Telefon, eine Vorauszahlung von 10 € pro Person geht per PayPal oder Überweisung.",
+    "quellen": [
+      "https://perlerie.net/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://perlerie.net/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Kindergeburtstage und Gruppenabende (5 bis 10 Personen) laufen ebenfalls per Mail oder Telefon mit 50 € Vorauszahlung. Kapazität der Bastelabende nicht genannt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://perlerie.net/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://perlerie.net/"
+        ],
+        "instagram": [
+          "https://perlerie.net/"
+        ],
+        "ansprechperson": [
+          "https://perlerie.net/"
+        ],
+        "vorverkauf": [
+          "https://perlerie.net/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, zu euren Bastelabenden melden sich Gäste per E-Mail oder Telefon an und zahlen 10 € pro Person per PayPal oder Überweisung voraus. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Ulrike von Stein (Inhaberin)\n- Einstieg: Zu euren Bastelabenden melden sich Gäste per E-Mail oder Telefon an und zahlen 10 € pro Person per PayPal oder Überweisung voraus.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Perlerie\nVolkartstraße 17\n80634 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Perlerie,\n\nZu euren Bastelabenden melden sich Gäste per E-Mail oder Telefon an und zahlen 10 € pro Person per PayPal oder Überweisung voraus.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt aus dem Branchenbuch von muenchen.de. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

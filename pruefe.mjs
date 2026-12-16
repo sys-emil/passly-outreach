@@ -222,7 +222,9 @@ function faktenVon(e) {
       add('vorverkauf', [/abendkasse|tageskasse|an der kasse|vor ort erh[äa]ltlich/i]);
       break;
     case 'manuell':
-      add('vorverkauf', [/(karten|tickets?)[^.]{0,80}(per|via|unter|an)\s+(e-?mail|mail|telefon)|reservier|vorbestell|bestellung/i]);
+      add('vorverkauf', [/(karten|tickets?)[^.]{0,80}(per|via|unter|an)\s+(e-?mail|mail|telefon)|reservier|vorbestell|bestellung/i,
+        // Workshops (seit 2026-12-15): „Anmeldung per Mail“, „Termine nach Absprache“.
+        /anmeld|kontaktformular|telefonisch|(?:per|via) (?:e-?mail|whatsapp)|(?:termine?|kurse?) (?:nach|auf) (?:absprache|vereinbarung|anfrage)/i]);
       break;
     case 'eintritt_frei':
       add('vorverkauf', [/eintritt\s+(ist\s+)?frei|freier eintritt|kostenlos/i]);

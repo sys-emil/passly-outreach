@@ -36,3 +36,22 @@ Statt eines Vereins steht im Auftrag ein Veranstalter an einer Hochschule: Studi
 - `ansprechperson`: das Amt, das Events macht (Kulturreferat, Veranstaltungsreferat, Vorstand der Gruppe), mit der öffentlich angegebenen Funktionsadresse. Keine privaten Adressen einzelner Studierender eintragen.
 - `instagram` ist hier oft der wichtigste Kanal; viele Gruppen kündigen Events nur dort an. Den Handle nur übernehmen, wenn die Website ihn verlinkt.
 - Lehrveranstaltungen, Vorlesungsreihen und Sprechstunden sind keine Events im Sinne des Auftrags.
+
+## Workshop-Anbieter (Liga mit Sport „Workshop“)
+
+Statt eines Vereins steht im Auftrag ein Atelier, eine Werkstatt, ein Laden oder eine Einzelperson, die Workshops mit festem Termin gibt (Keramik, Floristik, Druck, Kochen …). Frage: Wie bekommt ein Gast heute einen Platz, und wie bezahlt er? Die Felder des Schemas bleiben, sie bedeuten hier:
+
+- `naechstes_heimspiel` = nächster Workshop mit Datum und Titel. Kein Termin in der Zukunft zu finden: `null`, und in der `notiz` sagen, wie alt der jüngste Termin ist.
+- `halle` = Ort des Workshops (Atelier mit Stadtteil), `kapazitaet` = Plätze je Termin, nur wenn eine Seite sie nennt.
+- `ticketpreis_eur` = Preis eines typischen Einzelworkshops pro Person.
+- `vorverkauf`, mit diesen Zuordnungen:
+  - Anmeldung per Mail, Telefon, Kontaktformular, Google Forms, WhatsApp, Instagram oder persönlich im Laden = `manuell`, auch wenn danach eine Rechnung oder Überweisung folgt. Das ist der häufigste und beste Fall.
+  - Platz lässt sich online **buchen und bezahlen** = `anbieter`. Anbieter nennen: eigener Shop (WooCommerce, Shopify, Wix, Squarespace) als „eigener Shop (Shopify)“, Buchungstools (Eversports, Bookeo, SimplyBook, Regiondo, Yolawo …), Marktplätze (konfetti, ConceptHub, Miomente, rausgegangen, Eventbrite …) mit Namen.
+  - Verkauf nur über einen Marktplatz, auf der eigenen Seite nichts = `anbieter` mit dem Marktplatz, und das in der `beobachtung` sagen.
+  - Ein Teil online, ein Teil per Mail = `anbieter`, und die Teil-Lücke wörtlich in der `beobachtung` nennen.
+  - Workshops erwähnt, aber kein Wort zur Anmeldung = `keine_angabe`.
+  - `keiner` und `eintritt_frei` kommen hier kaum vor: nur bei offenem Kommen ohne Anmeldung.
+- Nur private Gruppen, Junggesellinnenabschiede oder Firmen auf Anfrage, keine offenen Termine: `manuell`, aber in der `notiz` mit den Worten „nur auf Anfrage“ kennzeichnen.
+- Bietet der Laden keine Workshops (mehr) an, ist geschlossen oder eine Kette: in der `notiz` „kein Zielkunde“ mit Grund schreiben.
+- `ansprechperson`: Inhaberin oder Inhaber laut Website oder Impressum, mit der dort genannten geschäftlichen Adresse.
+- Die `beobachtung` nennt wörtlich oder sinngemäß den Anmeldeweg, z. B. „Anmeldung zum Töpferkurs laut Website per Mail, Bezahlung per Überweisung (85 €)“.

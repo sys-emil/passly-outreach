@@ -1,0 +1,249 @@
+{
+  "eintraege": [
+    {
+      "name": "Dreierrr Store",
+      "web": "https://dreierrr.com",
+      "ort": "München (Au)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Siebdruck-Kurs"
+      ],
+      "hinweis": "Eigene Website führt eine Workshop-Rubrik mit „Neue Termine“ und Firmenworkshops; Siebdruck-Kurs als Produkt im Shop (Detailseite lieferte HTTP 429, Preis nicht gelesen). Laden in der Kirchenstraße 97.",
+      "quelle": "https://dreierrr.com"
+    },
+    {
+      "name": "silberfabrik",
+      "web": "https://www.silberfabrik.com/",
+      "ort": "München (Haidhausen)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Siebdruck-Workshop",
+        "Easy Printing",
+        "Open Printing",
+        "Teamevent"
+      ],
+      "hinweis": "Startseite nennt Workshops, offene Druckwerkstatt und Team-Events in München; Termine und Preise nicht gelesen (Unterseiten lieferten keinen Text). Auch Siebdruck-Kits für zuhause.",
+      "quelle": "https://www.silberfabrik.com/"
+    },
+    {
+      "name": "Diazzo Press",
+      "web": "https://www.diazzopress.com",
+      "ort": "München (Berg am Laim)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Siebdruck-Basiskurs",
+        "Mobile Workshops"
+      ],
+      "hinweis": "Website nennt Siebdruck Workshops, Lernen, Beratung und mobile Workshops; Streitfeldstraße 33; Termine, Preise und Anmeldung nur über Kontaktformular/Infoseite, nicht gelesen.",
+      "quelle": "https://www.diazzopress.com"
+    },
+    {
+      "name": "Studio POKÓJ",
+      "web": "https://www.studio-pokoj.de",
+      "ort": "München (Neuhausen)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Linoldruck auf Papier",
+        "Linoldruck auf Textil",
+        "Cyanotypie",
+        "Illustration & Botanik"
+      ],
+      "hinweis": "Workshopseite listet feste Termine bis März 2027, Linoldruck 59 bis 69 EUR, ca. 2,5 Std., Buchung per Warenkorb auf der Website. Dazu Textil, Floristik, Fermentieren (anderes Handwerk).",
+      "quelle": "https://www.studio-pokoj.de/workshops"
+    },
+    {
+      "name": "Yarko Kunstwerkstatt",
+      "web": "https://www.yarko.space/",
+      "ort": "München (Laim)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Malkurs",
+        "Keramik-Workshop",
+        "Prägeabend auf Goldfolie"
+      ],
+      "hinweis": "Startseite zeigt Workshops mit Terminen (18.12. Prägeabend 75 EUR, 27.01.2027 Keramik 159 EUR) und Online-Buchung; auch Kinderkurse und Kindergeburtstage. Schwerpunkt eher Keramik.",
+      "quelle": "https://www.yarko.space/"
+    },
+    {
+      "name": "ART-LI (Laura Isaza)",
+      "web": "https://www.art-li.com/",
+      "ort": "München (Glockenbachviertel)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Malparty (Sip & Paint)",
+        "Anfängerkurs Malen",
+        "Teamevent"
+      ],
+      "hinweis": "Malparty freitags 18:30 bis 20:30 ab 60 EUR zzgl. MwSt., feste Termine bis 2027 im LIA Galerie, Hans-Sachs-Str. 9, Online-Buchung über Offene Kurse.",
+      "quelle": "https://www.art-li.com/"
+    },
+    {
+      "name": "ArtSpace (Gianna Defregger)",
+      "web": "https://www.artspace-muc.de/",
+      "ort": "München (Zentnerstraße)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Aquarell-Workshop",
+        "Linoldruck-Workshop",
+        "Malen auf Papier/Textil/Leinwand"
+      ],
+      "hinweis": "Seite nennt 8 Themen zur Auswahl; Termine und Preise nicht auf der Seite, Seite wird überarbeitet, Anfrage per Mail info@artspace-muc.de. Preise (Linoldruck 49 EUR) nur aus Suchtreffern, nicht gelesen.",
+      "quelle": "https://www.artspace-muc.de/"
+    },
+    {
+      "name": "Kreativstudio München",
+      "web": "https://kreativstudiomuenchen.de/",
+      "ort": "München (Werksviertel)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Wine and Paint Alkoholtinte",
+        "Neon & Paint",
+        "Mosaik",
+        "Kinusaiga",
+        "Duftkerzen"
+      ],
+      "hinweis": "Workshops einzeln im Onlineshop buchbar (49 bis 69 EUR), Termine nur auf den Produktseiten; Umzug ins Werksviertel-Mitte (Bahnbogen 21). Breites Mischprogramm, Malen nur ein Teil.",
+      "quelle": "https://kreativstudiomuenchen.de/"
+    },
+    {
+      "name": "MIXT Kinderkunsthaus",
+      "web": "https://www.kinderkunsthaus.de/",
+      "ort": "München (Schwabing)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "After-Work-Kreativprogramm",
+        "Online-Workshops Erwachsene"
+      ],
+      "hinweis": "Gemeinnützige GmbH, Schwerpunkt Kinder; für Erwachsene After Work mittwochs und donnerstags 19 bis 21 Uhr, Termine über Kalender. Unsicher, ob als Anbieter passend.",
+      "quelle": "https://www.kinderkunsthaus.de/"
+    },
+    {
+      "name": "Juwelier Thielbier",
+      "web": "https://www.juwelier-thielbier.de/",
+      "ort": "München (Maxvorstadt)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Goldschmiede-Workshop",
+        "Trauringkurs"
+      ],
+      "hinweis": "Startseite hat eine Rubrik Workshops (Unterseite nicht gelesen); Anfrage per Mail info@juwelier-thielbier.de oder Telefon 089 591283.",
+      "quelle": "https://www.juwelier-thielbier.de/"
+    },
+    {
+      "name": "Schmuckkurs München (Link & Bikini)",
+      "web": "https://xn--schmuckkurs-mnchen-y6b.de/",
+      "ort": "München (Maxvorstadt)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Edelsteinkurs",
+        "Glasperlenkurs",
+        "Ringe mit Wachs",
+        "Silberring"
+      ],
+      "hinweis": "Offene Kurse 25 bis 199 EUR, Buchung über Fotos auf der Website (je Kurs eigene Seite), Terminkalender nur als Bild; Studenten-Rabatt, Partys ab 6 Personen.",
+      "quelle": "https://xn--schmuckkurs-mnchen-y6b.de/"
+    },
+    {
+      "name": "Runde Ringe",
+      "web": "https://www.runde-ringe.de",
+      "ort": "München (Isarvorstadt)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Trauringkurs"
+      ],
+      "hinweis": "Eigene Website zeigt Trauringkurse (Ringe selbst schmieden, Thalkirchner Straße 14); Termine, Preis, Anmeldung nicht gelesen.",
+      "quelle": "https://www.cremeguides.com/en/munich/runde-ringe-self-cut-wedding-rings/"
+    },
+    {
+      "name": "Daniela Werth Schmuckdesign",
+      "web": "https://danielawerth.de",
+      "ort": "Grafing (Lkr. Ebersberg)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Allgemeiner Workshop",
+        "2-Personen-Workshop (Ringe schmieden)"
+      ],
+      "hinweis": "Website bietet Workshop-Auswahl und Buchung für Allgemeiner Workshop und 2-Personen-Workshop; Preise nicht gelesen; Anmeldung telefonisch laut Verzeichnis (08092 851521).",
+      "quelle": "https://danielawerth.de"
+    },
+    {
+      "name": "Goldschmiede Bessing",
+      "web": "https://www.goldschmiede-bessing.de",
+      "ort": "Erding",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Goldschmiedekurs Basiskurs"
+      ],
+      "hinweis": "Startseite verweist auf Kurse (Unterseite nicht gelesen); Kontakt schmuck(at)goldschmiede-bessing.de; Basiskurs 8 Std. laut Eventim-Suchtreffer, nicht selbst gelesen.",
+      "quelle": "https://www.goldschmiede-bessing.de"
+    },
+    {
+      "name": "Emilie Pesch",
+      "web": "https://emiliepesch.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Wax and Silver (Wachsguss)",
+        "Trauring-Workshop",
+        "Metalwork (FLINTA*)"
+      ],
+      "hinweis": "Wax and Silver halbtags 219 EUR in 6er-Gruppe, Trauringe ab 650 EUR pro Paar, Metalwork 4x3 Std. 339 EUR geplant; Termine über Newsletter; Ort laut Suchtreffer Minhafaktur, nicht belegt.",
+      "quelle": "https://emiliepesch.de/workshops"
+    },
+    {
+      "name": "Haus der Eigenarbeit (HEi)",
+      "web": "https://www.hei-muenchen.de",
+      "ort": "München (Berg am Laim)",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Grundkurs Holzverarbeitung",
+        "Edelweiß schnitzen",
+        "Kleinmöbel restaurieren",
+        "Lederwerkstatt & Upcycling"
+      ],
+      "hinweis": "Eingetragener Verein mit offenen Werkstätten; Holzwerkstatt listet Kurse mit Terminen bis März 2027 (50 bis 275 EUR), viele ausgebucht/Warteliste; Leder, Schmuck, Papier und Buchbinden ebenfalls im Haus. Vereinsträger, kein städtischer.",
+      "quelle": "https://www.hei-muenchen.de/werkstaetten/holzwerkstatt"
+    },
+    {
+      "name": "DICTUM Kurswerkstatt München",
+      "web": "https://www.dictum.com",
+      "ort": "München (Berg am Laim)",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Schreinern für Frauen (Hocker)",
+        "Gürtel nähen (Leder)"
+      ],
+      "hinweis": "Werkzeughändler mit Kurswerkstatt, Haager Str. 9. Kursseite lud nicht auswertbar, Angaben nur aus Suchtreffern; Händler, daher unsicher, ob als kleiner Anbieter passend.",
+      "quelle": "https://www.dictum.com/en/schreinern-fuer-frauen/ku9222502"
+    },
+    {
+      "name": "Maze Munich",
+      "web": "https://gokonfetti.com/en-us/p/maze-munich-z83m3w/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Leder-DIY-Workshop"
+      ],
+      "hinweis": "Nur als Partnerprofil auf gokonfetti gefunden (Leder-Accessoire, 2 Std., 2 bis 5 Personen, Angebot per Anfrage); eigene Website nicht gefunden.",
+      "quelle": "https://gokonfetti.com/en-us/e/leder-diy-workshop-in-muenchen-eigenes-accessoire-gestalten-woj91x/"
+    }
+  ]
+}

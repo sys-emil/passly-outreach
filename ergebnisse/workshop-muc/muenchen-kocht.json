@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "München kocht!",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.muenchenkocht.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "Regiondo",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 159,
+    "halle": "Eventküche im Münchner Westend (Kochstudio von München kocht!)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Daniel Düsterhus",
+      "rolle": "Betreiber laut Impressum",
+      "kontakt": "info@muenchenkocht.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Die Kochkurse (159 EUR pro Person) haben je einen Button \"Buchen\", dessen Buchungsseite das Regiondo-Buchungs-Widget einbindet; Firmen- und Privatevents laufen über Anfrage.",
+    "quellen": [
+      "https://www.muenchenkocht.de/",
+      "https://www.muenchenkocht.de/privatevents/kochkurse/",
+      "https://www.muenchenkocht.de/privatevents/kochkurs-buchung/feines-aus-vietnam/",
+      "https://www.muenchenkocht.de/impressum/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.muenchenkocht.de/privatevents/kochkurse/",
+      "https://www.muenchenkocht.de/privatevents/kochkurs-buchung/feines-aus-vietnam/",
+      "https://www.muenchenkocht.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://www.muenchenkocht.de/"
+    ],
+    "notiz": "Das Regiondo-Skript ist auf der Buchungsseite eingebunden, die Termine selbst erscheinen erst im Widget und wurden nicht gelesen; deshalb kein nächster Termin. Bezahlung im Widget nicht gesehen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.muenchenkocht.de/",
+      "https://www.muenchenkocht.de/privatevents/kochkurse/",
+      "https://www.muenchenkocht.de/privatevents/kochkurs-buchung/feines-aus-vietnam/",
+      "https://www.muenchenkocht.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.muenchenkocht.de/privatevents/kochkurse/"
+        ],
+        "anbieter": [
+          "https://www.muenchenkocht.de/privatevents/kochkurs-buchung/feines-aus-vietnam/"
+        ],
+        "ansprechperson": [
+          "https://www.muenchenkocht.de/impressum/"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "München kocht!\nKazmairstraße 28\n80339 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von München kocht!,\n\nIhr vergebt eure Workshop-Plätze schon online über Regiondo. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.muenchenkocht.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

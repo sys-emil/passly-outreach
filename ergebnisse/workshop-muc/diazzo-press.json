@@ -1,0 +1,73 @@
+{
+  "verein": {
+    "name": "Diazzo Press",
+    "ort": "München (Berg am Laim)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.diazzopress.com",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigene Seite mit PayPal-Zahlungslinks",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 120,
+    "halle": "Diazzo Press, Streitfeldstraße 33 RGB, München (Berg am Laim)",
+    "kapazitaet": 8,
+    "instagram": null,
+    "ansprechperson": {
+      "name": null,
+      "rolle": "Diazzo Press (RGB UG), Streitfeldstraße 33, 81673 München",
+      "kontakt": "+49 176 249 770 14"
+    },
+    "naechstes_heimspiel": "Basic Siebdruck Kurs am 16.01.2027",
+    "beobachtung": "Auf der Workshop-Seite steht je Termin ein Button „Jetzt buchen“ (Basic Siebdruck Kurs 120 €, Termine ab 16.01.2027 mit Restplätzen), der auf einen PayPal-Zahlungslink führt; Individual-Kurse und Advanced-Termine nur per Anfrage.",
+    "quellen": [
+      "https://www.diazzopress.com/",
+      "https://www.diazzopress.com/siebdruck-workshops-münchen",
+      "https://www.diazzopress.com/siebdruck-lernen"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.diazzopress.com/siebdruck-workshops-münchen",
+      "https://www.diazzopress.com/siebdruck-lernen"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Zahlungsziel aus dem HTML der Seite gelesen (paypal.com/ncp/payment-Links), Bezahlvorgang selbst nicht ausgelöst. Instagram-Link der Seite zeigt auf das Cargo-Konto, kein eigenes Profil. Keine eigene Mailadresse gefunden.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.diazzopress.com/",
+      "https://www.diazzopress.com/siebdruck-workshops-münchen",
+      "https://www.diazzopress.com/siebdruck-lernen"
+    ],
+    "quellen_nicht_pruefbar": [
+      "https://www.diazzopress.com/"
+    ],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://www.diazzopress.com/siebdruck-workshops-münchen"
+        ],
+        "kapazitaet": [
+          "https://www.diazzopress.com/siebdruck-workshops-münchen"
+        ],
+        "anbieter": [
+          "https://www.diazzopress.com/siebdruck-workshops-münchen",
+          "https://www.diazzopress.com/siebdruck-lernen"
+        ],
+        "ansprechperson": [
+          "https://www.diazzopress.com/siebdruck-workshops-münchen",
+          "https://www.diazzopress.com/siebdruck-lernen"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1873 @@
+{
+  "stand": "2026-12-15",
+  "quelle": "Fundlauf nach anleitung/workshop-fund.md: OpenStreetMap (workshops-osm.mjs) und Websuche je Handwerk; Herkunft je Eintrag in „quelle“ und „fund“",
+  "region": "Stadt München und angrenzende Landkreise",
+  "eintraege": [
+    {
+      "name": "AlMar Stoffe",
+      "web": "https://almar-stoffe.de/",
+      "ort": "Freising",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurse für Erwachsene",
+        "Nähkurse für Kinder ab 8 Jahren"
+      ],
+      "hinweis": "Nähkurstermine werden telefonisch vergeben (Anruf oder Kontakt-E-Mail). Preise und feste Kurstermine stehen auf der gelesenen Seite nicht.",
+      "quelle": "https://almar-stoffe.de/naehkurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Art Hibler (Andrea Hibler)",
+      "web": "https://www.art-hibler.de/",
+      "ort": "Vaterstetten",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Sip & Paint",
+        "Resin-Basiskurs",
+        "Individualkurs",
+        "Struktur-Workshop (2 Tage)"
+      ],
+      "hinweis": "Kurse in kleinen Gruppen oder einzeln, Buchung über „Jetzt anmelden“; die Seite zeigt „Warteliste 2026“. Preise auf den gelesenen Seiten nicht genannt. Ort laut Kontaktseite: Wendelsteinstr. 4, Vaterstetten; Termine laut Kontaktseite nach Vereinbarung.",
+      "quelle": "https://www.art-hibler.de/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Atelier im Knauer-Garten",
+      "web": "https://atelier-im-knauer-garten.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Malkurse für Erwachsene (Acryl)"
+      ],
+      "hinweis": "Malkurse für Erwachsene mit Terminangaben und Gebühr (Seitenausschnitt: „Kurse ab September 26“). Anmeldeweg im Ausschnitt nicht zu sehen.",
+      "quelle": "https://atelier-im-knauer-garten.de/erwachsenen-malkurse.html",
+      "fund": "osm"
+    },
+    {
+      "name": "atelier zierputz",
+      "web": "https://www.atelierzierputz.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Tagesworkshop Malerei (max. fünf Personen, eigenes Kunstprojekt)"
+      ],
+      "hinweis": "Tagesworkshops in Gruppen von höchstens fünf Personen, Kursprogramm mit Terminen ist verlinkt. Preis und Anmeldeweg stehen auf der gelesenen Seite nicht; Kontakt per Telefon oder Mail.",
+      "quelle": "https://www.atelierzierputz.de/?page=malerei/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Christiane Demenat (Bildhaueratelier)",
+      "web": "https://bildhaueratelier-demenat.de",
+      "ort": "Stetten",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Offene Werkstatt (Stein, Holz, Ton)",
+        "Bildhauen-Workshop für Anfänger und Fortgeschrittene"
+      ],
+      "hinweis": "Offene Werkstatt im Stadt- und Landatelier mit genannten Terminen (16./17. Jan. 2027, 13./14. Feb.). Preise: Stadtatelier 15 € pro Stunde, Landatelier 90 € (1 Tag) bzw. 165 € (2 Tage), zzgl. Material. Anmeldung über Buchungshotline 0151-220 71 213 oder „Noch freie Plätze anfragen“.",
+      "quelle": "https://www.bildhaueratelier-demenat.de/fuer-dich/workshops-seminare.html",
+      "fund": "osm"
+    },
+    {
+      "name": "Confiserie Dengel",
+      "web": "https://confiserie-dengel.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Pralinenfachkurs für Erwachsene",
+        "Kinderschokoladenkurs",
+        "Jugendschokoladenkurs",
+        "Schokofrüchtekurs"
+      ],
+      "hinweis": "Kurse finden ab vier Teilnehmenden statt; der Tipp auf der Seite lautet, sich für 2–3 Termine anzumelden. Individuelle Kurstermine für geschlossene Gruppen. Preise im Ausschnitt nicht genannt.",
+      "quelle": "https://confiserie-dengel.de/kurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Die Mercerie",
+      "web": "https://diemercerie.com",
+      "ort": "München",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Strickkurs (z. B. Fair-Isle-Stricken)",
+        "Stickkurs",
+        "Häkelkurs"
+      ],
+      "hinweis": "Kurse im Atelier mit Terminen, z. B. Fair-Isle-Stricken 08./09.01.2027 für 99 €, auf der Seite als „Ausgebucht“ markiert. Anmeldung über die Kursseite des Shops.",
+      "quelle": "https://diemercerie.com/Kurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Fashionroom",
+      "web": "https://fashionroom-muc.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurs Basic/Intermediate/Advanced",
+        "Accessoire-Kurse (Handyhülle, Shopper, Utility Case)",
+        "Kids & Teens"
+      ],
+      "hinweis": "Mehrere Kurstermine laut Seite; der Stoff ist nicht im Kurspreis enthalten. Buchung über „Termine & Buchung“. Preise auf den gelesenen Seiten nicht genannt.",
+      "quelle": "https://fashionroom-muc.de/naehkurse",
+      "fund": "osm"
+    },
+    {
+      "name": "FERI Schokoladenstudio",
+      "web": "https://feri-chocolates.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Pralinenworkshop",
+        "Kinderworkshop",
+        "Wein-Pralinen-Tasting"
+      ],
+      "hinweis": "Pralinenworkshop ca. 2–2,5 Std., Gruppe ab 2 Personen, Preis ab 69 € pro Person, Sprache Deutsch/Englisch; Termin wird über „Termin auswählen“ gewählt.",
+      "quelle": "https://feri-chocolates.de/pages/pralinenworkshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Froh & Bunter",
+      "web": "https://froh-und-bunter.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Afterwork Painting (Wine & Paint, auf Leinwand)",
+        "Afterwork Strukturpaste-Workshop",
+        "Keramik bemalen"
+      ],
+      "hinweis": "Afterwork-Workshops mit festen Terminen, z. B. 16.12.2026 (ausverkauft), 7.1.2027, 14.1.2027; je 60 € inkl. MwSt., Reservierung über die Seite.",
+      "quelle": "https://froh-und-bunter.de/afterwork-painting-workshop-muenchen/",
+      "fund": "osm"
+    },
+    {
+      "name": "Goldhannes",
+      "web": "https://www.goldhannes.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Trauring-Workshop (Eheringe selbst schmieden)"
+      ],
+      "hinweis": "Sechs Stunden, ganzjährig mittwochs, freitags, samstags und nach Absprache; vor dem Termin ein Beratungsgespräch mit Kostenvoranschlag. Preis auf der Seite nicht genannt.",
+      "quelle": "https://www.goldhannes.de/pages/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Haderner Bräu",
+      "web": "https://www.haderner.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Braukurs (Braumeister für einen Tag)",
+        "Brauereiführung mit Bierverkostung"
+      ],
+      "hinweis": "Braukurs 5,5 Std., 8–16 Personen, 20-Liter-Anlage, ab 135 € pro Person; Buchung über „Jetzt buchen“. Ort: Großhaderner Str. 56a, München.",
+      "quelle": "https://www.haderner.de/braukurs-in-muenchen/",
+      "fund": "osm"
+    },
+    {
+      "name": "Herz & Tinte Papeterie",
+      "web": "https://www.herzundtinte-papeterie.de/",
+      "ort": "Unterschleißheim",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Buch binden (3-Jahres-Tagebuch, Koptische Heftung, Notizbuch)",
+        "Schachtel bauen",
+        "Kreativzeit"
+      ],
+      "hinweis": "Workshops zu 69–99 €, Kreativzeit 35 €; der Wunschtermin wird auf der Workshopseite unter „Optionen“ gewählt. Ort laut Seitentitel: Unterschleißheim.",
+      "quelle": "https://www.herzundtinte-papeterie.de/workshop-buchen",
+      "fund": "osm"
+    },
+    {
+      "name": "Atelier Cepissakova",
+      "web": "https://www.atelier-maria-cepissakova.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [],
+      "hinweis": "Startseite nennt Keramik-Kunstkurse, aber ohne Termine, Preise oder Anmeldung; die vermutete Unterseite /keramikkurs ist 404.",
+      "quelle": "https://www.atelier-maria-cepissakova.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Atelier WollLiebe",
+      "web": "https://www.atelier-wollliebe.de/workshops",
+      "ort": "Wolfratshausen",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [],
+      "hinweis": "Workshop-Seite abgerufen, aber nur Menüpunkte ohne Angebotstext; Termine und Preise unbekannt.",
+      "quelle": "https://www.atelier-wollliebe.de/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Bau & Roth",
+      "web": "https://www.bau-und-roth.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [],
+      "hinweis": "Menüpunkt „Schmuck Workshop“ vorhanden, die Unterseite war unter /workshop nicht auffindbar (404); Termine unbekannt.",
+      "quelle": "https://www.bau-und-roth.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Cera Kerzen",
+      "web": "https://www.cera-kerzen.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Kosmetik und Kerzen",
+      "eventarten": [],
+      "hinweis": "CANDLE-ART-Workshop mit Buchungsbuttons (Einzel/Gruppe), aber ohne Termine und Preis; zugleich „telefonische Vereinbarung“, ob es feste Termine gibt, ist unklar.",
+      "quelle": "https://www.cera-kerzen.de/workshop/",
+      "fund": "osm"
+    },
+    {
+      "name": "Stefanie Neher",
+      "web": "https://www.stefanie-neher.de/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [],
+      "hinweis": "Malkurse und Coaching vermischt; Termine „nach Vereinbarung“, kein Ort angegeben, Anteil echter offener Workshops unklar.",
+      "quelle": "https://www.stefanie-neher.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Die Stoffgalerie",
+      "web": "https://www.die-stoffgalerie.de/",
+      "ort": "Schongau",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [],
+      "hinweis": "OSM-Textstelle nennt Einzel- und Gruppen-Nähkurse; die Startseite hat dazu keine Termine oder Preise. Filialen Schongau und Landsberg am Lech: Regionsgrenze offen.",
+      "quelle": "https://www.die-stoffgalerie.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Gabriele Wasmer-Wedel",
+      "web": "http://www.galerie-wasmer-wedel.de/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [],
+      "hinweis": "Malschule in München; die abgerufene Seite zeigt Arbeiten aus Kursen, keine aktuellen Termine oder Preise.",
+      "quelle": "http://www.galerie-wasmer-wedel.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Geisels Weingalerie",
+      "web": "https://geisels-weingalerie.de/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Verkostungsseite listet nur ein Degustations-Ticket „Sommer Wines / Sommer Vibes“ für 30 € ohne Datum; ob regelmäßige Verkostungstermine stattfinden, ist unklar.",
+      "quelle": "https://geisels-weingalerie.de/Verkostungen-in-Muenchen/",
+      "fund": "osm"
+    },
+    {
+      "name": "HornColor Multimedia GmbH",
+      "web": "https://muenchner-fotoschule.de/",
+      "ort": "Puchheim",
+      "land": "BY",
+      "art": "Foto und Medien",
+      "eventarten": [
+        "Fotokurs",
+        "Lightroom- und Photoshop-Kurs",
+        "Online-Schulung"
+      ],
+      "hinweis": "Terminliste mit Datum und Uhrzeit (z. B. Wings-X-Infoabend 17.12.2026, 17:30 Uhr, per Zoom); Schulungen online und vor Ort im Seminarraum mit bis zu 5 Teilnehmenden. Preise im Auszug nicht gelesen; Kontakt per Telefon, E-Mail oder persönlich.",
+      "quelle": "https://muenchner-fotoschule.de/termine/",
+      "fund": "osm"
+    },
+    {
+      "name": "Kapotheke",
+      "web": "https://www.kapotheke.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Kaffeekurs A (über 4 Stunden)",
+        "Wasserkurs"
+      ],
+      "hinweis": "Kaffeekurs A erklärt Grundlagen des Kaffeekochens; Kurs B nur für Profis. Termine stehen in PDF-Dateien auf der Seite (nicht ausgelesen); Preis und Anmeldung nicht gelesen.",
+      "quelle": "https://www.kapotheke.de/kurse.html",
+      "fund": "osm"
+    },
+    {
+      "name": "Kreativwerkstatt Allerleirauh",
+      "web": "https://www.kreativwerkstatt-allerleirauh.de/",
+      "ort": "Agatharied",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Kakaozeremonie und Keramik (Keramik bemalen)"
+      ],
+      "hinweis": "Nächster Termin 8.1.2027, 17:00 bis 19:30 Uhr in Agatharied; 28 € plus Preis der gewählten Keramik. Anmeldung über die Seite („Hier anmelden“).",
+      "quelle": "https://kreativwerkstatt-allerleirauh.de/pages/aktuelle-workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Ludo Boulanger Createur",
+      "web": "https://www.boulanger-createur.com/",
+      "ort": "Erding",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Dinkel-, Urgetreide- und Sauerteig-Backkurs",
+        "Französischer Croissant-Backkurs",
+        "Brezel- und Laugengebäck-Backkurs"
+      ],
+      "hinweis": "Backkurse mit festem Datum, 15:30 bis 20:30 Uhr, 129 € je Kurs, Ort Küchen & Co. Erding; Termine ab 19.12.2026 gelistet. Anmeldeweg im Auszug nicht belegt.",
+      "quelle": "https://www.boulanger-createur.com/ateliers-backkurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Kunstlabor 2",
+      "web": "https://kunstlabor.org/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Graffiti-Workshop für Beginner",
+        "Character Design & Graffiti auf Leinwand"
+      ],
+      "hinweis": "Workshops für Erwachsene mit Ticketverkauf auf der Seite („Jetzt Tickets sichern“). Termine und Preise der Einzelangebote im Auszug nicht gelesen.",
+      "quelle": "https://kunstlabor.org/workshops/erwachsene-workshops/",
+      "fund": "osm"
+    },
+    {
+      "name": "Menzinger Weinladen",
+      "web": "https://menzinger-weinladen.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Wein & Käse Verkostung"
+      ],
+      "hinweis": "Wein & Käse Verkostung („Menzinga Klassiker“) 69 € mit festen Terminen: 13.01.2027 (19 Uhr), 12.02.2027 (18 Uhr), 04.03.2027 (19 Uhr), 09.04.2027 (18 Uhr); einzelne Termine ausverkauft. Buchung über den Shop.",
+      "quelle": "https://menzinger-weinladen.de/products/menzinga-wein-kase-verkostung",
+      "fund": "osm"
+    },
+    {
+      "name": "NähFreunde",
+      "web": "https://naehfreun.de/",
+      "ort": "Unterschleißheim",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Abendnähkurs (3 oder 4 Abende)",
+        "Nähkurs für Einsteiger"
+      ],
+      "hinweis": "Abendkurse à 3 Stunden (18:30 bis 21:30 Uhr), 105 € für 3 Abende bzw. 140 € für 4 Abende; Donnerstagstermine bis 17.12., danach Winterpause. Anmeldung über Formular; Kontakt per E-Mail oder Telefon.",
+      "quelle": "https://naehfreun.de/nahkurs-anfanger-i/",
+      "fund": "osm"
+    },
+    {
+      "name": "papierverbunden",
+      "web": "https://papierverbunden.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Workshop in der Papier-Akademie (Papier, Leder, Stoff)"
+      ],
+      "hinweis": "Workshops in kleinen Gruppen unter Anleitung; Termine und Preise im Auszug nicht gelesen. Anmeldung per E-Mail an info@papierverbunden.de; Stornierung bis 2 Wochen vorher kostenfrei, bis 7 Tage vorher 50 %.",
+      "quelle": "https://papierverbunden.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Papierwerk Glockenbach",
+      "web": "https://www.papierwerk-glockenbach.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Papierschöpf-Kurs (handgeschöpft, dreidimensional, experimentell)"
+      ],
+      "hinweis": "Kurse mit Kursleitung Annamaria Leiste; Termine, Preise und Anmeldung im Auszug nicht gelesen.",
+      "quelle": "https://www.papierwerk-glockenbach.de/kurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Junker's Kaffee-Rösterei",
+      "web": "https://www.junkers-kaffee-roesterei.de/ladengeschaeft/",
+      "ort": "Freising",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Kleiner Barista (2,5 h, 89 €) und Kaffee-Seminar (3 h, 99 €) als Kurse gelistet, aber keine Termine erkennbar; Anmeldeweg unklar",
+      "quelle": "https://junkers-kaffee-roesterei.de/kurse",
+      "fund": "osm"
+    },
+    {
+      "name": "Kekko Kreativraum",
+      "web": "http://kekko-kreativ.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Schoko-Kurs 35 € nur auf Anfrage (4 bis 7 Personen), Emaillier-Workshop nur auf der Messe im November 2026; keine festen Termine",
+      "quelle": "http://kekko-kreativ.de/programm.html",
+      "fund": "osm"
+    },
+    {
+      "name": "Keksliebe",
+      "web": "https://www.keksliebe.de",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Menü „Workshops 2026, Dezember“ vorhanden, Termine und Preise hinter dem Login nicht lesbar",
+      "quelle": "https://www.keksliebe.de/Workshops-2026",
+      "fund": "osm"
+    },
+    {
+      "name": "Keramikatelier Kerstin Reisel",
+      "web": "https://diekeramikerin.de/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [],
+      "hinweis": "Keramik-Workshops beworben; Veranstaltungskalender zeigt im Abruf keine Termine",
+      "quelle": "https://diekeramikerin.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Kräuterwerkstatt Fuchstal",
+      "web": "https://www.kraeuterwerkstatt-fuchstal.de/",
+      "ort": "Fuchstal",
+      "land": "BY",
+      "art": "Kosmetik und Kerzen",
+      "eventarten": [],
+      "hinweis": "Kursangebot (Kräuterführungen, Phytotherapie) beschrieben; Termine stehen unter „Aktuelles / Termine“, dort nicht abgerufen",
+      "quelle": "https://www.kraeuterwerkstatt-fuchstal.de/unsere-kurse",
+      "fund": "osm"
+    },
+    {
+      "name": "Kreatives Portal",
+      "web": "https://www.kreatives-portal.de/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [],
+      "hinweis": "Bastel-Workshops mit Terminen (z. B. „Winterzauber“ 16.1.27, 40 €), aber wechselnde Veranstaltungsorte; Region nicht erkennbar",
+      "quelle": "https://www.kreatives-portal.de/shop/Workshop-c143119259",
+      "fund": "osm"
+    },
+    {
+      "name": "Kuck-Bonsai",
+      "web": "https://www.kuck-bonsai.de/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [],
+      "hinweis": "Menüpunkt „Workshops“, die Seite nennt aber nur Führungen nach telefonischer Absprache; Workshop-Termine nicht gefunden",
+      "quelle": "https://www.kuck-bonsai.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Kunst-Handwerk",
+      "web": "https://www.kunsthandwerk-dorfen.de",
+      "ort": "Dorfen",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [],
+      "hinweis": "Kursprogramm für Erwachsene, Jugendliche und Kinder verweist auf die eigene Seite machmit-dorfen.de; Termine nicht gelesen",
+      "quelle": "https://www.kunsthandwerk-dorfen.de/Workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "laifufu",
+      "web": "https://www.laifufu.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Tea Tasting & Ceremony vor Ort (1 bis 3 Tees), aber Termine, Preis und Anmeldung im Auszug nicht sichtbar",
+      "quelle": "https://laifufu.de/pages/tea-tasting-ceremony",
+      "fund": "osm"
+    },
+    {
+      "name": "LAUBLE coffee bar",
+      "web": "https://www.coffee-shop-catering.de",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Baristakurs „Barista Basic“, 4 Stunden, 159 €; die genannten Termine stammen aus dem 2. Halbjahr 2025, aktuelle nicht erkennbar",
+      "quelle": "https://www.coffee-shop-catering.de/baristakurs.html",
+      "fund": "osm"
+    },
+    {
+      "name": "machBar im Würmtal",
+      "web": "https://machbar-im-wuermtal.de/",
+      "ort": "Gräfelfing",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [],
+      "hinweis": "Seite „Kurse / Workshops“ vorhanden, die Werkstätten sind wegen Umzugs bis mindestens Januar geschlossen; Termine nicht gelesen",
+      "quelle": "https://machbar-im-wuermtal.de/kurse-workshops/",
+      "fund": "osm"
+    },
+    {
+      "name": "Milcolores",
+      "web": "https://www.milcolores-online.de/workshops/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [],
+      "hinweis": "Nähkurs-Seite listet Projekte; Termine und Preise im Abruf nicht lesbar",
+      "quelle": "https://www.milcolores-online.de/workshops/",
+      "fund": "osm"
+    },
+    {
+      "name": "Nähparadies Hein",
+      "web": "https://www.naehparadies.de/",
+      "ort": "Miesbach",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [],
+      "hinweis": "Nähkurse (Dirndl, Modenähen) angeboten, Termine nur telefonisch oder im Laden erfragbar",
+      "quelle": "https://www.naehparadies.de/naehkurse",
+      "fund": "osm"
+    },
+    {
+      "name": "People-Pictures",
+      "web": "https://www.people-pictures.de/",
+      "ort": "Freising",
+      "land": "BY",
+      "art": "Foto und Medien",
+      "eventarten": [],
+      "hinweis": "Lightroom- und Photoshop-Workshops mit Preisen (189,90 €), die gelisteten Termine stammen aus 2024 („weitere Termine auf Anfrage“)",
+      "quelle": "https://www.people-pictures.de/fotoprodukte-service/fotografieren-lernen/",
+      "fund": "osm"
+    },
+    {
+      "name": "Perlerie",
+      "web": "https://perlerie.net/",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [],
+      "hinweis": "Bastelabende mit Anmeldung, Termine laut Seite weiter unten, im Auszug nicht lesbar; kein Kursentgelt genannt",
+      "quelle": "https://perlerie.net/",
+      "fund": "osm"
+    },
+    {
+      "name": "Petra Müller Blumen",
+      "web": "https://petramuellerblumen.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [],
+      "hinweis": "Workshop-Seite im Abruf nicht erreichbar (404); im Shop nur Eintrag „Green Bunch“ ohne Termin im Auszug",
+      "quelle": "https://petramuellerblumen.de/pages/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Poppy",
+      "web": "https://poppymunich.com/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Scrapbooking",
+        "Tufting",
+        "Raysin-Gießen",
+        "Polymer Clay",
+        "Mala-Kette"
+      ],
+      "hinweis": "Workshops mit festen Terminen, 2 bis 5 Stunden, 35 bis 199 € je nach Workshop; mehrere Termine im Januar und Februar 2027 gelistet, einige ausverkauft; Buchung über die Seite des Ateliers.",
+      "quelle": "https://poppymunich.com/kategorie/workshops-nachste-termine",
+      "fund": "osm"
+    },
+    {
+      "name": "Rosa & Grün",
+      "web": "https://rosa-und-gruen.com/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Floristik-Workshop"
+      ],
+      "hinweis": "Aktuelle Buchungstermine auf der Seite Floristik-Workshops München; private Floristik-Workshops für Gruppen nach Absprache. Preis und Anmeldung stehen auf der Buchungsseite, im gelesenen Ausschnitt nicht genannt.",
+      "quelle": "https://rosa-und-gruen.com/collections/floristik-workshops-muenchen",
+      "fund": "osm"
+    },
+    {
+      "name": "The Happy Club",
+      "web": "https://www.thehappyclub.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "DIY Happy Making (Risografie, Beginner)",
+        "DIY Happy Pop-In (offene Session)",
+        "PRO Riso Inside Out"
+      ],
+      "hinweis": "Workshops im Studio in München, 3 bzw. 4 Stunden, 55 € bis 145 €; Buchung über die Workshop-Seite, Termine laut Studio-Website; Gruppen und Teams als eigenes Angebot.",
+      "quelle": "https://www.thehappyclub.de/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Schlossatelier Schweizerhaus",
+      "web": "https://www.sebastian-derksen.de/",
+      "ort": "Gauting",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Goldschmiedekurs Abend (6x, Mo oder Di)",
+        "Goldschmiedekurs Vormittag (6x, Mi)",
+        "Wochenendkurs (3 Tage)",
+        "Tageskurs (6 Std.)"
+      ],
+      "hinweis": "Kurse ab März 2027 mit noch freien Plätzen, je 15 Stunden: 240 € für Erwachsene, 210 € ab 14 Jahren; Tageskurs 110 € nach Absprache. Ein Kurs findet ab 3 Anmeldungen statt.",
+      "quelle": "https://sebastian-derksen.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Schreinerei Steinerstauch",
+      "web": "https://schreinerei-steinerstauch.weebly.com/",
+      "ort": "Olching",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Fertigung eines Schneide- oder Brotzeitbrettls"
+      ],
+      "hinweis": "Kurs am 27.11.2026, 13 bis 17 Uhr, 115 €, 3 bis 8 Teilnehmende; Anmeldung schriftlich per Post, Mail oder Briefkasten, Anmeldeschluss 25.11.2026, Überweisung der Gebühr. Weitere Termine nicht angekündigt.",
+      "quelle": "https://schreinerei-steinerstauch.weebly.com/kurseveranstaltungen.html",
+      "fund": "osm"
+    },
+    {
+      "name": "Soul of Afrika",
+      "web": "https://www.soulofafrika.com",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Wine Tasting mit Sommelier und Kunstprogramm"
+      ],
+      "hinweis": "Weinprobe mit Sommelier in der Galerie (Lindwurmstraße 157), Termine und Tickets im Eventkalender; 59 € regulär, 50 € bis 6 Wochen vorher, Gruppenrabatt ab 4 Tickets; Ticketkauf online.",
+      "quelle": "https://soulofafrika.com/pages/uberblick-wine-tastings",
+      "fund": "osm"
+    },
+    {
+      "name": "Stoffiserie",
+      "web": "https://stoffiserie.de",
+      "ort": "Türkenfeld",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurs für Anfänger",
+        "Nähkurs für Fortgeschrittene"
+      ],
+      "hinweis": "Nähkurse in kleinen Gruppen, die ab 2 Teilnehmenden stattfinden; Termine über den Buchungsservice der Seite, Kursgebühr im Laden oder per Überweisung; Stoffe und Zubehör vor Kursbeginn im Laden. Preise im gelesenen Text nicht genannt.",
+      "quelle": "https://stoffiserie.de/naehkurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Susanne Sommer",
+      "web": "https://susannesommer.org/",
+      "ort": "Eichenau",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Adventskranzbinden",
+        "Gestecke aus Winterwaldmaterial",
+        "Frühlingssträuße",
+        "Vasenfüllungen",
+        "Türkranz binden"
+      ],
+      "hinweis": "Kurse mit festen Terminen, meist Freitag 18 bis 20 Uhr, 25 € plus Material (Adventskranz 55 € inkl. Material); Anmeldung per Telefon oder Mail, einzelne Termine ausgebucht. Zuletzt gelistet: 23.10.2026, danach 22.01.2027 Gestecke; ein Adventskranz-Kurs läuft über die Stadtbibliothek Puchheim.",
+      "quelle": "https://susannesommer.org/kurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "UNEARTHED gallery",
+      "web": "https://unearthed-gallery.com",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Specialty Matcha Workshop",
+        "Journey of Tea"
+      ],
+      "hinweis": "Workshops und Tastings in der Galerie in München mit festen Terminen, z. B. Specialty Matcha Workshop am 12. und 19.12.2026 (teils ausverkauft); jeder Termin hat eine eigene Seite mit freien Plätzen und Buchung. Preis im gelesenen Ausschnitt nicht genannt.",
+      "quelle": "https://unearthed-gallery.com/collections/tastings-workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Vino Verde",
+      "web": "https://www.vino-verde.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Pizza-Backkurs mit Weinverkostung"
+      ],
+      "hinweis": "Pizza-Backkurs 18 bis 21 Uhr, 89 € pro Person, Mindestteilnehmerzahl 12; Termine 09.04., 23.04., 14.05., 04.06., 18.06. und 23.07.2027 zur Auswahl; Eintrittskarten nach dem Kauf per E-Mail.",
+      "quelle": "https://www.vino-verde.de/produkt/pizza-backkurs/",
+      "fund": "osm"
+    },
+    {
+      "name": "WerkBox³ e.V.",
+      "web": "https://www.werkbox3.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Drechselkurs für Anfänger"
+      ],
+      "hinweis": "Drechselkurs für Anfänger, ca. 4 Std., 80 € pro Person, höchstens 2 Teilnehmende, Holz im Preis; Termine im Veranstaltungskalender, Anmeldung dort oder per Mail; ab 18 Jahren. Einige Veranstaltungen sind nur für Mitglieder.",
+      "quelle": "https://www.werkbox3.de/drechsel-kurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Werkstatt Null",
+      "web": "https://www.werkstattnull.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Handbuilding Basics",
+        "Metal Guss und Keramik",
+        "Create your own Leather Journal"
+      ],
+      "hinweis": "Kreativ-Workshops für Erwachsene, 59 € bis 105 € je nach Workshop; Buchung über die Seite, Termine werden dort beim Buchen angezeigt (im gelesenen Text nicht sichtbar).",
+      "quelle": "https://www.werkstattnull.de/book-online",
+      "fund": "osm"
+    },
+    {
+      "name": "Werksviertel Bräu",
+      "web": "https://werksviertelbräu.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Braukurs (5 Std., inkl. Brauereiführung)",
+        "Braukurs (7 Std.)"
+      ],
+      "hinweis": "Braukurse für 8 bis 12 Personen: 5 Std. für 139,50 € pro Person, 7 Std. für 159,50 € pro Person; Teilnehmende bekommen ein Bier und eine Urkunde mit. Buchung über den Button auf der Kursseite, Termine dort.",
+      "quelle": "https://xn--werksviertelbru-elb.de/braukurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Schreinerei Woitzik (Küchenstudio Erding)",
+      "web": "https://www.erding-kuechen.de",
+      "ort": "Erding",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Kochkurs mit wechselnden Kursthemen"
+      ],
+      "hinweis": "Kochkurse im Küchenstudio in Erding, Kursthemen mit Terminen auf der Kursseite; zuletzt angezeigt: Steak- & Burger-Spezial am 06.08.2026 (vergangen). Preis und Anmeldeweg im gelesenen Text nicht genannt; Fragen über ein Formular.",
+      "quelle": "https://schreinerei-erding.de/category/kochkurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "z'wein",
+      "web": "https://www.zwein.bar/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Käse-Fondue mit Schweizer Wein",
+        "Fisch und Bubbles"
+      ],
+      "hinweis": "Events mit Anmeldung erforderlich: Käse-Fondue am 22.12., 21.01. und 30.01., jeweils 18 bis 20 Uhr, 99 € pro Person; private Verkostungen und Fondue für 4 bis 8 Personen nach Absprache.",
+      "quelle": "https://www.zwein.bar/",
+      "fund": "osm"
+    },
+    {
+      "name": "Roly Poly",
+      "web": "https://rolypoly-store.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurs Shopper",
+        "Nähkurs Tote Bag",
+        "Nähkurs Washbag",
+        "Nähkurs 2 Way Bag"
+      ],
+      "hinweis": "Nähkurse im Laden-Atelier in der Münchner Innenstadt, Gruppen zu 4 Personen, 90 € je Kurs laut Produktseiten; Schnittmuster, Garne und Nähutensilien im Preis, Stoffe nicht. Nähcafé mit spontaner Buchung. Konkrete Termine im gelesenen Text nicht angegeben.",
+      "quelle": "https://www.rolypoly-store.de/collections/nahkurse",
+      "fund": "osm"
+    },
+    {
+      "name": "Selbermacherwerkstatt",
+      "web": "https://www.selbermacherwerkstatt.de/",
+      "ort": "Erding",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [],
+      "hinweis": "Mal- und Bastelkurse für Kinder und Erwachsene; Termine und Preise stehen auf einer Unterseite, die nicht gelesen wurde",
+      "quelle": "https://www.selbermacherwerkstatt.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Staudengärtnerei Astrid von Terzi",
+      "web": "https://www.fraumitblumen.com/",
+      "ort": "Langenbach",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [],
+      "hinweis": "Gärtnerei; Gärtnereiworkshop ohne Termin und Preis im Text",
+      "quelle": "https://www.fraumitblumen.com/",
+      "fund": "osm"
+    },
+    {
+      "name": "Stoff & Co.",
+      "web": "https://stoff-and-co.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [],
+      "hinweis": "Nähschule des Stoffladens; Kurse nur über Kursanfrage, keine Termine im Text",
+      "quelle": "https://www.dein-naehkurs-in-muenchen.de/unsere-naehkurse.html",
+      "fund": "osm"
+    },
+    {
+      "name": "stoffladen giesing",
+      "web": "https://stoffladen-giesing.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [],
+      "hinweis": "Stoffladen; Nähkurse nur als Menüpunkt, keine Termine oder Preise im Text",
+      "quelle": "https://stoffladen-giesing.de",
+      "fund": "osm"
+    },
+    {
+      "name": "Suuapinga",
+      "web": "https://suuapinga.com/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Kaffeeröster mit Barista-Kursen; Kursseite mit Terminen und Preisen nicht gelesen, sechs Filialen",
+      "quelle": "https://suuapinga.com/",
+      "fund": "osm"
+    },
+    {
+      "name": "Terra Auri",
+      "web": "https://www.terraauri.com",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [],
+      "hinweis": "Goldschmiede; Einzelkurse flexibel nach Absprache für 1 bis 4 Personen, keine festen Termine; Gruppenkurse nicht gelesen",
+      "quelle": "https://www.terraauri.com/goldschmiedekurs/",
+      "fund": "osm"
+    },
+    {
+      "name": "Töpferwerkstatt",
+      "web": "https://www.keramik-erding.de/",
+      "ort": "Erding",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [],
+      "hinweis": "Töpferei; Kurse oder Einzeltermine nach Absprache, keine festen Termine im Text",
+      "quelle": "https://www.keramik-erding.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Unartig - erfrischend anders",
+      "web": "https://www.unartig-erfrischend-anders.de",
+      "ort": "Bad Tölz",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [],
+      "hinweis": "Workshop mit Termin 08.01.26 gelistet; unklar, ob vergangen oder Tippfehler, keine weiteren Termine",
+      "quelle": "https://www.unartig-erfrischend-anders.de/workshops",
+      "fund": "osm"
+    },
+    {
+      "name": "Vestudio",
+      "web": "https://www.ve-studio.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [],
+      "hinweis": "Studio; einziger Workshop ausverkauft, Termin im gelesenen Text nicht zu sehen",
+      "quelle": "https://www.ve-studio.de/workshop",
+      "fund": "osm"
+    },
+    {
+      "name": "Weinblattl",
+      "web": "https://www.weinblattl.de/",
+      "ort": "Pastetten",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [],
+      "hinweis": "Weinhandel; eine Verkostung am 03.12.2026 gelistet, Preis und Anmeldung nicht gelesen",
+      "quelle": "https://www.weinblattl.de/",
+      "fund": "osm"
+    },
+    {
+      "name": "Studio Babo Ceramics",
+      "web": "https://www.studiobabo.de/",
+      "ort": "München (Neuhausen)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Plattentechnik-Workshop",
+        "Töpfer-Workshop"
+      ],
+      "hinweis": "Workshopseite gelesen: kleine Gruppe (3-4 Personen), 2,5 Std., 99 Euro pro Person inkl. Material, Glasur und Brennen (ab Juli 2026), Termine unter der Woche; Gutscheine laut Magazin.",
+      "quelle": "https://www.studiobabo.de/workshops",
+      "fund": "websuche"
+    },
+    {
+      "name": "Munich Clay Collective",
+      "web": "https://www.munichclaycollective.de/",
+      "ort": "München (Lehel)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Töpferkurs Drehscheibe",
+        "Handaufbau",
+        "Kurinuki/Nerikomi",
+        "Offenes Atelier",
+        "Teamevents"
+      ],
+      "hinweis": "Seite gelesen: Kurse an der Drehscheibe und japanische Techniken, Hinterhof-Atelier Thierschstraße 20, Kursliste mit Buchungswidget (Widget lud beim Abruf nicht), Offenes Atelier und Gutscheine.",
+      "quelle": "https://www.munichclaycollective.de/kurse",
+      "fund": "websuche"
+    },
+    {
+      "name": "Kamishovka Ceramics Studio",
+      "web": "https://kamishovka.com/",
+      "ort": "München (Maxvorstadt)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Einzelkurs Drehscheibe",
+        "Mehrwochenkurs",
+        "Handaufbau",
+        "Glasurkurs"
+      ],
+      "hinweis": "Seite gelesen: Kurskalender, Einzelkurse und mehrwöchige Kurse, Mitgliedschaft, private Events, Gutscheine; Kundenkonto auf der Seite (Online-Buchung).",
+      "quelle": "https://kamishovka.com/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Gigi Room Ceramics",
+      "web": "https://www.gigiroom.com/",
+      "ort": "München (wechselnde Orte)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Pop-up Clay & Wine",
+        "Clay & Pilates",
+        "Retreat",
+        "Firmenevents"
+      ],
+      "hinweis": "Seite gelesen: Menüpunkte Book Events, Upcoming Clay Experiences, Retreats (mehrere ausverkauft), Gift Card; Pop-ups in Cafés und Hotels. Retreats teils im Ausland, Münchner Pop-ups sind der Kern.",
+      "quelle": "https://www.gigiroom.com/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Tanya Koch Ceramics",
+      "web": "https://tanyakochceramics.com/",
+      "ort": "München (Sendling)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Handaufbau-Kurs Samstag",
+        "Drehscheiben-Workshop"
+      ],
+      "hinweis": "Workshopseite gelesen: Samstag 10-14 Uhr, 120 Euro inkl. Ton, Glasur, Brand, max. 8 Personen, freie Termine 31. Jan, 28. Feb, 28. Mär; Anmeldung über die Seite/Kontakt.",
+      "quelle": "https://tanyakochceramics.com/workshops",
+      "fund": "websuche"
+    },
+    {
+      "name": "Yarko Kunstwerkstatt",
+      "web": "https://www.yarko.space/",
+      "ort": "München (Laim / Berg am Laim laut Quellen uneinheitlich)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Keramik-Workshop",
+        "Kinderkurse",
+        "Malkurs",
+        "Prägeabend",
+        "Prägeabend auf Goldfolie",
+        "Töpfern ohne Drehscheibe",
+        "Töpfern zu zweit"
+      ],
+      "hinweis": "Startseite gelesen: Kalender mit Terminen und Festpreisen (75, 159, 180 Euro, Verfügbarkeit im Kalender), Gutscheine, Kindergeburtstage, Vermietung. Auch Malkurse. | Startseite zeigt Workshops mit Terminen (18.12. Prägeabend 75 EUR, 27.01.2027 Keramik 159 EUR) und Online-Buchung; auch Kinderkurse und Kindergeburtstage. Schwerpunkt eher Keramik.",
+      "quelle": "https://www.yarko.space/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Töpferwelt Handkraft GmbH",
+      "web": "https://www.toepferwelt-handkraft.de/",
+      "ort": "Fürholzen bei Neufahrn (Lkr. Freising)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Drehkurs",
+        "Modellierkurs",
+        "Keramik bemalen",
+        "Offene Werkstatt",
+        "Kinder- und Familienkurse"
+      ],
+      "hinweis": "Seite gelesen: Hetzenhauser Str. 9a, Kursbuchung mit Terminübersicht, Drehkurse, Gutscheine, Newsletter; Buchung laut Suchtreffer auch über Gokonfetti. In Ferien nur sporadisch da.",
+      "quelle": "https://www.toepferwelt-handkraft.de/drehkurse",
+      "fund": "websuche"
+    },
+    {
+      "name": "MachWerk e.V. AtelierWerkstatt",
+      "web": "https://machwerk-muenchen.de/keramik-werkstatt/",
+      "ort": "München (Laim)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Dreh- und Töpferkurs",
+        "Schnupperkurs",
+        "Offener Keramikabend",
+        "Kinderkurse"
+      ],
+      "hinweis": "Seite gelesen: Dreh- und Töpferkurse, Kalender, Atelierplatz, Kindergeburtstage, Firmenevents. Verein, Landsberger Str. 212; Buchung über Kurskalender.",
+      "quelle": "https://machwerk-muenchen.de/keramik-werkstatt/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Purkeramik (Suzanne Bühler)",
+      "web": "https://www.purkeramik.de/",
+      "ort": "München (Isarvorstadt)",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [
+        "Abendkurs Töpfern (4 Abende)"
+      ],
+      "hinweis": "Eigene Website lud nur Vercel-Prüfseite; Angaben aus Verzeichnis-Eintrag gelesen: Rumfordstr. 36, Abendkurs 4 Abende, 135 bis 220 Euro je nach Quelle (widersprüchlich), Brennkosten extra. Kontakt per Telefon/Mail.",
+      "quelle": "https://www.in-muenchen.de/mhp/1382760.html",
+      "fund": "websuche"
+    },
+    {
+      "name": "Julie Eventfloristik",
+      "web": "https://www.julie-eventfloristik.de/workshops",
+      "ort": "München (Gärtnerplatz)",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Statement Bouquet",
+        "Wiesn-Kopfkranz",
+        "Wiesenblumen Bouquet",
+        "Frühlingsfest-Edition"
+      ],
+      "hinweis": "Workshopseite gelesen: mehrere Workshopformate, Atelier mark+mieze am Gärtnerplatz laut Magazin; Termine/Preise standen im gelesenen Text nicht, Buchung über die Seite.",
+      "quelle": "https://www.julie-eventfloristik.de/workshops",
+      "fund": "websuche"
+    },
+    {
+      "name": "Münchner Blumenmadl'n",
+      "web": "https://muenchnerblumenmadln.de",
+      "ort": "München (Giesing), Pliening (Lkr. Ebersberg), Freising",
+      "land": "BY",
+      "art": "Floristik",
+      "eventarten": [
+        "Flower Loop / Haarkranz Trockenblumen",
+        "Adventskranz",
+        "XXL-Trockenblumenstrauß",
+        "Tischdeko",
+        "Blütenbild"
+      ],
+      "hinweis": "Startseite gelesen: Münchens erster Trockenblumenladen mit Workshops und Kursen; Plattformseite gelesen: Haarkranz-Workshop 1-2 Std., Material und Prosecco inkl., Gruppen auch privat/Firmen; Buchung über Gokonfetti, Orte Laden, Pliening, Freising.",
+      "quelle": "https://muenchnerblumenmadln.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Tufting Workshops München (Power Punch Girls)",
+      "web": "https://www.tufting-workshop.de/",
+      "ort": "München (Konradinstr. 7)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Tufting-Kurs ca. 4 Std.",
+        "Teamevent"
+      ],
+      "hinweis": "Startseite und Magazinliste gelesen: Kurse München und Köln, Teamevents, Newsletter für neue Termine; Buchung auf der Seite (Kursunterseite unter geratener URL gab 404).",
+      "quelle": "https://muenchen.mitvergnuegen.com/2025/kreative-workshops-diy-kurse-muenchen",
+      "fund": "websuche"
+    },
+    {
+      "name": "Lost in Perfection",
+      "web": "https://lostinperfection.de",
+      "ort": "München (Parkstraße 4)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Nähkurs Anfänger",
+        "Stricken lernen",
+        "Häkeln",
+        "Taschen nähen"
+      ],
+      "hinweis": "Startseite gelesen: DIY-Workshops München, Nähkurse, Häkeln und Stricken, Webshop mit Warenkorb; Termine laufen laut Suchtreffern über rausgegangen und Gokonfetti.",
+      "quelle": "https://lostinperfection.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Wolle & Schönes",
+      "web": "https://wolle-und-schoenes.de",
+      "ort": "München (Waldtrudering)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Strickkurs",
+        "Häkelkurs",
+        "Workshops und Events"
+      ],
+      "hinweis": "Verzeichnis-Eintrag und Startseite gelesen: Wollladen seit 2004, Menüpunkt Workshops/Events, Stricktisch, Wasserburger Landstraße; Termine auf Unterseite nicht geprüft.",
+      "quelle": "https://www.in-muenchen.de/?p=735849",
+      "fund": "websuche"
+    },
+    {
+      "name": "DIY & Drinks",
+      "web": "https://www.diyanddrinks.de",
+      "ort": "München (Schwabing, Clemensstr. 15)",
+      "land": "BY",
+      "art": "Textil",
+      "eventarten": [
+        "Sticken",
+        "Makramee",
+        "Flower-Workshop",
+        "Adventskranz",
+        "Raysin/Schmuck"
+      ],
+      "hinweis": "Startseite gelesen: offene Workshops mit Terminen je Thema (Sticken, Makramee, Flowers), Private Events, Gutscheine. Mischanbieter, Textil und Floristik nur Teile.",
+      "quelle": "https://www.diyanddrinks.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Dreierrr Store",
+      "web": "https://dreierrr.com",
+      "ort": "München (Au)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Siebdruck-Kurs"
+      ],
+      "hinweis": "Eigene Website führt eine Workshop-Rubrik mit „Neue Termine“ und Firmenworkshops; Siebdruck-Kurs als Produkt im Shop (Detailseite lieferte HTTP 429, Preis nicht gelesen). Laden in der Kirchenstraße 97.",
+      "quelle": "https://dreierrr.com",
+      "fund": "websuche"
+    },
+    {
+      "name": "silberfabrik",
+      "web": "https://www.silberfabrik.com/",
+      "ort": "München (Haidhausen)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Siebdruck-Workshop",
+        "Easy Printing",
+        "Open Printing",
+        "Teamevent"
+      ],
+      "hinweis": "Startseite nennt Workshops, offene Druckwerkstatt und Team-Events in München; Termine und Preise nicht gelesen (Unterseiten lieferten keinen Text). Auch Siebdruck-Kits für zuhause.",
+      "quelle": "https://www.silberfabrik.com/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Diazzo Press",
+      "web": "https://www.diazzopress.com",
+      "ort": "München (Berg am Laim)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Siebdruck-Basiskurs",
+        "Mobile Workshops"
+      ],
+      "hinweis": "Website nennt Siebdruck Workshops, Lernen, Beratung und mobile Workshops; Streitfeldstraße 33; Termine, Preise und Anmeldung nur über Kontaktformular/Infoseite, nicht gelesen.",
+      "quelle": "https://www.diazzopress.com",
+      "fund": "websuche"
+    },
+    {
+      "name": "Studio POKÓJ",
+      "web": "https://www.studio-pokoj.de",
+      "ort": "München (Neuhausen)",
+      "land": "BY",
+      "art": "Druck und Papier",
+      "eventarten": [
+        "Linoldruck auf Papier",
+        "Linoldruck auf Textil",
+        "Cyanotypie",
+        "Illustration & Botanik"
+      ],
+      "hinweis": "Workshopseite listet feste Termine bis März 2027, Linoldruck 59 bis 69 EUR, ca. 2,5 Std., Buchung per Warenkorb auf der Website. Dazu Textil, Floristik, Fermentieren (anderes Handwerk).",
+      "quelle": "https://www.studio-pokoj.de/workshops",
+      "fund": "websuche"
+    },
+    {
+      "name": "ART-LI",
+      "web": "https://www.art-li.com/",
+      "ort": "München (Glockenbachviertel)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Malparty (Sip & Paint)",
+        "Anfängerkurs Malen",
+        "Teamevent"
+      ],
+      "hinweis": "Malparty freitags 18:30 bis 20:30 ab 60 EUR zzgl. MwSt., feste Termine bis 2027 im LIA Galerie, Hans-Sachs-Str. 9, Online-Buchung über Offene Kurse.",
+      "quelle": "https://www.art-li.com/",
+      "fund": "websuche"
+    },
+    {
+      "name": "ArtSpace",
+      "web": "https://www.artspace-muc.de/",
+      "ort": "München (Zentnerstraße)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Aquarell-Workshop",
+        "Linoldruck-Workshop",
+        "Malen auf Papier/Textil/Leinwand"
+      ],
+      "hinweis": "Seite nennt 8 Themen zur Auswahl; Termine und Preise nicht auf der Seite, Seite wird überarbeitet, Anfrage per Mail info@artspace-muc.de. Preise (Linoldruck 49 EUR) nur aus Suchtreffern, nicht gelesen.",
+      "quelle": "https://www.artspace-muc.de/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Kreativstudio München",
+      "web": "https://kreativstudiomuenchen.de/",
+      "ort": "München (Werksviertel)",
+      "land": "BY",
+      "art": "Malen und Zeichnen",
+      "eventarten": [
+        "Duftkerzen",
+        "Duftkerzen-Workshop",
+        "Kerzen aus Rapswachs",
+        "Kinusaiga",
+        "Mosaik",
+        "Neon & Paint",
+        "Wine and Paint Alkoholtinte"
+      ],
+      "hinweis": "Workshops einzeln im Onlineshop buchbar (49 bis 69 EUR), Termine nur auf den Produktseiten; Umzug ins Werksviertel-Mitte (Bahnbogen 21). Breites Mischprogramm, Malen nur ein Teil. | Termine Jan 2027 (je 2 Stunden, Sa vormittags und abends), Tickets pro Termin über eigenen Shop; Preis auf der gelesenen Seite nicht genannt, laut Suchtreffer ca. 65 Euro. GmbH, Atelier Bahnbogen 21.",
+      "quelle": "https://kreativstudiomuenchen.de/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Juwelier Thielbier",
+      "web": "https://www.juwelier-thielbier.de/",
+      "ort": "München (Maxvorstadt)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Goldschmiede-Workshop",
+        "Trauringkurs"
+      ],
+      "hinweis": "Startseite hat eine Rubrik Workshops (Unterseite nicht gelesen); Anfrage per Mail info@juwelier-thielbier.de oder Telefon 089 591283.",
+      "quelle": "https://www.juwelier-thielbier.de/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Schmuckkurs München (Link & Bikini)",
+      "web": "https://xn--schmuckkurs-mnchen-y6b.de/",
+      "ort": "München (Maxvorstadt)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Edelsteinkurs",
+        "Glasperlenkurs",
+        "Ringe mit Wachs",
+        "Silberring"
+      ],
+      "hinweis": "Offene Kurse 25 bis 199 EUR, Buchung über Fotos auf der Website (je Kurs eigene Seite), Terminkalender nur als Bild; Studenten-Rabatt, Partys ab 6 Personen.",
+      "quelle": "https://xn--schmuckkurs-mnchen-y6b.de/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Runde Ringe",
+      "web": "https://www.runde-ringe.de",
+      "ort": "München (Isarvorstadt)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Trauringkurs"
+      ],
+      "hinweis": "Eigene Website zeigt Trauringkurse (Ringe selbst schmieden, Thalkirchner Straße 14); Termine, Preis, Anmeldung nicht gelesen.",
+      "quelle": "https://www.cremeguides.com/en/munich/runde-ringe-self-cut-wedding-rings/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Daniela Werth Schmuckdesign",
+      "web": "https://danielawerth.de",
+      "ort": "Grafing (Lkr. Ebersberg)",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Allgemeiner Workshop",
+        "2-Personen-Workshop (Ringe schmieden)"
+      ],
+      "hinweis": "Website bietet Workshop-Auswahl und Buchung für Allgemeiner Workshop und 2-Personen-Workshop; Preise nicht gelesen; Anmeldung telefonisch laut Verzeichnis (08092 851521).",
+      "quelle": "https://danielawerth.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Goldschmiede Bessing",
+      "web": "https://www.goldschmiede-bessing.de",
+      "ort": "Erding",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Goldschmiedekurs Basiskurs"
+      ],
+      "hinweis": "Startseite verweist auf Kurse (Unterseite nicht gelesen); Kontakt schmuck(at)goldschmiede-bessing.de; Basiskurs 8 Std. laut Eventim-Suchtreffer, nicht selbst gelesen.",
+      "quelle": "https://www.goldschmiede-bessing.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Emilie Pesch",
+      "web": "https://emiliepesch.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [
+        "Wax and Silver (Wachsguss)",
+        "Trauring-Workshop",
+        "Metalwork (FLINTA*)"
+      ],
+      "hinweis": "Wax and Silver halbtags 219 EUR in 6er-Gruppe, Trauringe ab 650 EUR pro Paar, Metalwork 4x3 Std. 339 EUR geplant; Termine über Newsletter; Ort laut Suchtreffer Minhafaktur, nicht belegt.",
+      "quelle": "https://emiliepesch.de/workshops",
+      "fund": "websuche"
+    },
+    {
+      "name": "Haus der Eigenarbeit (HEi)",
+      "web": "https://www.hei-muenchen.de",
+      "ort": "München (Berg am Laim)",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Grundkurs Holzverarbeitung",
+        "Edelweiß schnitzen",
+        "Kleinmöbel restaurieren",
+        "Lederwerkstatt & Upcycling"
+      ],
+      "hinweis": "Eingetragener Verein mit offenen Werkstätten; Holzwerkstatt listet Kurse mit Terminen bis März 2027 (50 bis 275 EUR), viele ausgebucht/Warteliste; Leder, Schmuck, Papier und Buchbinden ebenfalls im Haus. Vereinsträger, kein städtischer.",
+      "quelle": "https://www.hei-muenchen.de/werkstaetten/holzwerkstatt",
+      "fund": "websuche"
+    },
+    {
+      "name": "Maze Munich",
+      "web": "https://gokonfetti.com/en-us/p/maze-munich-z83m3w/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Holz und Leder",
+      "eventarten": [
+        "Leder-DIY-Workshop"
+      ],
+      "hinweis": "Nur als Partnerprofil auf gokonfetti gefunden (Leder-Accessoire, 2 Std., 2 bis 5 Personen, Angebot per Anfrage); eigene Website nicht gefunden.",
+      "quelle": "https://gokonfetti.com/en-us/e/leder-diy-workshop-in-muenchen-eigenes-accessoire-gestalten-woj91x/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Brot und Atem",
+      "web": "https://www.brotundatem.de",
+      "ort": "Landsberg am Lech",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Brotbackkurs",
+        "Sauerteig-Tageskurs",
+        "Glutenfreies Brotbacken"
+      ],
+      "hinweis": "Tageskurs 145 Euro inkl. Zutaten, Rezeptheft und Mittagessen; Buchung über Luma-Seite, danach Rechnung, Platz nach Zahlungseingang. Luma-Seite zeigte den Termin als vergangen, Website nennt Termine nach Vereinbarung.",
+      "quelle": "https://luma.com/5yxvi4r2?locale=de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Food by Nadine",
+      "web": "https://www.foodbynadine.com",
+      "ort": "Planegg",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Glutenfrei-Backkurs",
+        "Veganer Kochkurs",
+        "Kochen beim Kunden zuhause"
+      ],
+      "hinweis": "Laut Liste Kochen und Backen glutenfrei, zuckerfrei, low carb sowie vegane Einsteigerkurse, teils online. Website lädt, aber Kursdetails dort nicht gelesen.",
+      "quelle": "https://muenchen.mitvergnuegen.com/2024/koch-und-backkurse/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Münchner Käse Manufaktur",
+      "web": "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Käsekurs mit Tasting",
+        "Käse-und-Wein-Tasting",
+        "Käserei-Führung"
+      ],
+      "hinweis": "Käse-Workshop am Kupferkessel mit 4-Gänge-Tasting und Wein, Buchung über eigenen Online-Shop. Mehrere Standorte, eher mittelgroß.",
+      "quelle": "https://muenchner-kaese-manufaktur.de/products/kaese-selber-machen-muenchen",
+      "fund": "websuche"
+    },
+    {
+      "name": "Tölzer Kasladen",
+      "web": "https://www.toelzer-kasladen.de",
+      "ort": "Bad Tölz / München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Käsekurs am Kessel",
+        "Käse-und-Wein-Verkostung"
+      ],
+      "hinweis": "Familienbetrieb (Susanne Hofmann), Käseverkostung ab 99 Euro, Käsekurs in München und Bad Tölz, eigener Event-Shop events-workshops.toelzer-kasladen.de.",
+      "quelle": "https://www.toelzer-kasladen.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "GUBE20 Kulturessraum",
+      "web": "https://www.gube20.de/",
+      "ort": "München-Moosach",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Backkurs Sauerteig",
+        "Croissant-Kurs",
+        "Kochkurs"
+      ],
+      "hinweis": "Raum für Koch- und Backkurse und Workshops, Menüpunkte Termine und Buchung auf der Website; Kurse laut Liste Sauerteig, Croissants, Knödel.",
+      "quelle": "https://www.gube20.de/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Miam München",
+      "web": "https://www.miam-muenchen.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Sauerteig-Brotbackkurs",
+        "Kochkurs",
+        "Eltern-Kind-Kochkurs"
+      ],
+      "hinweis": "Laut Liste Sauerteigbacken mit Kurztheorie und Kochkurse (Auerfeldstraße 20). Website lädt, Termine dort nicht gelesen.",
+      "quelle": "https://muenchen.mitvergnuegen.com/2024/koch-und-backkurse/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Bilou Kitchen",
+      "web": "https://www.bilou-kitchen.de/kochkurs-termine/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Kochkurs vegetarisch",
+        "Pop-up-Dinner",
+        "Teamkochen"
+      ],
+      "hinweis": "Überwiegend vegetarische und vegane Kochkurse (japanisch, indisch, mexikanisch), Terminseite, Gutscheine, auch englischsprachig und online.",
+      "quelle": "https://www.bilou-kitchen.de/kochkurs-termine/",
+      "fund": "websuche"
+    },
+    {
+      "name": "Koch dich glücklich",
+      "web": "https://www.kochdichgluecklich.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Asiatische Kochkurse",
+        "Sushi-Kochkurs",
+        "Kinder- und Eltern-Kind-Kochkurs"
+      ],
+      "hinweis": "Kochschule mit Kursübersicht, Terminseite und Gutscheinen, Telefon und Mail auf der Seite; auch Eventlocation und Online-Kurse.",
+      "quelle": "https://www.kochdichgluecklich.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Mehr vom Essen",
+      "web": "https://www.mehr-vom-essen.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Food-Basics-Kochkurs",
+        "Ayurvedisch-vegetarisch kochen",
+        "Bayerisch kochen"
+      ],
+      "hinweis": "Laut Liste kleine Kochschule im Westend (Westendstraße 113). Website lädt, Kursdetails dort nicht gelesen.",
+      "quelle": "https://www.in-muenchen.de/essen-und-trinken/kochkurs-muenchen.html",
+      "fund": "websuche"
+    },
+    {
+      "name": "München kocht!",
+      "web": "https://www.muenchenkocht.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Italienischer Kochkurs",
+        "Indischer Kochkurs",
+        "Online-Kochkurs"
+      ],
+      "hinweis": "Laut Liste Kochkurse mit Bio-Zutaten im Westend, auch Teamkochen und Online. Website lädt, Termine dort nicht gelesen.",
+      "quelle": "https://www.in-muenchen.de/essen-und-trinken/kochkurs-muenchen.html",
+      "fund": "websuche"
+    },
+    {
+      "name": "Pustekuchen München",
+      "web": "https://pustekuchen-muenchen.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Tortenbackkurs",
+        "Macarons-Kurs",
+        "Veganer Backkurs"
+      ],
+      "hinweis": "Torten-Atelier mit Menüpunkt Backkurse. Kurse laut Liste Torten, Macarons, Figurentorten; Termine und Buchungsweg nicht gelesen.",
+      "quelle": "https://pustekuchen-muenchen.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Barista Academy by MAXIM Kaffee",
+      "web": "https://barista-academy.eu",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Barista-Grundkurs",
+        "Latte-Art-Aufbaukurs"
+      ],
+      "hinweis": "Kleingruppen max. 4-7 Personen, 3 Stunden, ab 129 Euro, Termine Sa und So, Terminwahl und Gutscheine online.",
+      "quelle": "https://barista-academy.eu",
+      "fund": "websuche"
+    },
+    {
+      "name": "VogelMaier Kaffeerösterei",
+      "web": "https://www.vogelmaier.de",
+      "ort": "München-Haidhausen",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Barista-Basic-Seminar",
+        "Kaffeeseminar"
+      ],
+      "hinweis": "Rösterei mit Menüpunkt Seminare und Barista Basic; Termine, Preis und Buchungsweg nicht gelesen.",
+      "quelle": "https://www.vogelmaier.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Fausto Kaffeerösterei (Baristaschule)",
+      "web": "https://www.fausto-kaffee.de/kaffeeschule.html",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Barista-Kurs",
+        "Kaffeekurs"
+      ],
+      "hinweis": "Kaffeeschule-Seite lädt (Shop-System), Kursinhalte und Termine nicht gelesen.",
+      "quelle": "https://muenchen.mitvergnuegen.com/2019/11-kaffeeroestereien-in-muenchen",
+      "fund": "websuche"
+    },
+    {
+      "name": "Pacandé Kaffeerösterei",
+      "web": "https://pacande.com/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Kaffee-Verkostung",
+        "Kaffee-Workshop"
+      ],
+      "hinweis": "Laut Liste Verkostungen und Workshops im Store (Implerstraße 65); auf der Startseite kein Workshop gefunden, unsicher ob aktuell.",
+      "quelle": "https://muenchen.mitvergnuegen.com/2019/11-kaffeeroestereien-in-muenchen",
+      "fund": "websuche"
+    },
+    {
+      "name": "Munich Wine Rebels",
+      "web": "https://www.munichwinerebels.de",
+      "ort": "München",
+      "land": "BY",
+      "art": "Essen und Trinken",
+      "eventarten": [
+        "Weinprobe WEIN mal EINS",
+        "Wein-Tour"
+      ],
+      "hinweis": "Einsteiger-Weinprobe laut Listing 69 Euro, Termine über Rausgegangen/Eventbrite, Rückerstattung bis 14 Tage vorher; Website lädt (Weinproben und Touren).",
+      "quelle": "https://www.munichwinerebels.de",
+      "fund": "websuche"
+    },
+    {
+      "name": "Goldschmiede Michael Saupe",
+      "web": "https://goldschmiede-ammersee.de",
+      "ort": "Dießen am Ammersee",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [],
+      "hinweis": "Website nennt Kurse oder Workshops (Skriptfund, Nachtrag).",
+      "quelle": "https://goldschmiede-ammersee.de/kurse/",
+      "fund": "osm"
+    },
+    {
+      "name": "Terra e Mano",
+      "web": "https://www.terra-e-mano.de",
+      "ort": "Region München",
+      "land": "BY",
+      "art": "Keramik",
+      "eventarten": [],
+      "hinweis": "Website nennt Kurse oder Workshops (Skriptfund, Nachtrag).",
+      "quelle": "https://www.terra-e-mano.de/t%C3%B6pferkurse",
+      "fund": "osm"
+    },
+    {
+      "name": "tinissima",
+      "web": "https://www.tinissima.de/",
+      "ort": "München",
+      "land": "BY",
+      "art": "Schmuck und Metall",
+      "eventarten": [],
+      "hinweis": "Website nennt Kurse oder Workshops (Skriptfund, Nachtrag).",
+      "quelle": "https://www.tinissima.de/",
+      "fund": "osm"
+    }
+  ],
+  "nicht_aufgenommen": [
+    {
+      "name": "Galerie Benjamin Eck",
+      "web": "https://www.benjamin-eck.com/",
+      "grund": "Seminare-Seite zeigt Workshops mit Zeitraum und Preis (540–740 €), aber nur unter „Vergangene Workshops“ ohne Jahr; aktuelle Termine nicht erkennbar."
+    },
+    {
+      "name": "LES AMIS DU VIN",
+      "web": "https://www.lesamisduvin.de/",
+      "grund": "Verkostungen und Weinevents werden erwähnt, Termine und Anmeldung nicht gefunden"
+    },
+    {
+      "name": "MaximiliansForum",
+      "web": "https://www.maximiliansforum.de/start",
+      "grund": "Ausstellungsprojekt mit „Workshops“ ohne Termine, Preis oder benannten Anbieter im Text"
+    },
+    {
+      "name": "Mohr-Villa",
+      "web": "https://www.mohr-villa.de/",
+      "grund": "Kalligrafie-Kurs mit festen Terminen (27.11., 4.12., 11.12., 19 bis 21 Uhr), aber von einer Kursleitung im Kulturhaus angeboten; eigene Anbieter-Website nicht gefunden"
+    },
+    {
+      "name": "Museum Brandhorst",
+      "web": "https://www.museum-brandhorst.de/",
+      "grund": "Museum mit Workshop-Veranstaltung (Siebdruck, 17.12.2026); Kulturinstitution, Preis und Anmeldung nicht gelesen"
+    },
+    {
+      "name": "Paper & Tea",
+      "web": "https://www.paperandtea.de",
+      "grund": "Tea Tastings im Laden und als Geschenk, Termine nicht gelesen"
+    },
+    {
+      "name": "Pepe Dome",
+      "web": "https://www.pepe-dome.de/",
+      "grund": "Zirkusschule mit laufenden Kursen; Kurstermine und Abo-Modell nicht gelesen; Workshop-Wochen nur für Gruppen und Schulen"
+    },
+    {
+      "name": "Pflanzen Ries",
+      "web": "https://www.pflanzen-ries.de",
+      "grund": "Gartencenter mit Kursformat; laut Seite derzeit keine Termine angekündigt, Kurse der letzten zwölf Monate nicht belegt"
+    },
+    {
+      "name": "Saffer Wein",
+      "web": "https://www.saffer.de/saffers-winzerwelt/",
+      "grund": "Vinothek mit Verkostungen und Hausmesse; keine festen Seminartermine im gelesenen Text"
+    },
+    {
+      "name": "Saffers Winzerwelt",
+      "web": "https://www.winzerwelt.de/unternehmen/unsere-vinotheken",
+      "grund": "Weinseminare in den Vinotheken und Privatverkostungen ab 8 Personen; keine festen Termine im Text gefunden"
+    },
+    {
+      "name": "Seebauer",
+      "web": "https://www.seebauer.de/",
+      "grund": "Gartencenter; Workshop-Seite meldet keine Kalendereinträge, ob es im letzten Jahr Kurse gab, ist nicht belegt"
+    },
+    {
+      "name": "The Person Art",
+      "web": "https://theperson.de",
+      "grund": "Künstler-Atelier; Workshops nach Wunschtermin und Angebot, kein fester Termin"
+    },
+    {
+      "name": "We1ns",
+      "web": "https://www.we1ns.de/",
+      "grund": "Weinbar; Weinproben als Privatbuchung oder Gutschein, keine öffentlichen Termine im Text"
+    },
+    {
+      "name": "Wein 16",
+      "web": "https://wp.wein16.de/",
+      "grund": "Weinhandel; Tastings als individuelle Gruppenevents, Informationen zu Terminen laut Newsletter; Textstelle aus 2021"
+    },
+    {
+      "name": "Wieser Küchen GmbH",
+      "web": "https://www.wieser-kuechen.de",
+      "grund": "Küchenhändler; Kochkurse über die Kochschule Fürstenfeldbruck, dort nur Termine von 2023 sichtbar"
+    },
+    {
+      "name": "wir machen cupcakes",
+      "web": "https://wirmachencupcakes.com/",
+      "grund": "Backstube; Seite sagt derzeit keine Workshops wegen Auslastung, ob künftig wieder, nicht klar"
+    },
+    {
+      "name": "Zugorama",
+      "web": "https://www.vzug.com/de/de/",
+      "grund": "Geräte-Hersteller (V-ZUG) mit Kochkursen bundesweit, keine Termine für München im Text"
+    },
+    {
+      "name": "Zuriga",
+      "web": "https://zuriga.com/Stores/",
+      "grund": "Espresso-Anbieter mit Store in München; Kurse über Menüpunkt buchbar, Termine und Preise nicht gelesen"
+    },
+    {
+      "name": "Andrea Wolbring (offene Töpferwerkstatt)",
+      "web": null,
+      "ort": "Anzing (Lkr. Ebersberg)",
+      "art": "Keramik",
+      "grund": "keine eigene Website gefunden; Verzeichnis-Eintrag gelesen: Gutenbergstr. 9, Anzing, Anleitung durch Keramikerin Yen Nguyen, kleine Gruppen 3-5, Anmeldung per Telefon/Mail. Web-Adresse nicht bestätigt (Domain geraten, lud nicht), daher null."
+    },
+    {
+      "name": "Tarr Keramik Studio",
+      "web": null,
+      "ort": "München (Altstadt/Isarvorstadt, Adresse uneinheitlich)",
+      "art": "Keramik",
+      "grund": "keine eigene Website gefunden; Nur Plattform-Seite (Gokonfetti) gelesen: Drehscheibenkurs ab 85 Euro, 4,9 Sterne bei 16 Bewertungen. Eigene Website nicht gefunden; Buchung wohl über Plattform."
+    },
+    {
+      "name": "Handvoll Ton Töpferstudio",
+      "web": null,
+      "ort": "Landsberg am Lech",
+      "art": "Keramik",
+      "grund": "keine eigene Website gefunden; Nur Suchtreffer: Eventbrite-Organisation, Sandauer Str. 244. Eventbrite-Seite lud ohne Inhalt, Angaben unbestätigt, eigene Website nicht gefunden. Unsicher."
+    },
+    {
+      "name": "Tiny Potter Studio",
+      "web": null,
+      "ort": "München (Kellerstr. 25c)",
+      "art": "Keramik",
+      "grund": "keine eigene Website gefunden; Magazinliste gelesen: Kellerstr. 25c, 81667 München; nur Instagram @the.tiny.potter, keine eigene Website gefunden."
+    },
+    {
+      "name": "Moos & Morgen Blumenstudio",
+      "web": null,
+      "ort": "München (Lehel, wechselnde Cafés)",
+      "art": "Floristik",
+      "grund": "keine eigene Website gefunden; Nur Suchtreffer (rausgegangen, Seite lud ohne Inhalt): Workshops in Cafés/Bars, Leitung Mai, inkl. Getränk, Tickets mit Stornofrist. Eigene Website nicht gefunden. Unsicher."
+    },
+    {
+      "name": "bisweilen fulminant (Veronica Schucan)",
+      "web": null,
+      "ort": "München (Gärtnerplatz)",
+      "art": "Floristik",
+      "grund": "keine eigene Website gefunden; Nur Suchtreffer (rausgegangen; Seite lud ohne Inhalt): Adventskranz am 19.11.2026 18:30-21:00, Material inkl., Mindestteilnehmerzahl, keine Erstattung unter 72 Std. Eigene Website nicht gefunden. Unsicher."
+    },
+    {
+      "name": "Blumelei",
+      "web": null,
+      "ort": "Planegg (Lkr. München)",
+      "art": "Floristik",
+      "grund": "keine eigene Website gefunden; Plattformseite gelesen (Gokonfetti): Adventskranz in Planegg, ab 85 Euro, 2 Std., Glühwein und Süßes inkl. Eigene Website nicht gefunden."
+    },
+    {
+      "name": "näh dir was",
+      "web": null,
+      "ort": "München (Moosach)",
+      "art": "Textil",
+      "grund": "keine eigene Website gefunden; Nur Branchenbuch-Eintrag gelesen: Franz-Marc-Str. 8, Nähkurse auch außerhalb der Öffnungszeiten, Tel. 089 33019446. Keine Termine oder Preise gefunden, eigene Website nicht geprüft. Unsicher."
+    },
+    {
+      "name": "Sylvia Wiechmann Damasthandweberei",
+      "web": null,
+      "ort": "München (Gewerbehof Westend, Gollierstraße 70)",
+      "art": "Textil",
+      "grund": "keine eigene Website gefunden; Nur Suchtreffer (Handwerks-Zeitung, Veranstaltungsmeldung, nicht selbst geladen): Webkurse in der Werkstatt, keine Termine/Preise. Eigene Website nicht gefunden. Unsicher, ob regelmäßig buchbar."
+    },
+    {
+      "name": "MIXT Kinderkunsthaus",
+      "web": "https://www.kinderkunsthaus.de/",
+      "grund": "Schwerpunkt Kinder"
+    },
+    {
+      "name": "DICTUM Kurswerkstatt München",
+      "web": "https://www.dictum.com",
+      "grund": "großer Händler"
+    },
+    {
+      "name": "Herrmannsdorfer Landwerkstätten (Handwerkstatt-Kurse)",
+      "web": "https://www.herrmannsdorfer.de/handwerkstatt/kurse/",
+      "grund": "größerer Betrieb mit eigenem Buchungssystem"
+    },
+    {
+      "name": "einfach geniessen (Weinseminare)",
+      "web": null,
+      "ort": "München",
+      "art": "Essen und Trinken",
+      "grund": "keine eigene Website gefunden; Reihe laut Veranstaltungslisting ca. 85 Euro, Augustenstraße 97; eigene Website nicht gefunden, nur Listings auf in-muenchen.de und Rausgegangen (Seite nicht selbst gelesen)."
+    },
+    {
+      "name": "Ape Maria Eventlocation & Kochschule",
+      "web": null,
+      "ort": "Erding",
+      "art": "Essen und Trinken",
+      "grund": "keine eigene Website gefunden; Kochschule am Mühlgraben 2 laut Rausgegangen-Listing; Seite lieferte 403, eigene Website nicht gefunden, nichts gelesen, daher unsicher."
+    },
+    {
+      "name": "Schlosspalais N°1",
+      "web": null,
+      "ort": "München",
+      "art": "Kosmetik und Kerzen",
+      "grund": "keine eigene Website gefunden; Seifen-Workshop ab 45 Euro laut Konfetti-Seite, Kerzen-Workshops laut Rausgegangen im Dezember; Atelier gegenüber Schloss Nymphenburg, eigene Website nicht gefunden."
+    },
+    {
+      "name": "Atelier Inspire",
+      "web": null,
+      "ort": "München",
+      "art": "Kosmetik und Kerzen",
+      "grund": "keine eigene Website gefunden; Parfum-Workshop mit Signature-Duft ab 95 Euro im eigenen Atelier laut Konfetti-Seite, Buchung dort; eigene Website nicht gefunden."
+    },
+    {
+      "name": "SOFIA.SHIK",
+      "web": null,
+      "ort": "München",
+      "art": "Kosmetik und Kerzen",
+      "grund": "keine eigene Website gefunden; Ab 60-65 Euro, 3-8 Personen, ca. 1 Stunde, Buchung über Konfetti; eigene Website nicht gefunden."
+    },
+    {
+      "name": "aesta studios",
+      "web": null,
+      "ort": "München",
+      "art": "Kosmetik und Kerzen",
+      "grund": "keine eigene Website gefunden; Laut Rausgegangen-Anbieterseite Duftkerzen und Seifen (u.a. Loom Marienplatz); Seite lieferte 403, nur Suchtreffer, Termin war als vorbei markiert, unsicher ob aktiv."
+    },
+    {
+      "name": "Dunkelkammer am Kartoffelgarten (Brigitta Lankowitz)",
+      "web": null,
+      "ort": "München",
+      "art": "Foto und Medien",
+      "grund": "keine eigene Website gefunden; Workshops im Werksviertel laut Rausgegangen-Suchtreffern, teils als beendet markiert; Seite lieferte 403, nichts gelesen, eigene Website nicht gefunden."
+    },
+    {
+      "name": "Foto Erhardt (Workshops)",
+      "web": "https://www.foto-erhardt.de/workshops.html",
+      "grund": "großer Händler"
+    }
+  ]
+}

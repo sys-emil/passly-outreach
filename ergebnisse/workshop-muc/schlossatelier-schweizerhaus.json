@@ -1,0 +1,66 @@
+{
+  "verein": {
+    "name": "Schlossatelier Schweizerhaus",
+    "ort": "Gauting",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://sebastian-derksen.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 240,
+    "halle": "Schlossatelier Schweizerhaus, Am Schlosspark 11, 82131 Gauting",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Sebastian Derksen",
+      "rolle": null,
+      "kontakt": "info@sebastian-derksen.de, 0177 8507550"
+    },
+    "naechstes_heimspiel": "Goldschmiedekurse (15 Stunden, 6 Abende oder Wochenende) ab März 2027, Plätze frei",
+    "beobachtung": "Die Kursübersicht nennt Abend-, Vormittags- und Wochenendkurse ab März 2027 (240 € Erwachsene, 210 € Jugendliche, Kurs ab 3 Anmeldungen), als Kontakt stehen Telefon, E-Mail und ein Nachrichtenformular.",
+    "quellen": [
+      "https://sebastian-derksen.de/"
+    ],
+    "sicherheit": "mittel"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://sebastian-derksen.de/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Wie man sich anmeldet, steht nicht ausdrücklich da; erschlossen aus dem Kontaktblock (Telefon, Mail, Formular) unter „ab 3 Anmeldungen“. Kein Shop. Gauting liegt im Landkreis Starnberg. Kein genaues Starttag-Datum, nur „ab März 2027“.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://sebastian-derksen.de/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://sebastian-derksen.de/"
+        ],
+        "ansprechperson": [
+          "https://sebastian-derksen.de/"
+        ],
+        "vorverkauf": [
+          "https://sebastian-derksen.de/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Website stehen Goldschmiedekurse ab März 2027, und als Weg dorthin Telefon, E-Mail und ein Nachrichtenformular. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Sebastian Derksen\n- Einstieg: Auf eurer Website stehen Goldschmiedekurse ab März 2027, und als Weg dorthin Telefon, E-Mail und ein Nachrichtenformular.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "Schlossatelier Schweizerhaus\nAm Schlosspark 11\n82131 Gauting",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von Schlossatelier Schweizerhaus,\n\nAuf eurer Website stehen Goldschmiedekurse ab März 2027, und als Weg dorthin Telefon, E-Mail und ein Nachrichtenformular.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://sebastian-derksen.de/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

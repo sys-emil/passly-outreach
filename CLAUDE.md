@@ -117,6 +117,20 @@ allen Eventarten: Kultur, Feiern, Workshops, Networking, Konferenzen, Bälle, Sp
 3. Briefe gehen an die Funktionsadresse der Gruppe (meist die Hochschuladresse), nie an private
    Anschriften von Studierenden.
 
+## Auftrag: Workshops in einer Region (seit 2026-12-15)
+
+Ziel: Ateliers, Werkstätten und Läden mit offenen Terminen (Keramik, Nähen, Schmuck, Kochen, Kaffee, Wein).
+Bester Lead ist `manuell`: Anmeldung per Mail, Telefon, Formular oder im Laden, Bezahlung per Überweisung oder vor Ort.
+
+1. **Fundlauf** nach `anleitung/workshop-fund.md`: `npm run workshops-osm` (OpenStreetMap, ohne Modell) plus Websuche
+   je Sparte. Ergebnis: `katalog/workshops-<region>.json`. Neue Region: Liga `workshop-<region>` in `vereine.json`.
+2. Weiter ab „Ablauf“ Schritt 0 mit `--liga workshop-<region>`. Subagenten bekommen `anleitung/workshop-agent.md`
+   und ihre Kurzaufträge. Punkte rechnet `bewerteWorkshop` in `bewertung.mjs`; „nur auf Anfrage“ und „kein Zielkunde“
+   in der `notiz` ziehen Punkte ab, also genau so schreiben.
+3. **Die Spitzengruppe am Original gegenlesen.** Im ersten Lauf waren dort falsch: Orte aus dem Vorlauf, fehlende Preise
+   und drei von 64 Anschriften (Versicherer oder Agentur aus dem Impressum). `ansprechperson.name` ist nur ein Personenname,
+   Firma und Rolle gehören in `rolle`.
+
 ## Auftrag: Mail für einen Verein
 
 Emil sagt z. B. „Mail für TV SUSPA Altdorf vorbereiten".

@@ -207,6 +207,8 @@ function auftrag(v) {
     '',
     liga.sport === 'Hochschule'
       ? 'Finde heraus, wie dieser Hochschul-Veranstalter Tickets oder Anmeldungen für seine Events vergibt (Abschnitt „Hochschul-Veranstalter“ der Anleitung), und liefere das Ergebnis über das Werkzeug `ergebnis`.'
+      : liga.sport === 'Workshop'
+      ? 'Finde heraus, wie man bei diesem Anbieter einen Workshop-Platz bekommt und bezahlt (Abschnitt „Workshop-Anbieter“ der Anleitung), und liefere das Ergebnis über das Werkzeug `ergebnis`.'
       : 'Finde heraus, wie dieser Verein Eintrittskarten für seine Heimspiele in dieser Liga verkauft, und liefere das Ergebnis über das Werkzeug `ergebnis`.',
   ]
     .filter((l) => l !== null)

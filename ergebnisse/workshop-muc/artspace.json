@@ -1,0 +1,77 @@
+{
+  "verein": {
+    "name": "ArtSpace",
+    "ort": "München (Zentnerstraße)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.artspace-muc.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "ArtSpace, Königinstraße 27, 80539 München",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Gianna Defregger",
+      "rolle": null,
+      "kontakt": "info@artspace-muc.de, +49 159 01330819"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Laut Website sind 2026 nur private Workshops möglich, der Shop ist deaktiviert und Anfragen laufen per Mail an info@artspace-muc.de oder telefonisch.",
+    "quellen": [
+      "https://www.artspace-muc.de/",
+      "https://www.artspace-muc.de/about-workshops",
+      "https://www.artspace-muc.de/workshops",
+      "https://www.artspace-muc.de/workshops-b2b"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.artspace-muc.de/",
+      "https://www.artspace-muc.de/about-workshops",
+      "https://www.artspace-muc.de/workshops",
+      "https://www.artspace-muc.de/workshops-b2b"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "nur auf Anfrage: kein rotierendes Workshop-Programm, keine Termine und keine Preise auf den gelesenen Seiten. Die Seite sagt, der ArtSpace sei umgezogen; als Ort steht die Adresse aus dem Seitenfuß (Königinstraße 27), der Vorlauf nannte Zentnerstraße. Der Linoldruck-Preis (49 €) stand nur in Suchtreffern und fehlt.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.artspace-muc.de/",
+      "https://www.artspace-muc.de/about-workshops",
+      "https://www.artspace-muc.de/workshops",
+      "https://www.artspace-muc.de/workshops-b2b"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.artspace-muc.de/",
+          "https://www.artspace-muc.de/about-workshops",
+          "https://www.artspace-muc.de/workshops",
+          "https://www.artspace-muc.de/workshops-b2b"
+        ],
+        "vorverkauf": [
+          "https://www.artspace-muc.de/",
+          "https://www.artspace-muc.de/about-workshops",
+          "https://www.artspace-muc.de/workshops-b2b"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, 2026 gibt es bei euch laut Website nur private Workshops auf Anfrage. Mit Passly könnt ihr zusätzlich offene Termine mit festen Plätzen anbieten, die Gäste selbst buchen und bezahlen. Wäre das für euch interessant, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Gianna Defregger\n- Einstieg: 2026 gibt es bei euch laut Website nur private Workshops auf Anfrage.\n- Frage: „Habt ihr schon überlegt, neben den Einzelterminen auch offene Termine anzubieten?“ Wenn nein: kein Kandidat, freundlich beenden.\n- Angebot: Einen offenen Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "ArtSpace\nKöniginstraße 27\n80539 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von ArtSpace,\n\n2026 gibt es bei euch laut Website nur private Workshops auf Anfrage.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.artspace-muc.de/impressum. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "verein": {
+    "name": "Mehr vom Essen",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.mehr-vom-essen.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "bookingkit",
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Eventkochlocation „Anderswo“, Westend, München (Westendstraße 113)",
+    "kapazitaet": null,
+    "instagram": "mehrvomessen",
+    "ansprechperson": {
+      "name": "Elisabeth Edele",
+      "rolle": "Inhaberin",
+      "kontakt": "email@mehr-vom-essen.de, 0179 14 30 918"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Kochkurse mit festen Terminen laufen über ein eingebettetes bookingkit-Widget auf der Kochkurs-Seite; die Buchungsbedingungen sprechen von Buchung, Warteliste und Ticket, Firmen- und Privatevents gehen per Kontaktformular.",
+    "quellen": [
+      "https://www.mehr-vom-essen.de/",
+      "https://www.mehr-vom-essen.de/firmenevents/",
+      "https://www.mehr-vom-essen.de/kochkurse-fuer-privat/",
+      "https://www.mehr-vom-essen.de/kochkurse-2/",
+      "https://www.mehr-vom-essen.de/faq/",
+      "https://www.mehr-vom-essen.de/impressum/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 5,
+    "quellen_belegt": [
+      "https://www.mehr-vom-essen.de/",
+      "https://www.mehr-vom-essen.de/firmenevents/",
+      "https://www.mehr-vom-essen.de/kochkurse-fuer-privat/",
+      "https://www.mehr-vom-essen.de/kochkurse-2/",
+      "https://www.mehr-vom-essen.de/faq/",
+      "https://www.mehr-vom-essen.de/impressum/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Termine und Preise stehen im bookingkit-Widget (JavaScript) und wurden nicht gelesen, daher kein Preis und kein nächster Termin. Mindestteilnehmerzahl laut FAQ meist ab 10 Personen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.mehr-vom-essen.de/",
+      "https://www.mehr-vom-essen.de/firmenevents/",
+      "https://www.mehr-vom-essen.de/kochkurse-fuer-privat/",
+      "https://www.mehr-vom-essen.de/kochkurse-2/",
+      "https://www.mehr-vom-essen.de/faq/",
+      "https://www.mehr-vom-essen.de/impressum/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "anbieter": [
+          "https://www.mehr-vom-essen.de/",
+          "https://www.mehr-vom-essen.de/firmenevents/",
+          "https://www.mehr-vom-essen.de/kochkurse-fuer-privat/",
+          "https://www.mehr-vom-essen.de/kochkurse-2/",
+          "https://www.mehr-vom-essen.de/faq/",
+          "https://www.mehr-vom-essen.de/impressum/"
+        ],
+        "instagram": [
+          "https://www.mehr-vom-essen.de/",
+          "https://www.mehr-vom-essen.de/firmenevents/",
+          "https://www.mehr-vom-essen.de/kochkurse-fuer-privat/",
+          "https://www.mehr-vom-essen.de/faq/",
+          "https://www.mehr-vom-essen.de/impressum/"
+        ],
+        "ansprechperson": [
+          "https://www.mehr-vom-essen.de/",
+          "https://www.mehr-vom-essen.de/firmenevents/",
+          "https://www.mehr-vom-essen.de/kochkurse-fuer-privat/",
+          "https://www.mehr-vom-essen.de/faq/",
+          "https://www.mehr-vom-essen.de/impressum/"
+        ]
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Mehr vom Essen\nAngererstr. 38\n80796 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Mehr vom Essen,\n\nIhr vergebt eure Workshop-Plätze schon online über bookingkit. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.mehr-vom-essen.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

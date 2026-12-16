@@ -1,0 +1,59 @@
+{
+  "verein": {
+    "name": "Runde Ringe",
+    "ort": "München (Isarvorstadt)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.runde-ringe.de",
+    "vorverkauf": "keine_angabe",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": null,
+    "halle": "Atelier, Thalkirchner Straße 14, München (Isarvorstadt)",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Maria Haake",
+      "rolle": null,
+      "kontakt": "mail@runde-ringe.de"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Auf der Seite Trauringkurse steht, dass die Kurse zum Selberschmieden bis auf Weiteres nicht mehr angeboten werden; das Atelier fertigt Trauringe und vergibt Beratungstermine per Telefon oder Online-Kalender.",
+    "quellen": [
+      "https://runde-ringe.de/trauringe-selber-schmieden-muenchen/",
+      "https://www.runde-ringe.de/kontakt"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 3,
+    "quellen_belegt": [
+      "https://www.runde-ringe.de/kontakt"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [
+      "https://runde-ringe.de/trauringe-selber-schmieden-muenchen/"
+    ],
+    "notiz": "kein Zielkunde: Schmiedekurse pausiert, das Atelier arbeitet als Anfertigung ohne offene Workshops.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://runde-ringe.de/trauringe-selber-schmieden-muenchen/",
+      "https://www.runde-ringe.de/kontakt"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://www.runde-ringe.de/kontakt"
+        ]
+      }
+    }
+  }
+}

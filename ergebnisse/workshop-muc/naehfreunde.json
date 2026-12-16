@@ -1,0 +1,75 @@
+{
+  "verein": {
+    "name": "NähFreunde",
+    "ort": "Unterschleißheim",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://naehfreun.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 50,
+    "halle": "Nähfreunde, Edisonstraße 11, Unterschleißheim",
+    "kapazitaet": null,
+    "instagram": null,
+    "ansprechperson": {
+      "name": "Steffi",
+      "rolle": null,
+      "kontakt": "steffi@naehfreun.de, 0171 4444549"
+    },
+    "naechstes_heimspiel": "Nähkurs für Einsteiger am 23.01.2027",
+    "beobachtung": "Anmeldung zum Nähkurs laut Website über ein Formular auf der Kursseite (Name, Mail, Kurs, Datum, Nachricht) oder per Mail und Telefon, ohne Online-Bezahlung (Einsteigerkurs 50 €, Abendkurs 105 € für 3 Abende).",
+    "quellen": [
+      "https://naehfreun.de/",
+      "https://naehfreun.de/nahkurs-anfanger-i/",
+      "https://naehfreun.de/nahkurs-fur-einsteiger/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 0,
+    "quellen_belegt": [
+      "https://naehfreun.de/",
+      "https://naehfreun.de/nahkurs-anfanger-i/",
+      "https://naehfreun.de/nahkurs-fur-einsteiger/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Unterschleißheim liegt im Landkreis München, nicht in der Stadt. Abendkurse bis 17.12.2026, danach Winterpause. Nachname der Inhaberin nicht gelesen.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://naehfreun.de/",
+      "https://naehfreun.de/nahkurs-anfanger-i/",
+      "https://naehfreun.de/nahkurs-fur-einsteiger/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ansprechperson": [
+          "https://naehfreun.de/",
+          "https://naehfreun.de/nahkurs-anfanger-i/",
+          "https://naehfreun.de/nahkurs-fur-einsteiger/"
+        ],
+        "vorverkauf": [
+          "https://naehfreun.de/nahkurs-anfanger-i/",
+          "https://naehfreun.de/nahkurs-fur-einsteiger/"
+        ],
+        "ticketpreis_eur": [
+          "https://naehfreun.de/nahkurs-fur-einsteiger/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, auf eurer Kursseite melden sich Gäste über ein Formular oder per Mail und Telefon zum Nähkurs an. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: Steffi\n- Einstieg: Auf eurer Kursseite melden sich Gäste über ein Formular oder per Mail und Telefon zum Nähkurs an.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "NähFreunde\nBuchfinkenweg 5\n85716 Unterschleißheim",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von NähFreunde,\n\nAuf eurer Kursseite melden sich Gäste über ein Formular oder per Mail und Telefon zum Nähkurs an.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website http://naehfreun.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

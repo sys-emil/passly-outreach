@@ -1,0 +1,84 @@
+{
+  "verein": {
+    "name": "Kreativstudio München",
+    "ort": "München (Werksviertel)",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://kreativstudiomuenchen.de/",
+    "vorverkauf": "anbieter",
+    "anbieter": "eigener Shop (Shopify)",
+    "eintritt_frei": null,
+    "ticketpreis_eur": 55,
+    "halle": "Kreativstudio München, Werk 13, Bahnbogen 21, Werksviertel-Mitte, 81671 München",
+    "kapazitaet": null,
+    "instagram": "kreativstudio.muc",
+    "ansprechperson": {
+      "name": "Julia Schneck",
+      "rolle": "Geschäftsführerin Kreativstudio München GmbH",
+      "kontakt": "info@kreativstudiomuenchen.de, 089 41116980"
+    },
+    "naechstes_heimspiel": null,
+    "beobachtung": "Workshops laut Website direkt im eigenen Shopify-Shop buchbar (Termin und Ticketzahl wählen, Warenkorb, Kasse, Zahlung per PayPal, Kreditkarte oder SEPA), Preise 49 bis 85 €; private Events über ein Kontaktformular.",
+    "quellen": [
+      "https://kreativstudiomuenchen.de/",
+      "https://kreativstudiomuenchen.de/collections/workshops-1",
+      "https://kreativstudiomuenchen.de/pages/privates-event",
+      "https://kreativstudiomuenchen.de/policies/legal-notice",
+      "https://kreativstudiomuenchen.de/products/duftkerzen-giessen"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 2,
+    "quellen_belegt": [
+      "https://kreativstudiomuenchen.de/",
+      "https://kreativstudiomuenchen.de/collections/workshops-1",
+      "https://kreativstudiomuenchen.de/pages/privates-event",
+      "https://kreativstudiomuenchen.de/policies/legal-notice",
+      "https://kreativstudiomuenchen.de/products/duftkerzen-giessen"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Der Marktplatz konfetti aus dem Vorlauf steht auf keiner gelesenen Seite. Die Termindaten stehen auf den Produktseiten nicht im lesbaren Text, daher kein nächster Termin; laut Seite werden Termine etwa drei Monate im Voraus veröffentlicht. Preis 55 € ist der häufigste Preis der Liste, Spanne 49 bis 85 €.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://kreativstudiomuenchen.de/",
+      "https://kreativstudiomuenchen.de/collections/workshops-1",
+      "https://kreativstudiomuenchen.de/pages/privates-event",
+      "https://kreativstudiomuenchen.de/policies/legal-notice",
+      "https://kreativstudiomuenchen.de/products/duftkerzen-giessen"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "ticketpreis_eur": [
+          "https://kreativstudiomuenchen.de/",
+          "https://kreativstudiomuenchen.de/collections/workshops-1"
+        ],
+        "instagram": [
+          "https://kreativstudiomuenchen.de/",
+          "https://kreativstudiomuenchen.de/collections/workshops-1",
+          "https://kreativstudiomuenchen.de/pages/privates-event",
+          "https://kreativstudiomuenchen.de/policies/legal-notice",
+          "https://kreativstudiomuenchen.de/products/duftkerzen-giessen"
+        ],
+        "ansprechperson": [
+          "https://kreativstudiomuenchen.de/pages/privates-event",
+          "https://kreativstudiomuenchen.de/policies/legal-notice"
+        ],
+        "anbieter": []
+      }
+    }
+  },
+  "brief": {
+    "anschrift": "Kreativstudio München\nBahnbogen 21\n81671 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nTicketing für eure Workshops: ein Vorschlag\n\nLiebe Verantwortliche von Kreativstudio München,\n\nIhr vergebt eure Workshop-Plätze schon online über euren eigenen Shop. Deshalb nur eine kurze Frage: Seid ihr damit rundum zufrieden?\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Ihr probiert Passly bei einem einzelnen Termin aus, parallel zu eurem jetzigen System und ohne Verpflichtung, sofern euer Vertrag das zulässt. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://kreativstudiomuenchen.de/policies/legal-notice. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}

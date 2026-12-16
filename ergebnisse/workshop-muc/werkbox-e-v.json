@@ -1,0 +1,90 @@
+{
+  "verein": {
+    "name": "WerkBox³ e.V.",
+    "ort": "München",
+    "land": "BY",
+    "liga": "workshop-muc",
+    "liga_name": "Workshops München",
+    "sport": "Workshop"
+  },
+  "ergebnis": {
+    "website": "https://www.werkbox3.de/",
+    "vorverkauf": "manuell",
+    "anbieter": null,
+    "eintritt_frei": null,
+    "ticketpreis_eur": 80,
+    "halle": "WerkBox³ Offene Werkstatt, München",
+    "kapazitaet": 2,
+    "instagram": "werkbox3",
+    "ansprechperson": {
+      "name": null,
+      "rolle": "WerkBox³ e. V., Kontakt Drechselkurs",
+      "kontakt": "info@werkbox3.de, gallimaur@gmail.com"
+    },
+    "naechstes_heimspiel": "Kintei Sense Drehkurs im japanischen Stil ab 18.01. (vier Termine)",
+    "beobachtung": "Anmeldung zum Drechselkurs (80 € pro Person, höchstens 2 Teilnehmende) laut Website über den Veranstaltungskalender („Termin anklicken und anmelden“) oder per Mail, Bezahlung dort nicht genannt; einige Kurse nur für Mitglieder.",
+    "quellen": [
+      "https://www.werkbox3.de/",
+      "https://www.werkbox3.de/drechsel-kurse/",
+      "https://www.werkbox3.de/buchungsmanagement-start/",
+      "https://www.werkbox3.de/kalender-fuer-alle/"
+    ],
+    "sicherheit": "hoch"
+  },
+  "meta": {
+    "recherchiert_am": "2026-12-15",
+    "modell": "claude-sonnet-5-5 (Subagent, mit Vorlauf)",
+    "schritte": 1,
+    "quellen_belegt": [
+      "https://www.werkbox3.de/",
+      "https://www.werkbox3.de/drechsel-kurse/",
+      "https://www.werkbox3.de/buchungsmanagement-start/",
+      "https://www.werkbox3.de/kalender-fuer-alle/"
+    ],
+    "quellen_nur_suchtreffer": [],
+    "quellen_nicht_nachvollziehbar": [],
+    "notiz": "Buchungsformular ohne erkennbare Bezahlung, daher manuell. Jahr des Kintei-Kurses nicht ausgeschrieben (Beitrag vom 08.12.2026, also Januar 2027). Stadtteil und Preis der Keramikkurse nicht gelesen. Verein, einige Termine nur für Mitglieder.",
+    "kosten_usd": 0,
+    "quellen_selbst_angegeben": [
+      "https://www.werkbox3.de/",
+      "https://www.werkbox3.de/drechsel-kurse/",
+      "https://www.werkbox3.de/buchungsmanagement-start/",
+      "https://www.werkbox3.de/kalender-fuer-alle/"
+    ],
+    "quellen_nicht_pruefbar": [],
+    "pruefung": {
+      "am": "2026-12-15",
+      "fakten": {
+        "kapazitaet": [
+          "https://www.werkbox3.de/",
+          "https://www.werkbox3.de/drechsel-kurse/",
+          "https://www.werkbox3.de/buchungsmanagement-start/",
+          "https://www.werkbox3.de/kalender-fuer-alle/"
+        ],
+        "instagram": [
+          "https://www.werkbox3.de/",
+          "https://www.werkbox3.de/drechsel-kurse/",
+          "https://www.werkbox3.de/buchungsmanagement-start/"
+        ],
+        "ansprechperson": [
+          "https://www.werkbox3.de/",
+          "https://www.werkbox3.de/drechsel-kurse/",
+          "https://www.werkbox3.de/buchungsmanagement-start/"
+        ],
+        "vorverkauf": [
+          "https://www.werkbox3.de/",
+          "https://www.werkbox3.de/drechsel-kurse/",
+          "https://www.werkbox3.de/buchungsmanagement-start/"
+        ],
+        "ticketpreis_eur": [
+          "https://www.werkbox3.de/drechsel-kurse/"
+        ]
+      }
+    }
+  },
+  "entwurf": "**Nachricht nach Antwort**\n\nHi, zu euren Drechselkursen melden sich Gäste über den Veranstaltungskalender an, und die Kursleitung bestätigt jede Anmeldung einzeln. Mit Passly legt ihr einen Termin mit Preis und Plätzen an, Gäste buchen und bezahlen selbst, und volle Termine bekommen eine Warteliste. Habt ihr Lust, es an einem Termin auszuprobieren, etwa nach einem kurzen Telefonat?\n\n**Telefonleitfaden**\n\n- Wen: die Person, die die Workshops betreut (Name nicht belegt)\n- Einstieg: Zu euren Drechselkursen melden sich Gäste über den Veranstaltungskalender an, und die Kursleitung bestätigt jede Anmeldung einzeln.\n- Frage: „Wie viel Zeit kosten euch Anmeldungen, Zahlungen und Absagen pro Termin?“\n- Angebot: Den nächsten Termin gemeinsam einrichten, als Testlauf ohne Verpflichtung. Keine Grundgebühr; die Servicegebühr zahlt im Normalfall der Gast, dazu kommt die Zahlungsgebühr von Stripe.\n- Abschluss: Einen konkreten Workshop und einen Tag für die Einrichtung vereinbaren.",
+  "brief": {
+    "anschrift": "WerkBox³ e.V.\nDachauer Str. 110c\n80636 München",
+    "text": "[Dein Name]\n[Anschrift laut Impressum von getpassly.de]\n\n[Ort], [Datum]\n\nAnmeldung und Bezahlung für eure Workshops\n\nLiebe Verantwortliche von WerkBox³ e.V.,\n\nZu euren Drechselkursen melden sich Gäste über den Veranstaltungskalender an, und die Kursleitung bestätigt jede Anmeldung einzeln.\n\nPassly ist eine Plattform für Tickets und Anmeldungen. Ihr legt einen Termin mit Preis und Plätzen an und teilt den Link. Gäste buchen und bezahlen selbst per Karte oder Apple Pay, und ausgebuchte Termine bekommen eine Warteliste. Überweisungen müsst ihr dafür nicht mehr abgleichen. Eine Grundgebühr gibt es nicht: Die Servicegebühr von Passly zahlt im Normalfall der Gast, bei euch fällt nur die Zahlungsgebühr von Stripe an.\n\nMein Vorschlag: Wir richten euren nächsten Workshop gemeinsam ein, als Testlauf ohne Verpflichtung. Wenn ihr Lust habt, meldet euch einfach per Mail an [E-Mail] oder unter [Telefon]. Mehr dazu unter getpassly.de.\n\nViele Grüße\n[Dein Name]\n\nDatenschutz: Eure Anschrift stammt von der öffentlichen Website https://www.werkbox3.de/impressum/. Wir nutzen sie nur für dieses Schreiben. Wenn ihr keine weitere Post von uns möchtet, genügt eine kurze Nachricht, dann löschen wir eure Daten. Mehr unter getpassly.de/datenschutz."
+  }
+}
